@@ -1,0 +1,487 @@
+{
+  "record_type": "FinanceSim daily retrospective data readiness and frozen scenario decomposition",
+  "as_of_utc": "2026-11-29T09:35:08.541Z",
+  "model_base_commit": "0025bd54743f8e595a4268878a3e3eb59f1eed69",
+  "seed": null,
+  "source_forecast_seed": 20261128,
+  "inputs": {
+    "staging": {
+      "path": "research/parallel/data/2026-11-21-history-staging-correction03.json",
+      "blob_sha": "c704801f76c99eada73f1ee787de4803afdae503"
+    },
+    "forecast": {
+      "path": "research/weekly/2026-11-28-forecast.json",
+      "blob_sha": "a6595d9c7b05285a70690b8de854815a3f87db70"
+    },
+    "frozen_model_input": {
+      "path": "research/inputs/2026-11-28-1200-snapshot.json",
+      "blob_sha": "2898dcae55fc4c76b72ad0a0a4533e1ed0fb9c65"
+    },
+    "source_code": "research/scripts/generate_2026_11_28.js",
+    "policy": "research/parallel/policies/tail-risk-v1.json"
+  },
+  "observations": {
+    "sifma_full_closed_2021_to_2026": [
+      "2021-01-01",
+      "2021-01-18",
+      "2021-02-15",
+      "2021-05-31",
+      "2021-07-05",
+      "2021-09-06",
+      "2021-10-11",
+      "2021-11-11",
+      "2021-11-25",
+      "2021-12-24",
+      "2022-01-17",
+      "2022-02-21",
+      "2022-04-15",
+      "2022-05-30",
+      "2022-06-20",
+      "2022-07-04",
+      "2022-09-05",
+      "2022-10-10",
+      "2022-11-11",
+      "2022-11-24",
+      "2022-12-26",
+      "2023-01-02",
+      "2023-01-16",
+      "2023-02-20",
+      "2023-05-29",
+      "2023-06-19",
+      "2023-07-04",
+      "2023-09-04",
+      "2023-10-09",
+      "2023-11-23",
+      "2023-12-25",
+      "2024-01-01",
+      "2024-01-15",
+      "2024-02-19",
+      "2024-03-29",
+      "2024-05-27",
+      "2024-06-19",
+      "2024-07-04",
+      "2024-09-02",
+      "2024-10-14",
+      "2024-11-11",
+      "2024-11-28",
+      "2024-12-25",
+      "2025-01-01",
+      "2025-01-20",
+      "2025-02-17",
+      "2025-04-18",
+      "2025-05-26",
+      "2025-06-19",
+      "2025-07-04",
+      "2025-09-01",
+      "2025-10-13",
+      "2025-11-11",
+      "2025-11-27",
+      "2025-12-25",
+      "2026-01-01",
+      "2026-01-19",
+      "2026-02-16",
+      "2026-05-25",
+      "2026-06-19",
+      "2026-07-03",
+      "2026-09-07",
+      "2026-10-12",
+      "2026-11-11",
+      "2026-11-26",
+      "2026-12-25"
+    ],
+    "older_sifma_columbus_veterans": [
+      "2017-10-09",
+      "2018-10-08",
+      "2018-11-12",
+      "2019-10-14",
+      "2019-11-11",
+      "2020-10-12",
+      "2020-11-11"
+    ],
+    "sifma_cross_asset_early_close": {
+      "2021-04-02": "12:00 ET",
+      "2023-04-07": "12:00 ET",
+      "2025-01-09": "14:00 ET",
+      "2026-04-03": "12:00 ET"
+    },
+    "treasury_method_break": "2021-12-06",
+    "fred_pages": {
+      "sp500": {
+        "last_date": "2026-11-25",
+        "value": 7182.78,
+        "updated_at": "2026-11-27T10:12:00-06:00"
+      },
+      "nasdaq100": {
+        "last_date": "2026-11-27",
+        "value": 26726.39,
+        "updated_at": "2026-11-27T22:38:00-06:00"
+      },
+      "us10y": {
+        "last_date": "2026-11-24",
+        "value": 4.91,
+        "updated_at": "2026-11-25T15:16:00-06:00"
+      }
+    },
+    "treasury_10y": {
+      "2026-11-24": 4.91,
+      "2026-11-25": 4.85,
+      "2026-11-27": 4.94
+    },
+    "scheduled_events": {
+      "boj_speech": "2026-11-30T10:05:00+09:00",
+      "ism_mfg": "2026-12-01T10:00:00-05:00",
+      "ism_services": "2026-12-03T10:00:00-05:00",
+      "jolts": "2026-12-01T10:00:00-05:00",
+      "payroll": "2026-12-04T08:30:00-05:00"
+    },
+    "opec": {
+      "meeting_date": "2026-11-29",
+      "official_decision_status": "not verified at access",
+      "secondary_expectation": "Reuters Nov26 11:42 UTC: two sources expected existing targets to extend at least Q1 2027; no decision then; not a first release or numerical probability."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.sifma.org/resources/general/us-holiday-archive",
+      "detail": "2021-2025 US schedule transcribed; older 2017-2020 relevant dates; archive 2023 Veterans Day blank (Saturday); early closes retained as open, recommendation not actual quote timestamp"
+    },
+    {
+      "url": "https://www.sifma.org/resources/general/holiday-schedule",
+      "detail": "2026 US holiday schedule; Apr3 noon early closure"
+    },
+    {
+      "url": "https://www.sifma.org/news/press-releases/sifma-recommends-early-market-close-on-january-9-2025-for-the-national-day-of-mourning-in-honor-of-former-president-carter",
+      "published": "2024-12-30"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "detail": "Nov27 par 10Y 4.94%; methodology changed 2021-12-06, historical pre-break official values retained; exact holiday observation and release times unverified"
+    },
+    {
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm"
+    },
+    {
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+    },
+    {
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+    },
+    {
+      "url": "https://www.opec.org/pr-detail/605-7-june-2026.html",
+      "published": "2026-06-07"
+    },
+    {
+      "url": "https://www.opec.org/press-releases.html",
+      "detail": "No Nov29 ministerial decision visible in retrieved list; absence not proof none has been announced"
+    },
+    {
+      "url": "https://www.reuters.com/business/energy/opec-may-roll-over-current-oil-output-targets-sunday-meeting-sources-say-2026-11-26/",
+      "published": "2026-11-26T11:42:00Z",
+      "detail": "secondary preview, not final decision"
+    }
+  ],
+  "output": {
+    "calendar": {
+      "all_weekdays": 2610,
+      "equity_without_fred": [
+        "2017-10-09",
+        "2018-10-08",
+        "2018-11-12",
+        "2019-10-14",
+        "2019-11-11",
+        "2020-10-12",
+        "2020-11-11",
+        "2021-10-11",
+        "2021-11-11",
+        "2022-10-10",
+        "2022-11-11",
+        "2023-10-09",
+        "2024-10-14",
+        "2024-11-11",
+        "2025-10-13",
+        "2025-11-11",
+        "2026-10-12",
+        "2026-11-11",
+        "2026-11-20"
+      ],
+      "matched_to_sifma_full_closure": [
+        "2017-10-09",
+        "2018-10-08",
+        "2018-11-12",
+        "2019-10-14",
+        "2019-11-11",
+        "2020-10-12",
+        "2020-11-11",
+        "2021-10-11",
+        "2021-11-11",
+        "2022-10-10",
+        "2022-11-11",
+        "2023-10-09",
+        "2024-10-14",
+        "2024-11-11",
+        "2025-10-13",
+        "2025-11-11",
+        "2026-10-12",
+        "2026-11-11"
+      ],
+      "unmatched": [
+        "2026-11-20"
+      ],
+      "fred_on_equity_closed": [
+        "2021-04-02",
+        "2023-04-07",
+        "2025-01-09",
+        "2026-04-03"
+      ],
+      "matched_to_sifma_early_close": [
+        "2021-04-02",
+        "2023-04-07",
+        "2025-01-09",
+        "2026-04-03"
+      ],
+      "minimum_history_window": {
+        "first": "2021-11-12",
+        "last": "2026-11-20",
+        "weekdays": 1311,
+        "recommended_full_closures": 56,
+        "expected_open_missing_quote": [
+          "2026-11-20"
+        ],
+        "expected_closed_with_quote": []
+      },
+      "nov27_minimum_window": {
+        "first": "2021-11-19",
+        "last": "2026-11-27",
+        "weekdays": 1311,
+        "pre_method_break_weekdays": 11,
+        "pre_method_break_observed_fred": 10
+      }
+    },
+    "conditional_model": {
+      "scenario_mean_shift": {
+        "sp500": -1.3679999999999999,
+        "nasdaq100": -1.886,
+        "us10y": -0.7600000000000002,
+        "wti": 1.246
+      },
+      "scenario_contributions": {
+        "sp500": [
+          {
+            "id": "technology_capex_deleveraging",
+            "mean": -0.9279999999999999
+          },
+          {
+            "id": "oversold_equity_rebound",
+            "mean": 0.84
+          },
+          {
+            "id": "hot_us_jobs_rate_repricing",
+            "mean": -0.48
+          },
+          {
+            "id": "growth_scare",
+            "mean": -0.57
+          },
+          {
+            "id": "middle_east_oil_supply",
+            "mean": -0.18
+          }
+        ],
+        "nasdaq100": [
+          {
+            "id": "technology_capex_deleveraging",
+            "mean": -1.536
+          },
+          {
+            "id": "oversold_equity_rebound",
+            "mean": 1.44
+          },
+          {
+            "id": "hot_us_jobs_rate_repricing",
+            "mean": -0.66
+          },
+          {
+            "id": "growth_scare",
+            "mean": -0.72
+          },
+          {
+            "id": "middle_east_oil_supply",
+            "mean": -0.21
+          }
+        ],
+        "us10y": [
+          {
+            "id": "technology_capex_deleveraging",
+            "mean": -2.56
+          },
+          {
+            "id": "oversold_equity_rebound",
+            "mean": 1.5
+          },
+          {
+            "id": "hot_us_jobs_rate_repricing",
+            "mean": 2.6999999999999997
+          },
+          {
+            "id": "growth_scare",
+            "mean": -3.3
+          },
+          {
+            "id": "middle_east_oil_supply",
+            "mean": 0.8999999999999999
+          }
+        ],
+        "wti": [
+          {
+            "id": "technology_capex_deleveraging",
+            "mean": -0.384
+          },
+          {
+            "id": "oversold_equity_rebound",
+            "mean": 0.18
+          },
+          {
+            "id": "hot_us_jobs_rate_repricing",
+            "mean": 0.3
+          },
+          {
+            "id": "growth_scare",
+            "mean": -0.8999999999999999
+          },
+          {
+            "id": "middle_east_oil_supply",
+            "mean": 1.95
+          }
+        ]
+      },
+      "event_variance": {
+        "sp500": 4.847715999999999,
+        "nasdaq100": 12.180804,
+        "us10y": 63.4864,
+        "wti": 11.361444
+      },
+      "observed_mc_hybrid_minus_statistical": {
+        "sp500": -1.3483999999999998,
+        "nasdaq100": -1.8538000000000001,
+        "us10y": -0.6980000000000001,
+        "wti": 1.2661
+      },
+      "mc_shift_z_score": {
+        "sp500": 1.2589326142863004,
+        "nasdaq100": 1.3047667835210504,
+        "us10y": 1.1004399203715045,
+        "wti": 0.8433236682272038
+      },
+      "pair_covariance_and_correlation": {
+        "sp500_nasdaq100": {
+          "event_covariance": 7.636391999999999,
+          "implied_full_model_correlation": 0.2263346368159647
+        },
+        "sp500_us10y": {
+          "event_covariance": 8.97532,
+          "implied_full_model_correlation": 0.07775674544676997
+        },
+        "sp500_wti": {
+          "event_covariance": 1.1520479999999997,
+          "implied_full_model_correlation": 0.03126929502362724
+        },
+        "nasdaq100_sp500": {
+          "event_covariance": 7.636392,
+          "implied_full_model_correlation": 0.22633463681596472
+        },
+        "nasdaq100_us10y": {
+          "event_covariance": 14.340839999999998,
+          "implied_full_model_correlation": 0.0828077297285642
+        },
+        "nasdaq100_wti": {
+          "event_covariance": 1.9526760000000003,
+          "implied_full_model_correlation": 0.03532530000006113
+        },
+        "us10y_sp500": {
+          "event_covariance": 8.97532,
+          "implied_full_model_correlation": 0.07775674544676997
+        },
+        "us10y_nasdaq100": {
+          "event_covariance": 14.340839999999998,
+          "implied_full_model_correlation": 0.0828077297285642
+        },
+        "us10y_wti": {
+          "event_covariance": 15.633959999999998,
+          "implied_full_model_correlation": 0.08267039128099202
+        },
+        "wti_sp500": {
+          "event_covariance": 1.1520479999999997,
+          "implied_full_model_correlation": 0.03126929502362724
+        },
+        "wti_nasdaq100": {
+          "event_covariance": 1.9526760000000003,
+          "implied_full_model_correlation": 0.03532530000006113
+        },
+        "wti_us10y": {
+          "event_covariance": 15.633959999999998,
+          "implied_full_model_correlation": 0.08267039128099202
+        }
+      },
+      "interpretation": "Model-implied independent Bernoulli event covariance plus independent Gaussian innovations; analytic diagnosis of frozen assumptions, not fitted correlation or a new forecast."
+    },
+    "current_fred_page_reference_errors": {
+      "sp500": {
+        "date": "2026-11-25",
+        "reference_date": "2026-11-27",
+        "latest_page_minus_frozen": -1.5719103417750513,
+        "unit": "percent of frozen reference"
+      },
+      "nasdaq100": {
+        "date": "2026-11-27",
+        "reference_date": "2026-11-27",
+        "latest_page_minus_frozen": 0,
+        "unit": "percent of frozen reference"
+      },
+      "us10y": {
+        "date": "2026-11-24",
+        "reference_date": "2026-11-27",
+        "latest_page_minus_frozen": -3.000000000000025,
+        "unit": "bp"
+      }
+    },
+    "schedule_utc": {
+      "boj_speech": "2026-11-30T01:05:00.000Z",
+      "ism_mfg": "2026-12-01T15:00:00.000Z",
+      "ism_services": "2026-12-03T15:00:00.000Z",
+      "jolts": "2026-12-01T15:00:00.000Z",
+      "payroll": "2026-12-04T13:30:00.000Z"
+    },
+    "boj_speech_hours_after_tokyo_open": 1.0833333333333333
+  },
+  "execution": {
+    "method": "Actual deterministic V8 audit executed twice with numerical assertions, using pinned real staging and frozen forecast/model input. No new draws, refit, or forecast.",
+    "ci": {
+      "run_id": 46131125732,
+      "commit": "0025bd54743f8e595a4268878a3e3eb59f1eed69",
+      "conclusion": "success",
+      "python": [
+        "3.10",
+        "3.12"
+      ],
+      "nov28_replay_step": "success for both"
+    }
+  },
+  "limitations": [
+    "SIFMA recommendations independently confirm cross-asset holiday mismatch, but do not authenticate all actual Treasury/H15 data collection times, independent source identity or all unscheduled closures. Historical 1311-day calendar crosscheck is provisional; missing Nov20 observation was later received and remains separate; never backfill a live origin.",
+    "The latest DGS10 page retrieved today shows Nov24 although yesterday's captured page showed Nov25. Treat as inconsistent stale page snapshots, not a revision or proof that the source deleted data. No live source splice.",
+    "The first scheduled parallel origin was missed. Current launch_lock() requires policy.first_origin; import_panel() derives scales only at 2026-11-28 and cumulative() requires first consecutive origin. A future launch requires explicitly versioned, prospective amendment/new cohort before outcomes, with common source and calendar/time gates; no automatic policy change, no backfill.",
+    "The official OPEC meeting outcome was not verified by as-of. Reuters expectation is not the outcome. No new macro actuals or scores today; ISM/BLS dates and BoJ event only."
+  ],
+  "replay_script": "research/scripts/audit_2026_11_29_calendar_scenarios.js",
+  "historical_archives_modified": false,
+  "model_promoted": false
+}
