@@ -1,0 +1,404 @@
+{
+  "record_type": "FinanceSim daily retrospective dependence audit and first-vintage policy/macro observations",
+  "as_of_utc": "2026-11-30T09:36:24.930Z",
+  "model_base_commit": "c71e9bc5b39262ac2280963b53532a119db9ab78",
+  "frozen_forecast_model_source_commit": "bb1d988103f44d43f9e6aa5cc8084362c55b8e44",
+  "seed": 20261130,
+  "source_forecast_seed": 20261128,
+  "inputs": {
+    "staging": {
+      "path": "research/parallel/data/2026-11-21-history-staging-correction03.json",
+      "blob_sha": "c704801f76c99eada73f1ee787de4803afdae503"
+    },
+    "forecast": {
+      "path": "research/weekly/2026-11-28-forecast.json",
+      "blob_sha": "a6595d9c7b05285a70690b8de854815a3f87db70"
+    },
+    "input": {
+      "path": "research/inputs/2026-11-28-1200-snapshot.json",
+      "blob_sha": "2898dcae55fc4c76b72ad0a0a4533e1ed0fb9c65"
+    },
+    "prior": {
+      "path": "research/experiments/2026-11-23-historical-joint-us-equity-tail-audit.json",
+      "blob_sha": "621d9303f988bff9850b57499e5ca825650e4428"
+    }
+  },
+  "historical_acquired_at": "2026-11-21T05:53:18.302427+00:00",
+  "source_channels": {
+    "sp500": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=10y&interval=1d",
+    "nasdaq100": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=10y&interval=1d",
+    "us10y": "https://fred.stlouisfed.org/data/DGS10.txt"
+  },
+  "observations": {
+    "china": {
+      "publication": "2026-11-30T09:30:00+08:00",
+      "previous_publication": "2026-10-31T09:30:00+08:00",
+      "current": {
+        "manufacturing": 49.4,
+        "nonmanufacturing": 49.7,
+        "composite": 50,
+        "production": 50.5,
+        "new_orders": 49.4,
+        "employment": 48.3,
+        "nonmanufacturing_new_orders": 45.7,
+        "nonmanufacturing_input_prices": 49.1,
+        "services": 49.7,
+        "construction": 49.5,
+        "manufacturing_input_prices": 49.5,
+        "manufacturing_output_prices": 46.3
+      },
+      "previous_first": {
+        "manufacturing": 49.3,
+        "nonmanufacturing": 49.7,
+        "composite": 49.7,
+        "production": 49.8,
+        "new_orders": 49.4,
+        "employment": 48.4,
+        "nonmanufacturing_new_orders": 44.4,
+        "nonmanufacturing_input_prices": 51.5,
+        "services": 50,
+        "construction": 48
+      },
+      "previous_as_reported_now": {
+        "manufacturing": 49.3,
+        "nonmanufacturing": 49.7,
+        "composite": 49.7,
+        "production": 49.8,
+        "new_orders": 49.4,
+        "employment": 48.4,
+        "nonmanufacturing_new_orders": 44.4,
+        "nonmanufacturing_input_prices": 51.5,
+        "services": 50,
+        "construction": 48
+      },
+      "note": "November first release; October first retrieved independently. November manufacturing input/output diffusion indexes fell 7.3/5.4 points per November commentary; no separate October first-vintage verification of these two fields. No consensus surprise inferred."
+    },
+    "boj": {
+      "speech_date": "2026-11-30",
+      "scheduled_time": "2026-11-30T10:05:00+09:00",
+      "exact_publication_time": null,
+      "policy_rate": 1.25,
+      "underlying_cpi_assessment": 2,
+      "note": "Governor describes underlying inflation roughly consistent with 2%, accommodation remains and further hikes depend on conditions; explicitly includes next meeting in decisions. Simple policy minus assessed underlying inflation is not a market real interest rate. No hike decision or probability inferred."
+    },
+    "opec": {
+      "statement_date": "2026-11-29",
+      "exact_publication_time": null,
+      "next_ministerial": "2027-06-06",
+      "msc_consultation_end": "2027-03-31",
+      "new_numeric_production_target_announced": null,
+      "note": "42nd ONOMM statement endorses MSC assessment as 2027 baseline reference, some consultations continue through March, future production levels to be decided June 6 or earlier. No numeric aggregate target in statement; cannot infer zero production change, extension or realized supply shock. Nov29 prior record remains unchanged."
+    },
+    "nikkei": {
+      "date": "2026-11-30",
+      "close": 60070.75,
+      "open": 59289.52,
+      "high": 60089.26,
+      "low": 59279.14,
+      "close_time": "2026-11-30T15:30:00+09:00",
+      "note": "Issuer page explicitly final close, not weekly settlement"
+    },
+    "fred": {
+      "sp500": {
+        "date": "2026-11-25",
+        "value": 7182.78,
+        "updated": "2026-11-27T10:12:00-06:00"
+      },
+      "nasdaq100": {
+        "date": "2026-11-27",
+        "value": 26726.39,
+        "updated": "2026-11-27T22:38:00-06:00"
+      },
+      "us10y": {
+        "date": "2026-11-24",
+        "value": 4.91,
+        "updated": "2026-11-25T15:16:00-06:00"
+      }
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+      "published": "2026-11-30T09:30:00+08:00"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/sjjd/202611/t20261130_1965954.html",
+      "published": "2026-11-30T09:30:00+08:00"
+    },
+    {
+      "url": "https://www.stats.gov.cn/zwfwck/sjfb/202610/t20261031_1965718.html",
+      "published": "2026-10-31T09:30:00+08:00"
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202610/t20261031_1965719.html",
+      "published": "2026-10-31T09:30:00+08:00"
+    },
+    {
+      "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
+      "published_date": "2026-11-30"
+    },
+    {
+      "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf",
+      "detail": "PDF pages 8–9 (printed 7–8), text and screenshots checked"
+    },
+    {
+      "url": "https://www.boj.or.jp/en/about/calendar/index.htm",
+      "detail": "scheduled speech time, not exact actual release time"
+    },
+    {
+      "url": "https://www.opec.org/pr-detail/628-29-november-2026.html",
+      "statement_date": "2026-11-29"
+    },
+    {
+      "url": "https://indexes.nikkei.co.jp/nkave/index/profile?idx=nk225",
+      "detail": "Nov30 final close"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/DGS10"
+    }
+  ],
+  "output": {
+    "historical": {
+      "cohort_520": {
+        "first": "2016-11-28",
+        "last": "2026-11-09",
+        "eq": {
+          "n": 520,
+          "mean": [
+            0.2649382645451264,
+            0.3774715852729063
+          ],
+          "sd": [
+            2.3740276760926564,
+            2.8604339540662433
+          ],
+          "correlation": 0.9237447461846314,
+          "same_sign": 462
+        },
+        "sp_bond": {
+          "n": 520,
+          "mean": [
+            0.2649382645451264,
+            0.5365384615384616
+          ],
+          "sd": [
+            2.3740276760926564,
+            11.389521751200144
+          ],
+          "correlation": 0.029913564948484215,
+          "same_sign": 262
+        },
+        "ndx_bond": {
+          "n": 520,
+          "mean": [
+            0.3774715852729063,
+            0.5365384615384616
+          ],
+          "sd": [
+            2.8604339540662433,
+            11.389521751200144
+          ],
+          "correlation": -0.012199874128736781,
+          "same_sign": 251
+        },
+        "joint_5pct_left_tail_count": 10
+      },
+      "equity_only_521": {
+        "n": 521,
+        "mean": [
+          0.24789824440768674,
+          0.3567263123036795
+        ],
+        "sd": [
+          2.403424157785229,
+          2.896647803990669
+        ],
+        "correlation": 0.9257607680790496,
+        "same_sign": 463
+      },
+      "last_260_of_520": {
+        "n": 260,
+        "mean": [
+          0.20876277425025372,
+          0.2464586029016995
+        ],
+        "sd": [
+          2.264242196946191,
+          3.0206976105506333
+        ],
+        "correlation": 0.9446507705658788,
+        "same_sign": 238
+      },
+      "first_260_of_520": {
+        "n": 260,
+        "mean": [
+          0.3211137548399987,
+          0.5084845676441128
+        ],
+        "sd": [
+          2.482065066428646,
+          2.690107890360879
+        ],
+        "correlation": 0.9127206644078516,
+        "same_sign": 224
+      },
+      "strict_bond_dates_both_endpoints": {
+        "sp_bond": {
+          "n": 512,
+          "mean": [
+            0.23653341658753207,
+            0.6308593750000001
+          ],
+          "sd": [
+            2.3676155109536965,
+            11.334552443897977
+          ],
+          "correlation": 0.04847559869834714,
+          "same_sign": 259
+        },
+        "ndx_bond": {
+          "n": 512,
+          "mean": [
+            0.3406891445470165,
+            0.6308593750000001
+          ],
+          "sd": [
+            2.8405454235316148,
+            11.334552443897977
+          ],
+          "correlation": 0.008985573675953285,
+          "same_sign": 248
+        }
+      },
+      "bootstrap": {
+        "seed": 20261130,
+        "replicates": 3000,
+        "block_weeks": 4,
+        "method": "circular paired moving blocks, percentile floor indices",
+        "correlation_95_interval": [
+          0.9070153635096203,
+          0.9386854478488281
+        ]
+      }
+    },
+    "frozen_model": {
+      "statistical_equity_correlation": 0,
+      "hybrid_equity_correlation": 0.2263346368159647,
+      "hybrid_sp_bond": 0.07775674544676997,
+      "hybrid_ndx_bond": 0.0828077297285642,
+      "historical_minus_hybrid": 0.6974101093686668,
+      "empirical_interval_excludes_hybrid": true,
+      "empirical_covariance_eq": 6.2729190555851275,
+      "hybrid_event_covariance_eq": 7.636391999999999,
+      "interpretation": "Unconditional historical dependence versus one week's conditional assumed covariance; diagnostic, not a formal equality test or new candidate."
+    },
+    "macro_features": {
+      "china": {
+        "manufacturing": {
+          "change_points": 0.10000000000000142,
+          "distance_from_50": -0.6000000000000014,
+          "prior_revision": 0
+        },
+        "nonmanufacturing": {
+          "change_points": 0,
+          "distance_from_50": -0.29999999999999716,
+          "prior_revision": 0
+        },
+        "composite": {
+          "change_points": 0.29999999999999716,
+          "distance_from_50": 0,
+          "prior_revision": 0
+        },
+        "production": {
+          "change_points": 0.7000000000000028,
+          "distance_from_50": 0.5,
+          "prior_revision": 0
+        },
+        "new_orders": {
+          "change_points": 0,
+          "distance_from_50": -0.6000000000000014,
+          "prior_revision": 0
+        },
+        "employment": {
+          "change_points": -0.10000000000000142,
+          "distance_from_50": -1.7000000000000028,
+          "prior_revision": 0
+        },
+        "nonmanufacturing_new_orders": {
+          "change_points": 1.3000000000000043,
+          "distance_from_50": -4.299999999999997,
+          "prior_revision": 0
+        },
+        "nonmanufacturing_input_prices": {
+          "change_points": -2.3999999999999986,
+          "distance_from_50": -0.8999999999999986,
+          "prior_revision": 0
+        },
+        "services": {
+          "change_points": -0.29999999999999716,
+          "distance_from_50": -0.29999999999999716,
+          "prior_revision": 0
+        },
+        "construction": {
+          "change_points": 1.5,
+          "distance_from_50": -0.5,
+          "prior_revision": 0
+        }
+      },
+      "production_minus_new_orders": 1.1000000000000014,
+      "prior_production_minus_new_orders": 0.3999999999999986,
+      "boj_simple_policy_minus_underlying_inflation_pp": -0.75,
+      "boj_next_meeting_explicitly_in_scope": 1,
+      "opec_new_numeric_production_target_announced": null
+    },
+    "market": {
+      "nikkei_interim_return_percent": 2.315813821268242,
+      "nikkei_reference": 58711.11,
+      "fred": {
+        "sp500": {
+          "quote_date": "2026-11-25",
+          "reference_date": "2026-11-27",
+          "difference": -1.5719103417750513,
+          "unit": "percent of frozen reference"
+        },
+        "nasdaq100": {
+          "quote_date": "2026-11-27",
+          "reference_date": "2026-11-27",
+          "difference": 0,
+          "unit": "percent of frozen reference"
+        },
+        "us10y": {
+          "quote_date": "2026-11-24",
+          "reference_date": "2026-11-27",
+          "difference": -3.000000000000025,
+          "unit": "bp"
+        }
+      }
+    },
+    "scoring": "No China PMI, BOJ speech or OPEC statement is a frozen group A target; Monday cash close is not Friday settlement. No new formal score."
+  },
+  "execution": {
+    "engine": "V8 JavaScript",
+    "status": "actual retrospective historical paired block bootstrap and analytic model covariance; two identical executions; assertions passed",
+    "script": "research/scripts/audit_2026_11_30_dependence.js",
+    "previous_ci": {
+      "run_id": 46248145687,
+      "python_3_10": "success",
+      "python_3_12": "success"
+    },
+    "new_full_ci": "not verified"
+  },
+  "interpretation": [
+    "Low modeled equity dependence was identified yesterday. Test against fixed historical cohort, with 521-equity-only and half-sample sensitivity; joint shocks important for aggregate-risk calculations. Do not fit next week's covariance to the observed latest week or claim predictive calibration. Historical data are retrospective vendor snapshots, not vintage-proof; bond endpoints can differ, so sensitivity requires both endpoints matched.",
+    "China production recovery without new-order recovery; nonmanufacturing demand still below 50. No mechanically mapped scenario probability. BOJ and OPEC are event context, not frozen targets, and cannot isolate causality in Nikkei daily return.",
+    "Parallel v1 missed first origin; keep non-launch and preregister a distinct prospective version after common-source/calendar/receipt gates met. No retrospective backfill."
+  ],
+  "frozen_forecasts_modified": false,
+  "promotion_eligible": false
+}
