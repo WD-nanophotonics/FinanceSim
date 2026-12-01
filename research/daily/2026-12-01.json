@@ -1,0 +1,370 @@
+{
+  "record_type": "daily_dependence_variance_factorial_diagnostic",
+  "as_of_utc": "2026-12-01T10:28:04.607Z",
+  "source_access_window_utc": [
+    "2026-12-01T10:25:12Z",
+    "2026-12-01T10:28:04.607Z"
+  ],
+  "model_base_commit": "3ae1c2cfe6b2a8a85b1ee1f7074784c09ba894d0",
+  "frozen_forecast_model_source_commit": "bb1d988103f44d43f9e6aa5cc8084362c55b8e44",
+  "inputs": {
+    "staging": {
+      "path": "research/parallel/data/2026-11-21-history-staging-correction03.json",
+      "blob_sha": "c704801f76c99eada73f1ee787de4803afdae503"
+    },
+    "input": {
+      "path": "research/inputs/2026-11-28-1200-snapshot.json",
+      "blob_sha": "2898dcae55fc4c76b72ad0a0a4533e1ed0fb9c65"
+    },
+    "forecast": {
+      "path": "research/weekly/2026-11-28-forecast.json",
+      "blob_sha": "a6595d9c7b05285a70690b8de854815a3f87db70"
+    },
+    "prior": {
+      "path": "research/daily/2026-11-30.json",
+      "blob_sha": "82718192387851466736539cd6d9389291f6cccb"
+    }
+  },
+  "observations": {
+    "market": {
+      "sp500": {
+        "date": "2026-11-30",
+        "value": 7344.73,
+        "prior": 7297.49,
+        "updated": "2026-11-30T20:00:00-06:00",
+        "url": "https://fred.stlouisfed.org/series/SP500"
+      },
+      "nasdaq100": {
+        "date": "2026-11-30",
+        "value": 27065.43,
+        "prior": 26726.39,
+        "updated": "2026-11-30T22:38:00-06:00",
+        "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+      },
+      "nikkei225": {
+        "date": "2026-12-01",
+        "value": 60355.85,
+        "prior": 60070.75,
+        "url": "https://indexes.nikkei.co.jp/en/nkave/archives/data"
+      },
+      "us2y": {
+        "date": "2026-11-30",
+        "value": 4.74,
+        "prior": 4.69
+      },
+      "us10y": {
+        "date": "2026-11-30",
+        "value": 4.93,
+        "prior": 4.94
+      },
+      "us30y": {
+        "date": "2026-11-30",
+        "value": 5.31,
+        "prior": 5.33
+      }
+    },
+    "treasury_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "fred_dgs10": {
+      "date": "2026-11-27",
+      "value": 4.94,
+      "updated": "2026-11-30T15:17:00-06:00",
+      "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    "euro": {
+      "date": "2026-12-01",
+      "release_time": "exact minute not independently verified",
+      "status": "issuer indexed release excerpt retrieved; direct en URL failed; October original and final directly read",
+      "nov_flash": {
+        "headline": 3.7,
+        "energy": 18.1,
+        "services": 3.1,
+        "food": 1.7,
+        "goods": 1.1,
+        "ex_energy": 2.2
+      },
+      "oct_flash": {
+        "headline": 4,
+        "energy": 20.8,
+        "services": 3.3,
+        "food": 1.6,
+        "goods": 1.2,
+        "ex_energy": 2.3
+      },
+      "oct_final": {
+        "headline": 4,
+        "energy": 21,
+        "services": 3.3,
+        "food": 1.5,
+        "goods": 1.2,
+        "ex_energy": 2.3
+      },
+      "sources": [
+        "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+        "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-04112026-ap",
+        "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-18112026-ap"
+      ],
+      "note": "October final ex-energy from November issuer excerpt; use no core estimate not retrieved."
+    },
+    "japan_pmi": {
+      "date": "2026-12-01",
+      "scheduled": "2026-12-01T09:30:00+09:00",
+      "nov_flash": 53.7,
+      "nov_final": 53.6,
+      "oct_final": 53.3,
+      "source": "https://www.investing.com/news/economic-indicators/japan-manufacturing-growth-picks-up-in-november-pmi-shows-5057190",
+      "status": "Reuters secondary; issuer original release not recovered; October first vintage unknown"
+    },
+    "events": {
+      "ism_mfg": {
+        "scheduled": "2026-12-01T10:00:00-05:00",
+        "source": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/",
+        "actual": null
+      },
+      "jolts": {
+        "scheduled": "2026-12-01T10:00:00-05:00",
+        "source": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "actual": null
+      },
+      "payroll": {
+        "scheduled": "2026-12-04T08:30:00-05:00",
+        "source": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "actual": null
+      }
+    },
+    "conflicting_secondary": "247wallst.com December1 summary 4.94% +9bp is not a matching Nov30 Treasury dated observation; exclude."
+  },
+  "output": {
+    "historical": {
+      "n": 520,
+      "mean": [
+        0.2649382645451264,
+        0.3774715852729063
+      ],
+      "sd": [
+        2.3740276760926564,
+        2.8604339540662433
+      ],
+      "rho": 0.9237447461846312,
+      "tail_counts": [
+        11,
+        15,
+        10
+      ],
+      "tail_probabilities": [
+        0.021153846153846155,
+        0.028846153846153848,
+        0.019230769230769232
+      ],
+      "cohort_end": "2026-11-13",
+      "unconditional_sample": true
+    },
+    "frozen_variance": {
+      "innovation_sd": [
+        4.2,
+        6.2
+      ],
+      "event_variance": [
+        4.847715999999999,
+        12.180804
+      ],
+      "event_covariance": 7.636391999999999,
+      "total_variance": [
+        22.487716,
+        50.62080400000001
+      ],
+      "empirical_variance": [
+        5.636007406853898,
+        8.182082405575043
+      ],
+      "innovation_variance_needed_to_match_historical": [
+        0.7882914068538991,
+        -3.998721594424957
+      ],
+      "event_covariance_vs_historical": 1.3634729444148732,
+      "note": "If a residual variance is negative, keeping frozen event amplitudes and matching unconditional historical variance is impossible with independent additive event/innovation terms. Conditional forecast variance need not equal historical variance."
+    },
+    "factorial": {
+      "seed": 20261201,
+      "draws": 200000,
+      "threshold_percent": -5,
+      "zero_drift": true,
+      "scenario_shocks": false,
+      "common_random_numbers": true,
+      "results": [
+        {
+          "name": "frozen_sd_independent",
+          "s": [
+            4.2,
+            6.2
+          ],
+          "r": 0,
+          "tail_counts": [
+            23201,
+            41780,
+            4873
+          ],
+          "tail_probabilities": [
+            0.116005,
+            0.2089,
+            0.024365
+          ],
+          "joint_mc_se": 0.00034475604980188526,
+          "realized_correlation": 0.001065801371635762
+        },
+        {
+          "name": "frozen_sd_empirical_rho",
+          "s": [
+            4.2,
+            6.2
+          ],
+          "r": 0.9237447461846312,
+          "tail_counts": [
+            23201,
+            41560,
+            21516
+          ],
+          "tail_probabilities": [
+            0.116005,
+            0.2078,
+            0.10758
+          ],
+          "joint_mc_se": 0.0006928439348078324,
+          "realized_correlation": 0.9232372883694036
+        },
+        {
+          "name": "historical_sd_independent",
+          "s": [
+            2.3740276760926564,
+            2.8604339540662433
+          ],
+          "r": 0,
+          "tail_counts": [
+            3357,
+            8009,
+            120
+          ],
+          "tail_probabilities": [
+            0.016785,
+            0.040045,
+            0.0006
+          ],
+          "joint_mc_se": 0.00005475582160830024,
+          "realized_correlation": 0.0010658013716357832
+        },
+        {
+          "name": "historical_sd_empirical_rho",
+          "s": [
+            2.3740276760926564,
+            2.8604339540662433
+          ],
+          "r": 0.9237447461846312,
+          "tail_counts": [
+            3357,
+            7893,
+            2918
+          ],
+          "tail_probabilities": [
+            0.016785,
+            0.039465,
+            0.01459
+          ],
+          "joint_mc_se": 0.0002681150117020679,
+          "realized_correlation": 0.923237288369405
+        }
+      ],
+      "interpretation": "Synthetic Gaussian draws parameterized by real staged history and frozen assumed sigmas. No candidate forecast, no tuning, not a backtest. Same-threshold historical frequencies descriptive."
+    },
+    "macro": {
+      "euro": {
+        "headline": {
+          "first_to_first": -0.2999999999999998,
+          "relative_to_oct_final": -0.2999999999999998,
+          "oct_revision": 0
+        },
+        "energy": {
+          "first_to_first": -2.6999999999999993,
+          "relative_to_oct_final": -2.8999999999999986,
+          "oct_revision": 0.1999999999999993
+        },
+        "services": {
+          "first_to_first": -0.19999999999999973,
+          "relative_to_oct_final": -0.19999999999999973,
+          "oct_revision": 0
+        },
+        "food": {
+          "first_to_first": 0.09999999999999987,
+          "relative_to_oct_final": 0.19999999999999996,
+          "oct_revision": -0.10000000000000009
+        },
+        "goods": {
+          "first_to_first": -0.09999999999999987,
+          "relative_to_oct_final": -0.09999999999999987,
+          "oct_revision": 0
+        },
+        "ex_energy": {
+          "first_to_first": -0.09999999999999964,
+          "relative_to_oct_final": -0.09999999999999964,
+          "oct_revision": 0
+        }
+      },
+      "japan_pmi": {
+        "final_minus_oct_final": 0.30000000000000426,
+        "final_minus_flash": -0.10000000000000142
+      }
+    },
+    "market": {
+      "sp500": {
+        "unit": "percent",
+        "interim_change": 0.6473458682368927,
+        "daily_change": 0.6473458682368927
+      },
+      "nasdaq100": {
+        "unit": "percent",
+        "interim_change": 1.2685589037651601,
+        "daily_change": 1.2685589037651601
+      },
+      "nikkei225": {
+        "unit": "percent",
+        "interim_change": 2.801411862252312,
+        "daily_change": 0.474607025881979
+      },
+      "us2y": {
+        "unit": "bp",
+        "interim_change": 4.999999999999982,
+        "daily_change": 4.999999999999982
+      },
+      "us10y": {
+        "unit": "bp",
+        "interim_change": -1.0000000000000675,
+        "daily_change": -1.0000000000000675
+      },
+      "us30y": {
+        "unit": "bp",
+        "interim_change": -2.000000000000046,
+        "daily_change": -2.000000000000046
+      }
+    },
+    "curve": {
+      "prior_10y_minus_2y_bp": 25,
+      "current_10y_minus_2y_bp": 18.99999999999995,
+      "stale_fred_10y_error_bp": 1.0000000000000675
+    },
+    "settlement": "All macro targets still pending at cutoff; interim market observations not scored."
+  },
+  "execution": {
+    "actual": "V8 JS audit twice, 200000 common-random-number synthetic Gaussian draws per execution across four fixed cells, assertions passed",
+    "prior_ci": "combined statuses empty; PR-filtered workflow runs empty; full push CI not independently verified",
+    "production_model_replayed": false,
+    "model_fit": false,
+    "seed": 20261201,
+    "raw_source_limitation": "structured source excerpts and URLs, not full HTML; first availability not inferred from update clocks"
+  },
+  "interpretation": [
+    "Separate marginal scale from dependence: compare same threshold at each fixed sigma and rho. Do not select the best historical cell; Gaussian tails and conditional volatility need prospective tests.",
+    "Test future registered dynamic volatilities and residual dependence separately; calibrate event amplitude only under an independent prospective policy to avoid double-counting.",
+    "Eurozone disinflation supports lower inflation-pressure feature but no inferred ECB action; Japan PMI secondary indicates modest improvement, with flash revision negative. No direct causal inference from market moves.",
+    "Parallel v1 not-launched remains unchanged."
+  ],
+  "frozen_forecasts_modified": false,
+  "promotion_eligible": false
+}
