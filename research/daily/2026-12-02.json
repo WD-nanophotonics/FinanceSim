@@ -1,0 +1,296 @@
+{
+  "record_type": "daily_first_release_partial_score_and_covariance_budget",
+  "as_of_utc": "2026-12-02T09:31:27.165Z",
+  "source_access_window_utc": [
+    "2026-12-02T09:30:08Z",
+    "2026-12-02T09:31:27.165Z"
+  ],
+  "model_base_commit": "00ee17fe71090169579b89b0f23b6bc856a6d539",
+  "frozen_model_source_commit": "bb1d988103f44d43f9e6aa5cc8084362c55b8e44",
+  "inputs": {
+    "prior": {
+      "path": "research/daily/2026-12-01.json",
+      "blob_sha": "f9a12e4276697e133ad125b60cdc5aaa66de15c8"
+    },
+    "forecast": {
+      "path": "research/weekly/2026-11-28-forecast.json",
+      "blob_sha": "a6595d9c7b05285a70690b8de854815a3f87db70"
+    }
+  },
+  "observations": {
+    "release_at": "2026-12-01T10:00:00-05:00",
+    "ism": {
+      "first": 55.4,
+      "previous_first": 55.5,
+      "previous_current": 55.5,
+      "subindices": {
+        "orders": [
+          55.5,
+          56.9
+        ],
+        "production": [
+          59,
+          54.8
+        ],
+        "employment": [
+          52.4,
+          54.2
+        ],
+        "prices": [
+          75.2,
+          70.2
+        ],
+        "deliveries": [
+          59.1,
+          60.2
+        ],
+        "inventories": [
+          51.4,
+          51
+        ]
+      },
+      "sources": [
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/",
+        "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/"
+      ],
+      "time_quality": "issuer scheduled time; independent first availability not measured"
+    },
+    "jolts": {
+      "first": 7739,
+      "previous_first": 7523,
+      "previous_current": 7525,
+      "unit": "thousands seasonally adjusted",
+      "sources": [
+        "https://www.bls.gov/news.release/jolts.htm",
+        "https://www.bls.gov/news.release/jolts.t01.htm",
+        "https://www.bls.gov/news.release/archives/jolts_11032026.htm"
+      ],
+      "release_id": "USDL-26-1744"
+    },
+    "market": {
+      "nasdaq100": {
+        "date": "2026-12-01",
+        "value": 27523.77,
+        "previous": 27065.43,
+        "updated": "2026-12-01T22:37:00-06:00",
+        "source": "https://fred.stlouisfed.org/series/NASDAQ100"
+      },
+      "nikkei225": {
+        "date": "2026-12-02",
+        "value": 60632.73,
+        "previous": 60355.85,
+        "source": "https://indexes.nikkei.co.jp/en/nkave/archives/data"
+      },
+      "sp500": {
+        "date": "2026-11-30",
+        "value": 7344.73,
+        "updated": "2026-11-30T20:00:00-06:00",
+        "source": "https://fred.stlouisfed.org/series/SP500",
+        "dec01_unverified_secondary": [
+          {
+            "value": 7404.2,
+            "source": "https://portfolio-terminal.com/markets/stock-market-close/december-1-2026"
+          },
+          {
+            "value": 7405.35,
+            "source": "https://edison-dividends.com/articles/market-insights/sp500-market-close-2026-12-01/"
+          }
+        ]
+      },
+      "us10y": {
+        "date": "2026-11-30",
+        "value": 4.93,
+        "updated": "2026-12-01T15:16:00-06:00",
+        "source": "https://fred.stlouisfed.org/series/DGS10",
+        "status": "matches previously acquired Nov30 Treasury; Dec1 official row not recovered; no intraday substitute"
+      }
+    }
+  },
+  "output": {
+    "covariance_budget": {
+      "historical": [
+        [
+          5.636007406853898,
+          6.272919055585126
+        ],
+        [
+          6.272919055585126,
+          8.182082405575043
+        ]
+      ],
+      "event": [
+        [
+          4.847715999999999,
+          7.636391999999999
+        ],
+        [
+          7.636391999999999,
+          12.180804
+        ]
+      ],
+      "max_common_event_covariance_multiplier": 0.5590769089793034,
+      "max_common_event_amplitude_multiplier": 0.7477144568478687,
+      "diagonal_only_max_multiplier": 0.6717194042014831,
+      "residual_at_bound": {
+        "v1": 2.925761329964386,
+        "v2": 1.3720761563723087,
+        "cov": 2.003588620470846,
+        "det": 8.881784197001252e-16
+      },
+      "residual_at_original": {
+        "v1": 0.7882914068538991,
+        "v2": -3.998721594424957,
+        "cov": -1.3634729444148732,
+        "det": -5.01121634143768
+      },
+      "independent_residual_required_multiplier": 0.8214506347480756,
+      "residual_at_independent_requirement": {
+        "v1": 1.653848021575497,
+        "v2": -1.8238467719668545,
+        "cov": 0,
+        "det": -3.0163653754742388
+      },
+      "interpretation": "Mathematical diagnostic conditional on matching historical unconditional covariance exactly. Scale event impacts by common factor, hold Bernoulli probabilities fixed. Correlated residual allowed for PSD bound. No proposed production parameter or out-of-sample validation."
+    },
+    "macro": {
+      "scoring": {
+        "ism_mfg_dec01": {
+          "actual": -0.10000000000000142,
+          "relative_to_revised": -0.10000000000000142,
+          "previous_revision": 0,
+          "unit": "index_points",
+          "arms": {
+            "llm": {
+              "absolute_error": 0.3999999999999986,
+              "direction_brier": 0.16000000000000003,
+              "coverage": {
+                "50": true,
+                "80": true,
+                "90": true
+              },
+              "interval_score": {
+                "50": 2.4822,
+                "80": 4.7162,
+                "90": 6.053
+              }
+            },
+            "statistical": {
+              "absolute_error": 0.10000000000000142,
+              "direction_brier": 0.25,
+              "coverage": {
+                "50": true,
+                "80": true,
+                "90": true
+              },
+              "interval_score": {
+                "50": 2.1584,
+                "80": 4.101,
+                "90": 5.2636
+              }
+            },
+            "hybrid": {
+              "absolute_error": 0.2999999999999986,
+              "direction_brier": 0.16104169,
+              "coverage": {
+                "50": true,
+                "80": true,
+                "90": true
+              },
+              "interval_score": {
+                "50": 2.1584000000000003,
+                "80": 4.101,
+                "90": 5.2636
+              }
+            }
+          }
+        },
+        "jolts_oct_dec01": {
+          "actual": 216,
+          "relative_to_revised": 214,
+          "previous_revision": 2,
+          "unit": "thousands_openings",
+          "arms": {
+            "llm": {
+              "absolute_error": 289,
+              "direction_brier": 0.31360000000000005,
+              "coverage": {
+                "50": false,
+                "80": true,
+                "90": true
+              },
+              "interval_score": {
+                "50": 613.0358,
+                "80": 1031.649,
+                "90": 1324.1072
+              }
+            },
+            "statistical": {
+              "absolute_error": 216,
+              "direction_brier": 0.25,
+              "coverage": {
+                "50": true,
+                "80": true,
+                "90": true
+              },
+              "interval_score": {
+                "50": 472.1428,
+                "80": 897.086,
+                "90": 1151.3976
+              }
+            },
+            "hybrid": {
+              "absolute_error": 259,
+              "direction_brier": 0.3012912099999999,
+              "coverage": {
+                "50": false,
+                "80": true,
+                "90": true
+              },
+              "interval_score": {
+                "50": 563.8571999999999,
+                "80": 897.086,
+                "90": 1151.3976
+              }
+            }
+          }
+        }
+      },
+      "partial_mean_direction_brier": {
+        "llm": 0.23680000000000004,
+        "statistical": 0.25,
+        "hybrid": 0.23116644999999997
+      },
+      "ism_subindex_changes": {
+        "orders": 1.3999999999999986,
+        "production": -4.200000000000003,
+        "employment": 1.8000000000000043,
+        "prices": -5,
+        "deliveries": 1.1000000000000014,
+        "inventories": -0.3999999999999986
+      }
+    },
+    "market": {
+      "nasdaq100": {
+        "daily": 1.6934517574632935,
+        "since_frozen": 2.983493094278722
+      },
+      "nikkei225": {
+        "daily": 0.4587459210664724,
+        "since_frozen": 3.27300914596913
+      }
+    }
+  },
+  "execution": {
+    "engine": "V8 JavaScript",
+    "seed": null,
+    "actual": "audit function executed twice; identical output and PSD/vintage assertions passed",
+    "standalone_replay": "research/scripts/audit_2026_12_02_covariance_budget.js",
+    "limitations": "Standalone node CLI not executed in this run; no new simulation, fit, production code changes, or formal weekly settlement. Prior CI 46626881426 verified success Python 3.10 and 3.12; Dec1 audit not a dedicated CI step."
+  },
+  "interpretation": [
+    "JOLTS increased despite both subjective arms expecting a decline; headline ISM marginally lower, new orders and employment improved while prices and production fell. Weak ISM/JOLTS growth-scare hypothesis not supported by these two observations alone; no causal attribution or update to frozen scenarios.",
+    "No cross-unit MAE; two correlated macro observations are insufficient for model selection. Other five macro targets pending. Markets interim only, missing Dec1 S&P and Treasury not scored.",
+    "Parallel v1 non-launch unchanged. No retrospective launch or selection. PSD bound is a feasibility check, not calibrated impact amplitude."
+  ]
+}
