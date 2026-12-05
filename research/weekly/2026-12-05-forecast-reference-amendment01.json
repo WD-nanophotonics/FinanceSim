@@ -1,0 +1,18 @@
+{
+  "record_type": "append_only_reference_amendment_no_forecast_change",
+  "forecast_path": "research/weekly/2026-12-05-forecast.json",
+  "forecast_commit": "14d30e85662795b1ecd4ed137b8a3a174a235cdc",
+  "information_cutoff": "2026-12-05T12:00:00+09:00",
+  "actual_access_date": "2026-12-05",
+  "source_url": "https://home.treasury.gov/?trk=public_post_comment-text",
+  "source_observation_date": "2026-12-04",
+  "official_table_publication_metadata_utc": "2026-12-04T20:46:00Z",
+  "reference_levels": {
+    "us2y": 4.79,
+    "us10y": 5.01,
+    "us30y": 5.37
+  },
+  "forecast_points_probabilities_intervals_changed": false,
+  "rule": "Only use these same series levels to evaluate original frozen changes. No new outcome information from Dec7–11 was used; source recovery post noon, not eligible as on-time origin. Preserve original null fields and all original forecasts, assess as late prospective cohort separately.",
+  "yield_abs": "Derived from original 10Y change forecast and same amended reference; no risk probabilities changed."
+}
