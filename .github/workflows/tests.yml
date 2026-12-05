@@ -276,3 +276,32 @@ jobs:
           assert len(v['rows'])==26 and [v['groups'][k]['strict_n'] for k in 'ABC']==[7,3,8]
           assert all(set(z['arms'])=={'llm','statistical','hybrid'} for g in ('macro_forecasts','market_forecasts','risk_forecasts') for z in f[g].values())
           PY
+
+      - name: Replay December 5 prospective forecast and corrected verification
+        run: |
+          node research/scripts/generate_2026_12_05.js research/inputs/2026-12-05-1200-snapshot.json > /tmp/dec05_forecast.json
+          node research/scripts/score_2026_12_05_corrected.js > /tmp/dec05_verification.json
+          python - <<'PY'
+          import json, math
+          def equal(a,b):
+              if isinstance(a,dict):
+                  assert isinstance(b,dict) and a.keys()==b.keys(), (a.keys(),b.keys())
+                  for k in a: equal(a[k],b[k])
+              elif isinstance(a,list):
+                  assert isinstance(b,list) and len(a)==len(b)
+                  for x,y in zip(a,b): equal(x,y)
+              elif type(a) in (float,int) and type(b) in (float,int):
+                  assert math.isclose(a,b,rel_tol=1e-12,abs_tol=1e-12), (a,b)
+              else: assert a==b, (a,b)
+          f=json.load(open('/tmp/dec05_forecast.json'))
+          v=json.load(open('/tmp/dec05_verification.json'))
+          equal(f,json.load(open('research/weekly/2026-12-05-forecast.json')))
+          stored=json.load(open('research/weekly/2026-12-05-verification-correction01.json'))
+          for field in ('supersedes','correction_reason'): stored.pop(field)
+          equal(v,stored)
+          assert f['seed']==20261205 and f['draws']==20000
+          assert f['created_after_cutoff'] is True
+          assert len(f['macro_forecasts'])==5 and len(f['market_forecasts'])==12 and len(f['risk_forecasts'])==5
+          assert len(v['rows'])==24 and [v['groups'][k]['n'] for k in 'ABC']==[7,5,10]
+          assert all(set(z['arms'])=={'llm','statistical','hybrid'} for g in ('macro_forecasts','market_forecasts','risk_forecasts') for z in f[g].values())
+          PY
