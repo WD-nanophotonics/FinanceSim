@@ -1,0 +1,17 @@
+{
+  "record_type": "weekly_publication_receipt",
+  "information_cutoff": "2026-12-05T12:00:00+09:00",
+  "forecast_path": "research/weekly/2026-12-05-forecast.json",
+  "forecast_blob_sha": "be7495785afa61e462b97c0a950fe5510aa61a4d",
+  "forecast_commit": "14d30e85662795b1ecd4ed137b8a3a174a235cdc",
+  "git_commit_timestamp": "2026-12-05T03:05:47Z",
+  "on_time": false,
+  "forecast_draws": 20000,
+  "seed": 20261205,
+  "generator_commit": "e6688de0819e5f73f6c2953407aca803bb85ad5c",
+  "verification_path": "research/weekly/2026-12-05-verification-correction01.json",
+  "verification_blob_sha": "4d7ac0f86db2abded1220850eaff3722c52c4105",
+  "verification_commit": "4fb48f86a7586cd2114e5fb764557508e5a08e0a",
+  "reference_amendment_commit": "3779c151e1680ee7c368f7601aa150f471c42e2a",
+  "limitations": "Git commit time is a receipt, not independent proof of source availability. All retrieved observations predate cutoff, exact acquisition minute not certified. The initial null Treasury reference was filled in an append-only amendment with no change to forecast distributions."
+}
