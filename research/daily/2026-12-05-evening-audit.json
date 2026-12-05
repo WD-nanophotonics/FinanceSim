@@ -1,0 +1,757 @@
+{
+  "record_type": "append_only_evening_weekly_audit",
+  "as_of": "2026-12-05T10:15:51.385Z",
+  "source_commit": "8750324c31e2beb19198d1e61f187d88ba3f139d",
+  "source_artifacts": {
+    "forecast": {
+      "path": "research/weekly/2026-11-28-forecast.json",
+      "blob_sha": "a6595d9c7b05285a70690b8de854815a3f87db70"
+    },
+    "verification": {
+      "path": "research/weekly/2026-12-05-verification-correction01.json",
+      "blob_sha": "4d7ac0f86db2abded1220850eaff3722c52c4105"
+    },
+    "prior": {
+      "path": "research/weekly/2026-11-28-verification.json",
+      "blob_sha": "0c561713404f34ab5c12158bafe7f84743df12e9"
+    },
+    "ledger": {
+      "path": "research/experiments/2026-11-21-cumulative-26wk-ledger.json",
+      "blob_sha": "140b6153434f06b5f91bde58ad64698aea1d4655"
+    }
+  },
+  "prior_daily": "research/daily/2026-12-05.json",
+  "execution": {
+    "engine": "V8",
+    "seed": null,
+    "actual": "Independent audit executed twice; identical output, per-row and aggregate Brier assertions passed. Standalone Node CLI not run in this iteration.",
+    "script": "research/scripts/audit_2026_12_05_evening.js",
+    "ci_prior": {
+      "run": 47471498236,
+      "sha": "8750324c31e2beb19198d1e61f187d88ba3f139d",
+      "python_versions": [
+        "3.10",
+        "3.12"
+      ],
+      "result": "success; both jobs explicitly passed Dec5 forecast and corrected verification replay, unit tests, historical integrity and parallel gate"
+    },
+    "no_new_forecast": true
+  },
+  "new_source_checks": [
+    {
+      "source": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "publication": "2026-12-04T08:30:00-05:00",
+      "observations": {
+        "payroll_k": -6,
+        "unemployment_pct": 4,
+        "participation_pct": 61.8,
+        "employment_population_pct": 59.3,
+        "oct_payroll_revised_k": 144,
+        "sept_prior_k": 60,
+        "sept_revised_k": 3,
+        "average_hourly_earnings_mom_pct": 0.2,
+        "yoy_pct": 3
+      }
+    },
+    {
+      "source": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
+      "publication": "2026-11-06T08:30:00-05:00",
+      "observations": {
+        "oct_payroll_first_k": 165,
+        "unemployment_pct": 4.1
+      }
+    },
+    {
+      "source": "https://www.dol.gov/index.php/newsroom/releases?agency=39&page=0&state=All&topic=All&year=all",
+      "publication": "2026-12-03T08:30:00-05:00",
+      "observations": {
+        "claims_k": 181,
+        "previous_first_k": 189,
+        "previous_revised_k": 191,
+        "moving_average_k": 194
+      }
+    },
+    {
+      "source": "https://www.dallasfed.org/research/wei?d=1&s=tw",
+      "publication": "2026-12-03 (exact hour not certified)",
+      "observations": {
+        "nov28": 3.75,
+        "nov21_revised": 3.52,
+        "thirteen_week_mean": 3.2
+      }
+    },
+    {
+      "source": "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-12/ism-pmi-reports-roundup-november-2026-services/",
+      "publication": "2026-12-03",
+      "observations": {
+        "pmi": 55.8,
+        "prior": 54.5,
+        "orders": 61.9,
+        "employment": 48.9,
+        "prices": 68.5
+      }
+    },
+    {
+      "source": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261204&idx=nk225",
+      "observation_date": "2026-12-04",
+      "close": 59944.73
+    },
+    {
+      "source": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "observation_date": "2026-12-04",
+      "sp500_close": 7297.07,
+      "secondary": true
+    },
+    {
+      "source": "https://fred.stlouisfed.org/series/SP500",
+      "latest_date": "2026-12-03",
+      "latest_value": 7405.98,
+      "page_updated": "2026-12-04T10:10:00-06:00"
+    },
+    {
+      "source": "https://fred.stlouisfed.org/series/NASDAQ100",
+      "latest_date": "2026-12-04",
+      "latest_value": 26895.39,
+      "page_updated": "2026-12-04T22:38:00-06:00",
+      "note": "13:38 JST Dec5, after noon; confirms Yahoo quote retrospectively, no proof of first availability"
+    },
+    {
+      "source": "https://fred.stlouisfed.org/series/DGS10",
+      "latest_date": "2026-12-03",
+      "latest_value": 5.08,
+      "page_updated": "2026-12-04T15:16:00-06:00"
+    },
+    {
+      "source": "https://home.treasury.gov/?trk=organization_guest_main-feed-card-text",
+      "observation_date": "2026-12-04",
+      "observations": {
+        "us2y": 4.79,
+        "us10y": 5.01,
+        "us30y": 5.37
+      },
+      "note": "Dated Treasury homepage search-index excerpt re-obtained; direct HTML variant did not show 5.01. Not independent evidence of noon access."
+    },
+    {
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "publication": "2026-10-28T14:00:00-04:00",
+      "observations": {
+        "target_lower_pct": 3.75,
+        "target_upper_pct": 4,
+        "hike_dissenters": 2
+      }
+    },
+    {
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "event": "FOMC decision 2026-12-09T14:00:00-05:00"
+    },
+    {
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "event": "November CPI release 2026-12-10T08:30:00-05:00"
+    }
+  ],
+  "output": {
+    "groups": {
+      "A": {
+        "n": 7,
+        "arms": {
+          "llm": {
+            "brier": 0.27921428571428575,
+            "coverage": {
+              "50": 1,
+              "80": 7,
+              "90": 7
+            },
+            "mean_event_probability": 0.4642857142857143,
+            "event_rate": 0.42857142857142855,
+            "by_unit": {
+              "index_points": {
+                "n": 3,
+                "mae": 0.8233333333333319,
+                "signed_actual_minus_point": 0.8233333333333319,
+                "interval_terms": {
+                  "50": 2.4911333333333294,
+                  "80": 3.655066666666667,
+                  "90": 4.691066666666667
+                }
+              },
+              "thousands_openings": {
+                "n": 1,
+                "mae": 289,
+                "signed_actual_minus_point": 289,
+                "interval_terms": {
+                  "50": 613.0358,
+                  "80": 1031.649,
+                  "90": 1324.1072
+                }
+              },
+              "thousands_persons": {
+                "n": 2,
+                "mae": 62.5,
+                "signed_actual_minus_point": -62.5,
+                "interval_terms": {
+                  "50": 151.4907,
+                  "80": 187.17059999999998,
+                  "90": 240.23090000000002
+                }
+              },
+              "percentage_points": {
+                "n": 1,
+                "mae": 0.19999999999999965,
+                "signed_actual_minus_point": -0.19999999999999965,
+                "interval_terms": {
+                  "50": 0.48979999999999857,
+                  "80": 0.5896,
+                  "90": 0.7565999999999999
+                }
+              }
+            }
+          },
+          "statistical": {
+            "brier": 0.25,
+            "coverage": {
+              "50": 4,
+              "80": 6,
+              "90": 7
+            },
+            "mean_event_probability": 0.5,
+            "event_rate": 0.42857142857142855,
+            "by_unit": {
+              "index_points": {
+                "n": 3,
+                "mae": 0.5966666666666662,
+                "signed_actual_minus_point": 0.5299999999999986,
+                "interval_terms": {
+                  "50": 2.01953333333333,
+                  "80": 3.178266666666667,
+                  "90": 4.079266666666666
+                }
+              },
+              "thousands_openings": {
+                "n": 1,
+                "mae": 216,
+                "signed_actual_minus_point": 216,
+                "interval_terms": {
+                  "50": 472.1428,
+                  "80": 897.086,
+                  "90": 1151.3976
+                }
+              },
+              "thousands_persons": {
+                "n": 2,
+                "mae": 89.5,
+                "signed_actual_minus_point": -89.5,
+                "interval_terms": {
+                  "50": 279.2724,
+                  "80": 312.90360000000004,
+                  "90": 208.8964
+                }
+              },
+              "percentage_points": {
+                "n": 1,
+                "mae": 0.09999999999999964,
+                "signed_actual_minus_point": -0.09999999999999964,
+                "interval_terms": {
+                  "50": 0.2698,
+                  "80": 0.5126,
+                  "90": 0.658
+                }
+              }
+            }
+          },
+          "hybrid": {
+            "brier": 0.2895653271428572,
+            "coverage": {
+              "50": 1,
+              "80": 7,
+              "90": 7
+            },
+            "mean_event_probability": 0.4833,
+            "event_rate": 0.42857142857142855,
+            "by_unit": {
+              "index_points": {
+                "n": 3,
+                "mae": 0.7499999999999987,
+                "signed_actual_minus_point": 0.7499999999999987,
+                "interval_terms": {
+                  "50": 2.3661999999999965,
+                  "80": 3.178266666666667,
+                  "90": 4.079266666666666
+                }
+              },
+              "thousands_openings": {
+                "n": 1,
+                "mae": 259,
+                "signed_actual_minus_point": 259,
+                "interval_terms": {
+                  "50": 563.8571999999999,
+                  "80": 897.086,
+                  "90": 1151.3976
+                }
+              },
+              "thousands_persons": {
+                "n": 2,
+                "mae": 66,
+                "signed_actual_minus_point": -66,
+                "interval_terms": {
+                  "50": 178.3398,
+                  "80": 162.75709999999998,
+                  "90": 208.8964
+                }
+              },
+              "percentage_points": {
+                "n": 1,
+                "mae": 0.16999999999999965,
+                "signed_actual_minus_point": -0.16999999999999965,
+                "interval_terms": {
+                  "50": 0.41019999999999857,
+                  "80": 0.5126,
+                  "90": 0.658
+                }
+              }
+            }
+          }
+        }
+      },
+      "B": {
+        "n": 5,
+        "arms": {
+          "llm": {
+            "brier": 0.2145,
+            "coverage": {
+              "50": 2,
+              "80": 3,
+              "90": 3
+            },
+            "mean_event_probability": 0.43000000000000005,
+            "event_rate": 0,
+            "by_unit": {
+              "percent": {
+                "n": 2,
+                "mae": 4.354994228884092,
+                "signed_actual_minus_point": -4.354994228884092,
+                "interval_terms": {
+                  "50": 9.419976915536367,
+                  "80": 12.349942288840921,
+                  "90": 14.42488457768184
+                }
+              },
+              "basis_points": {
+                "n": 1,
+                "mae": 11.00000000000006,
+                "signed_actual_minus_point": -11.00000000000006,
+                "interval_terms": {
+                  "50": 23,
+                  "80": 41,
+                  "90": 49.5
+                }
+              },
+              "index_count": {
+                "n": 1,
+                "mae": 2.5,
+                "signed_actual_minus_point": -2.5,
+                "interval_terms": {
+                  "50": 7,
+                  "80": 6,
+                  "90": 6
+                }
+              },
+              "binary_0or1": {
+                "n": 1,
+                "mae": 0.1,
+                "signed_actual_minus_point": -0.1,
+                "interval_terms": {
+                  "50": 0,
+                  "80": 1,
+                  "90": 1
+                }
+              }
+            }
+          },
+          "statistical": {
+            "brier": 0.211722734,
+            "coverage": {
+              "50": 1,
+              "80": 2,
+              "90": 3
+            },
+            "mean_event_probability": 0.41977999999999993,
+            "event_rate": 0,
+            "by_unit": {
+              "percent": {
+                "n": 2,
+                "mae": 4.436894228884092,
+                "signed_actual_minus_point": -4.436894228884092,
+                "interval_terms": {
+                  "50": 11.632126915536368,
+                  "80": 15.053192288840922,
+                  "90": 16.704184577681843
+                }
+              },
+              "basis_points": {
+                "n": 1,
+                "mae": 11.302400000000059,
+                "signed_actual_minus_point": -11.302400000000059,
+                "interval_terms": {
+                  "50": 20.54140000000024,
+                  "80": 34.7101,
+                  "90": 43.3476
+                }
+              },
+              "index_count": {
+                "n": 1,
+                "mae": 2.2265,
+                "signed_actual_minus_point": -2.2265,
+                "interval_terms": {
+                  "50": 6,
+                  "80": 13.000000000000002,
+                  "90": 4
+                }
+              },
+              "binary_0or1": {
+                "n": 1,
+                "mae": 0.0746,
+                "signed_actual_minus_point": -0.0746,
+                "interval_terms": {
+                  "50": 0,
+                  "80": 0,
+                  "90": 1
+                }
+              }
+            }
+          },
+          "hybrid": {
+            "brier": 0.27162680000000006,
+            "coverage": {
+              "50": 1,
+              "80": 2,
+              "90": 3
+            },
+            "mean_event_probability": 0.48748,
+            "event_rate": 0,
+            "by_unit": {
+              "percent": {
+                "n": 2,
+                "mae": 5.080544228884092,
+                "signed_actual_minus_point": -5.080544228884092,
+                "interval_terms": {
+                  "50": 13.333176915536368,
+                  "80": 17.205742288840923,
+                  "90": 19.31943457768184
+                }
+              },
+              "basis_points": {
+                "n": 1,
+                "mae": 12.38920000000006,
+                "signed_actual_minus_point": -12.38920000000006,
+                "interval_terms": {
+                  "50": 23.444800000000242,
+                  "80": 36.944300000000005,
+                  "90": 46.033
+                }
+              },
+              "index_count": {
+                "n": 1,
+                "mae": 2.7416,
+                "signed_actual_minus_point": -2.7416,
+                "interval_terms": {
+                  "50": 10,
+                  "80": 14.000000000000002,
+                  "90": 5
+                }
+              },
+              "binary_0or1": {
+                "n": 1,
+                "mae": 0.1362,
+                "signed_actual_minus_point": -0.1362,
+                "interval_terms": {
+                  "50": 0,
+                  "80": 1,
+                  "90": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "C": {
+        "n": 10,
+        "arms": {
+          "llm": {
+            "brier": 0.24427,
+            "coverage": {
+              "50": 9,
+              "80": 10,
+              "90": 10
+            },
+            "mean_event_probability": 0.509,
+            "event_rate": 0.8,
+            "by_unit": {
+              "percent_return": {
+                "n": 7,
+                "mae": 1.9066685960675502,
+                "signed_actual_minus_point": 1.2851621274559386,
+                "interval_terms": {
+                  "50": 8.216996994341143,
+                  "80": 15.369514285714287,
+                  "90": 19.72648571428571
+                }
+              },
+              "basis_points": {
+                "n": 3,
+                "mae": 4.333333333333303,
+                "signed_actual_minus_point": 4.333333333333303,
+                "interval_terms": {
+                  "50": 35.68053333333334,
+                  "80": 67.79406666666667,
+                  "90": 87.01273333333334
+                }
+              }
+            }
+          },
+          "statistical": {
+            "brier": 0.25120528899999994,
+            "coverage": {
+              "50": 9,
+              "80": 10,
+              "90": 10
+            },
+            "mean_event_probability": 0.4997099999999999,
+            "event_rate": 0.8,
+            "by_unit": {
+              "percent_return": {
+                "n": 7,
+                "mae": 1.6586417785422767,
+                "signed_actual_minus_point": 1.247604984598796,
+                "interval_terms": {
+                  "50": 7.736325565769714,
+                  "80": 13.405128571428572,
+                  "90": 17.242300000000004
+                }
+              },
+              "basis_points": {
+                "n": 3,
+                "mae": 7.006266666666636,
+                "signed_actual_minus_point": 7.006266666666636,
+                "interval_terms": {
+                  "50": 31.1084,
+                  "80": 58.77556666666667,
+                  "90": 75.28293333333333
+                }
+              }
+            }
+          },
+          "hybrid": {
+            "brier": 0.26562784100000003,
+            "coverage": {
+              "50": 9,
+              "80": 10,
+              "90": 10
+            },
+            "mean_event_probability": 0.45869,
+            "event_rate": 0.8,
+            "by_unit": {
+              "percent_return": {
+                "n": 7,
+                "mae": 2.5906971674961214,
+                "signed_actual_minus_point": 1.9375621274559387,
+                "interval_terms": {
+                  "50": 8.919311280055428,
+                  "80": 14.69757142857143,
+                  "90": 18.839928571428572
+                }
+              },
+              "basis_points": {
+                "n": 3,
+                "mae": 7.797333333333303,
+                "signed_actual_minus_point": 7.797333333333303,
+                "interval_terms": {
+                  "50": 32.52823333333333,
+                  "80": 61.86393333333333,
+                  "90": 79.1356
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "equity": {
+      "n": 5,
+      "mean_actual": 1.58948279507803,
+      "positive": 3,
+      "arms": {
+        "llm": {
+          "mean_point": -0.12000000000000002,
+          "mae": 2.3932943065989027,
+          "mean_actual_minus_point": 1.70948279507803
+        },
+        "statistical": {
+          "mean_point": 0.0086,
+          "mae": 2.156334306598903,
+          "mean_actual_minus_point": 1.58088279507803
+        },
+        "hybrid": {
+          "mean_point": -1.14692,
+          "mae": 3.185454306598903,
+          "mean_actual_minus_point": 2.73640279507803
+        }
+      }
+    },
+    "paired": {
+      "A": {
+        "weeks": [
+          {
+            "week": "2026-10-24/10-30",
+            "n": 7,
+            "hybrid_delta": -0.06620000000000001,
+            "llm_delta": -0.07163000000000001
+          },
+          {
+            "week": "2026-10-31/11-06",
+            "n": 8,
+            "hybrid_delta": -0.0018000000000000238,
+            "llm_delta": 0.006586999999999982
+          },
+          {
+            "week": "2026-11-07/11-13",
+            "n": 5,
+            "hybrid_delta": -0.056222999999999995,
+            "llm_delta": -0.06544
+          },
+          {
+            "week": "2026-11-14/11-20",
+            "n": 6,
+            "hybrid_delta": -0.044458,
+            "llm_delta": -0.0711
+          },
+          {
+            "week": "2026-11-21/11-27",
+            "n": 7,
+            "hybrid_delta": 0.002975751428571427,
+            "llm_delta": 0.013142857142857178
+          },
+          {
+            "week": "2026-11-28/12-04",
+            "n": 7,
+            "hybrid_delta": 0.03956532714285721,
+            "llm_delta": 0.029214285714285748
+          }
+        ],
+        "hybrid_better_weeks": 4,
+        "llm_better_weeks": 3,
+        "equal_week_hybrid_delta": -0.021023320238095233,
+        "equal_week_llm_delta": -0.026537642857142846
+      },
+      "B": {
+        "weeks": [
+          {
+            "week": "2026-10-31/11-06",
+            "n": 5,
+            "hybrid_delta": -0.054751999999999995,
+            "llm_delta": -0.067545
+          },
+          {
+            "week": "2026-11-07/11-13",
+            "n": 3,
+            "hybrid_delta": -0.03739300000000001,
+            "llm_delta": -0.023249999999999993
+          },
+          {
+            "week": "2026-11-14/11-20",
+            "n": 3,
+            "hybrid_delta": -0.07654100000000003,
+            "llm_delta": -0.129251
+          },
+          {
+            "week": "2026-11-21/11-27",
+            "n": 3,
+            "hybrid_delta": 0.05699958333333327,
+            "llm_delta": 0.006169109999999978
+          },
+          {
+            "week": "2026-11-28/12-04",
+            "n": 5,
+            "hybrid_delta": 0.05990406600000006,
+            "llm_delta": 0.0027772660000000005
+          }
+        ],
+        "hybrid_better_weeks": 3,
+        "llm_better_weeks": 3,
+        "equal_week_hybrid_delta": -0.01035647013333334,
+        "equal_week_llm_delta": -0.0422199248
+      },
+      "C": {
+        "weeks": [
+          {
+            "week": "2026-10-24/10-30",
+            "n": 10,
+            "hybrid_delta": 0.00541999999999998,
+            "llm_delta": 0.009969999999999979
+          },
+          {
+            "week": "2026-10-31/11-06",
+            "n": 10,
+            "hybrid_delta": -0.007091999999999987,
+            "llm_delta": -0.00501299999999999
+          },
+          {
+            "week": "2026-11-07/11-13",
+            "n": 9,
+            "hybrid_delta": 0.016627000000000003,
+            "llm_delta": -0.03878899999999999
+          },
+          {
+            "week": "2026-11-14/11-20",
+            "n": 9,
+            "hybrid_delta": -0.02091599999999999,
+            "llm_delta": 0.007199999999999984
+          },
+          {
+            "week": "2026-11-21/11-27",
+            "n": 8,
+            "hybrid_delta": 0.06906389374999997,
+            "llm_delta": -0.003153707500000019
+          },
+          {
+            "week": "2026-11-28/12-04",
+            "n": 10,
+            "hybrid_delta": 0.014422552000000088,
+            "llm_delta": -0.006935288999999956
+          }
+        ],
+        "hybrid_better_weeks": 2,
+        "llm_better_weeks": 4,
+        "equal_week_hybrid_delta": 0.01292090762500001,
+        "equal_week_llm_delta": -0.006120166083333332
+      }
+    },
+    "stale": {
+      "sp500_Dec3_return": 1.4866755555677402,
+      "sp500_Dec4_return": -0.005755403570273376,
+      "us10y_Dec3_change_bp": 13.999999999999968,
+      "us10y_Dec4_change_bp": 6.99999999999994,
+      "sp500_bias_pp": 1.4924309591380136,
+      "us10y_bias_bp": 7.000000000000028
+    },
+    "features": {
+      "payroll_delta_vs_first_k": -171,
+      "payroll_delta_vs_revised_k": -150,
+      "combined_payroll_revision_k": -78,
+      "claims_delta_vs_first_k": -8,
+      "claims_delta_vs_revised_k": -10,
+      "wei_delta_vs_first": 0.3900000000000001,
+      "wei_delta_vs_revised": 0.22999999999999998,
+      "services_orders_minus_employment": 13
+    }
+  },
+  "interpretation": [
+    "Mixed macro evidence: weaker payroll flow and downward revisions coexist with improving services demand, low claims and rising WEI; no single recession or inflation narrative established.",
+    "Five verified equity returns show persistent negative hybrid center bias in this week; S&P and WTI nearly unchanged weekly despite Friday selloff; all five frozen risk events false. Broad 80/90 coverage of C does not demonstrate calibration; evaluate sharpness using separate unit interval terms.",
+    "Equal-week diagnostics show hybrid underperformance in market group C in four of six weeks. Prior ledger entries rounded; groups and source quality differ, especially B; paired weeks descriptive only, no model selection or independent evidence across B/C.",
+    "The FRED source delay remains material even in evening; NDX recovered after noon, SP500 and DGS10 still Dec3, no splicing or retroactive origin certification.",
+    "No new forecast generated; preserve Dec5 late sealed forecast and append-only reference amendment. Parallel v1 missed origin remains non-launch; no policy or production code modifications."
+  ],
+  "limitations": [
+    "Rechecked selected official releases and market sources; other archived settlements not independently re-retrieved in this iteration. Treasury index excerpt only, direct variants differ. No full WIS without frozen medians; interval terms only. Prior ledger contains heterogeneous/late cohorts; no inference of skill from six weeks. No new RNG or fit. Exact source access minutes not certified; as_of is audit computation time."
+  ]
+}
