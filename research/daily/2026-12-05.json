@@ -1,0 +1,39 @@
+{
+  "record_type": "weekly_research_work",
+  "date": "2026-12-05",
+  "read_daily": [
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02"
+  ],
+  "missing_daily": [
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "prior_ci": "https://github.com/WD-nanophotonics/FinanceSim/actions/runs/46851876630",
+  "source_files": [
+    "research/weekly/2026-12-05-verification-correction01.json",
+    "research/weekly/2026-12-05-forecast.json",
+    "research/weekly/2026-12-05-forecast-reference-amendment01.json"
+  ],
+  "summary": "Actual V8 execution of 20000 fixed seed scenario draws and replay scoring. 22 verified per repository operational convention, 2 conditional gold/STOXX. All 24 targets enumerated. After initial missing Treasury, official dated homepage recovered and appended. Nonfarm -6k, JOLTS +216k vs frozen first, ISM services +1.3 and WEI +0.39; no common causal narrative inferred. WTI same fixed January contract matched. No historical prediction overwritten. No parallel promotion. CI replay configured separately; do not claim complete until verified.",
+  "receipt": {
+    "record_type": "weekly_publication_receipt",
+    "information_cutoff": "2026-12-05T12:00:00+09:00",
+    "forecast_path": "research/weekly/2026-12-05-forecast.json",
+    "forecast_blob_sha": "be7495785afa61e462b97c0a950fe5510aa61a4d",
+    "forecast_commit": "14d30e85662795b1ecd4ed137b8a3a174a235cdc",
+    "git_commit_timestamp": "2026-12-05T03:05:47Z",
+    "on_time": false,
+    "forecast_draws": 20000,
+    "seed": 20261205,
+    "generator_commit": "e6688de0819e5f73f6c2953407aca803bb85ad5c",
+    "verification_path": "research/weekly/2026-12-05-verification-correction01.json",
+    "verification_blob_sha": "4d7ac0f86db2abded1220850eaff3722c52c4105",
+    "verification_commit": "4fb48f86a7586cd2114e5fb764557508e5a08e0a",
+    "reference_amendment_commit": "3779c151e1680ee7c368f7601aa150f471c42e2a",
+    "limitations": "Git commit time is a receipt, not independent proof of source availability. All retrieved observations predate cutoff, exact acquisition minute not certified. The initial null Treasury reference was filled in an append-only amendment with no change to forecast distributions."
+  }
+}
