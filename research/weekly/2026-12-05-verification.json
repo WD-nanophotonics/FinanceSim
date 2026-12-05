@@ -1,0 +1,1562 @@
+{
+  "record_type": "FinanceSim Dec5 verification",
+  "forecast_blob": "a6595d9c7b05285a70690b8de854815a3f87db70",
+  "rows": [
+    {
+      "id": "ism_mfg_dec01",
+      "group": "A",
+      "unit": "index_points",
+      "actual": -0.10000000000000142,
+      "actual_level": 55.4,
+      "status": "verified",
+      "source": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+      "note": "",
+      "event": 0,
+      "scores": {
+        "llm": {
+          "point": -0.5,
+          "p": 0.4,
+          "brier": 0.16000000000000003,
+          "error": 0.3999999999999986,
+          "abs_error": 0.3999999999999986,
+          "sq_error": 0.15999999999999887,
+          "interval80": [
+            -2.8581,
+            1.8581
+          ],
+          "covered80": true,
+          "interval_score80": 4.7162
+        },
+        "statistical": {
+          "point": 0,
+          "p": 0.5,
+          "brier": 0.25,
+          "error": -0.10000000000000142,
+          "abs_error": 0.10000000000000142,
+          "sq_error": 0.010000000000000285,
+          "interval80": [
+            -2.0505,
+            2.0505
+          ],
+          "covered80": true,
+          "interval_score80": 4.101
+        },
+        "hybrid": {
+          "point": -0.4,
+          "p": 0.4013,
+          "brier": 0.16104169,
+          "error": 0.2999999999999986,
+          "abs_error": 0.2999999999999986,
+          "sq_error": 0.08999999999999916,
+          "interval80": [
+            -2.4505,
+            1.6505
+          ],
+          "covered80": true,
+          "interval_score80": 4.101
+        }
+      }
+    },
+    {
+      "id": "ism_services_dec03",
+      "group": "A",
+      "unit": "index_points",
+      "actual": 1.2999999999999972,
+      "actual_level": 55.8,
+      "status": "verified",
+      "source": "https://www.ismworld.org/supply-management-news-and-reports/news-publications/inside-supply-management-magazine/blog/2026/2026-12/ism-pmi-reports-roundup-november-2026-services/",
+      "note": "",
+      "event": 1,
+      "scores": {
+        "llm": {
+          "point": -0.3,
+          "p": 0.44,
+          "brier": 0.31360000000000005,
+          "error": 1.5999999999999972,
+          "abs_error": 1.5999999999999972,
+          "sq_error": 2.559999999999991,
+          "interval80": [
+            -2.6581,
+            2.0581
+          ],
+          "covered80": true,
+          "interval_score80": 4.716200000000001
+        },
+        "statistical": {
+          "point": 0,
+          "p": 0.5,
+          "brier": 0.25,
+          "error": 1.2999999999999972,
+          "abs_error": 1.2999999999999972,
+          "sq_error": 1.6899999999999926,
+          "interval80": [
+            -2.0505,
+            2.0505
+          ],
+          "covered80": true,
+          "interval_score80": 4.101
+        },
+        "hybrid": {
+          "point": -0.2,
+          "p": 0.4503,
+          "brier": 0.30217009000000006,
+          "error": 1.4999999999999971,
+          "abs_error": 1.4999999999999971,
+          "sq_error": 2.2499999999999916,
+          "interval80": [
+            -2.2505,
+            1.8505
+          ],
+          "covered80": true,
+          "interval_score80": 4.101
+        }
+      }
+    },
+    {
+      "id": "jolts_oct_dec01",
+      "group": "A",
+      "unit": "thousands_openings",
+      "actual": 216,
+      "actual_level": 7739,
+      "status": "verified",
+      "source": "https://www.bls.gov/news.release/jolts.htm",
+      "note": "Dec2 daily independently read table; prior first 7523, revised 7525",
+      "event": 1,
+      "scores": {
+        "llm": {
+          "point": -73,
+          "p": 0.44,
+          "brier": 0.31360000000000005,
+          "error": 289,
+          "abs_error": 289,
+          "sq_error": 83521,
+          "interval80": [
+            -588.8245,
+            442.8245
+          ],
+          "covered80": true,
+          "interval_score80": 1031.649
+        },
+        "statistical": {
+          "point": 0,
+          "p": 0.5,
+          "brier": 0.25,
+          "error": 216,
+          "abs_error": 216,
+          "sq_error": 46656,
+          "interval80": [
+            -448.543,
+            448.543
+          ],
+          "covered80": true,
+          "interval_score80": 897.086
+        },
+        "hybrid": {
+          "point": -43,
+          "p": 0.4511,
+          "brier": 0.3012912099999999,
+          "error": 259,
+          "abs_error": 259,
+          "sq_error": 67081,
+          "interval80": [
+            -491.543,
+            405.543
+          ],
+          "covered80": true,
+          "interval_score80": 897.086
+        }
+      }
+    },
+    {
+      "id": "payroll_nov_dec04",
+      "group": "A",
+      "unit": "thousands_persons",
+      "actual": -171,
+      "actual_level": -6,
+      "status": "verified",
+      "source": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "note": "",
+      "event": 0,
+      "scores": {
+        "llm": {
+          "point": -65,
+          "p": 0.29,
+          "brier": 0.0841,
+          "error": -106,
+          "abs_error": 106,
+          "sq_error": 11236,
+          "interval80": [
+            -227.1163,
+            97.1163
+          ],
+          "covered80": true,
+          "interval_score80": 324.2326
+        },
+        "statistical": {
+          "point": 0,
+          "p": 0.5,
+          "brier": 0.25,
+          "error": -171,
+          "abs_error": 171,
+          "sq_error": 29241,
+          "interval80": [
+            -140.9707,
+            140.9707
+          ],
+          "covered80": false,
+          "interval_score80": 582.2344
+        },
+        "hybrid": {
+          "point": -55,
+          "p": 0.3085,
+          "brier": 0.09517225,
+          "error": -116,
+          "abs_error": 116,
+          "sq_error": 13456,
+          "interval80": [
+            -195.9707,
+            85.9707
+          ],
+          "covered80": true,
+          "interval_score80": 281.9414
+        }
+      }
+    },
+    {
+      "id": "unemployment_nov_dec04",
+      "group": "A",
+      "unit": "percentage_points",
+      "actual": -0.09999999999999964,
+      "actual_level": 4,
+      "status": "verified",
+      "source": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "note": "",
+      "event": 0,
+      "scores": {
+        "llm": {
+          "point": 0.1,
+          "p": 0.6,
+          "brier": 0.36,
+          "error": -0.19999999999999965,
+          "abs_error": 0.19999999999999965,
+          "sq_error": 0.03999999999999986,
+          "interval80": [
+            -0.1948,
+            0.3948
+          ],
+          "covered80": true,
+          "interval_score80": 0.5896
+        },
+        "statistical": {
+          "point": 0,
+          "p": 0.5,
+          "brier": 0.25,
+          "error": -0.09999999999999964,
+          "abs_error": 0.09999999999999964,
+          "sq_error": 0.009999999999999929,
+          "interval80": [
+            -0.2563,
+            0.2563
+          ],
+          "covered80": true,
+          "interval_score80": 0.5126
+        },
+        "hybrid": {
+          "point": 0.07,
+          "p": 0.6368,
+          "brier": 0.40551424,
+          "error": -0.16999999999999965,
+          "abs_error": 0.16999999999999965,
+          "sq_error": 0.02889999999999988,
+          "interval80": [
+            -0.1863,
+            0.3263
+          ],
+          "covered80": true,
+          "interval_score80": 0.5126
+        }
+      }
+    },
+    {
+      "id": "claims_dec03",
+      "group": "A",
+      "unit": "thousands_persons",
+      "actual": -8,
+      "actual_level": 181,
+      "status": "verified",
+      "source": "https://www.dol.gov/ui/data.pdf?release=20261203",
+      "note": "prior first 189 revised 191",
+      "event": 0,
+      "scores": {
+        "llm": {
+          "point": 11,
+          "p": 0.64,
+          "brier": 0.4096,
+          "error": -19,
+          "abs_error": 19,
+          "sq_error": 361,
+          "interval80": [
+            -14.0543,
+            36.0543
+          ],
+          "covered80": true,
+          "interval_score80": 50.108599999999996
+        },
+        "statistical": {
+          "point": 0,
+          "p": 0.5,
+          "brier": 0.25,
+          "error": -8,
+          "abs_error": 8,
+          "sq_error": 64,
+          "interval80": [
+            -21.7864,
+            21.7864
+          ],
+          "covered80": true,
+          "interval_score80": 43.5728
+        },
+        "hybrid": {
+          "point": 8,
+          "p": 0.681,
+          "brier": 0.4637610000000001,
+          "error": -16,
+          "abs_error": 16,
+          "sq_error": 256,
+          "interval80": [
+            -13.7864,
+            29.7864
+          ],
+          "covered80": true,
+          "interval_score80": 43.5728
+        }
+      }
+    },
+    {
+      "id": "wei_dec03",
+      "group": "A",
+      "unit": "index_points",
+      "actual": 0.3900000000000001,
+      "actual_level": 3.75,
+      "status": "verified",
+      "source": "https://www.dallasfed.org/research/wei?d=1&s=tw",
+      "note": "Dec3 dated update; prior first 3.36 revised 3.52; hour not certified",
+      "event": 1,
+      "scores": {
+        "llm": {
+          "point": -0.08,
+          "p": 0.44,
+          "brier": 0.31360000000000005,
+          "error": 0.47000000000000014,
+          "abs_error": 0.47000000000000014,
+          "sq_error": 0.22090000000000012,
+          "interval80": [
+            -0.8464,
+            0.6864
+          ],
+          "covered80": true,
+          "interval_score80": 1.5328
+        },
+        "statistical": {
+          "point": 0,
+          "p": 0.5,
+          "brier": 0.25,
+          "error": 0.3900000000000001,
+          "abs_error": 0.3900000000000001,
+          "sq_error": 0.1521000000000001,
+          "interval80": [
+            -0.6664,
+            0.6664
+          ],
+          "covered80": true,
+          "interval_score80": 1.3328
+        },
+        "hybrid": {
+          "point": -0.06,
+          "p": 0.4541,
+          "brier": 0.29800681000000007,
+          "error": 0.4500000000000001,
+          "abs_error": 0.4500000000000001,
+          "sq_error": 0.2025000000000001,
+          "interval80": [
+            -0.7264,
+            0.6064
+          ],
+          "covered80": true,
+          "interval_score80": 1.3328000000000002
+        }
+      }
+    },
+    {
+      "id": "sp500",
+      "group": "C",
+      "unit": "percent_return",
+      "actual": -0.005755403570273376,
+      "actual_level": 7297.07,
+      "status": "verified",
+      "source": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "note": "",
+      "event": 0,
+      "scores": {
+        "llm": {
+          "point": -0.35,
+          "p": 0.47,
+          "brier": 0.22089999999999999,
+          "error": 0.3442445964297266,
+          "abs_error": 0.3442445964297266,
+          "sq_error": 0.11850434217106534,
+          "interval80": [
+            -6.5399,
+            5.8399
+          ],
+          "covered80": true,
+          "interval_score80": 12.3798
+        },
+        "statistical": {
+          "point": -0.0213,
+          "p": 0.4991,
+          "brier": 0.24910080999999998,
+          "error": 0.015544596429726623,
+          "abs_error": 0.015544596429726623,
+          "sq_error": 0.00024163447816306967,
+          "interval80": [
+            -5.4086,
+            5.3508
+          ],
+          "covered80": true,
+          "interval_score80": 10.7594
+        },
+        "hybrid": {
+          "point": -1.3697,
+          "p": 0.3887,
+          "brier": 0.15108769,
+          "error": 1.3639445964297265,
+          "abs_error": 1.3639445964297265,
+          "sq_error": 1.8603448621298495,
+          "interval80": [
+            -7.5027,
+            4.6908
+          ],
+          "covered80": true,
+          "interval_score80": 12.1935
+        }
+      },
+      "matched_return": -0.005755403570273376
+    },
+    {
+      "id": "nasdaq100",
+      "group": "C",
+      "unit": "percent_return",
+      "actual": 0.6323338093921382,
+      "actual_level": 26895.39,
+      "status": "verified",
+      "source": "https://finance.yahoo.com/quote/%5ENDX/history/",
+      "note": "Yahoo final vs YCharts intraday; matching frozen baseline, same index confirmed; vendor switch explicitly disclosed",
+      "event": 1,
+      "scores": {
+        "llm": {
+          "point": -0.65,
+          "p": 0.46,
+          "brier": 0.2916,
+          "error": 1.2823338093921381,
+          "abs_error": 1.2823338093921381,
+          "sq_error": 1.6443799987101524,
+          "interval80": [
+            -9.7875,
+            8.4875
+          ],
+          "covered80": true,
+          "interval_score80": 18.275
+        },
+        "statistical": {
+          "point": 0.0575,
+          "p": 0.5014,
+          "brier": 0.24860196000000004,
+          "error": 0.5748338093921382,
+          "abs_error": 0.5748338093921382,
+          "sq_error": 0.33043390842027714,
+          "interval80": [
+            -7.9646,
+            8.0955
+          ],
+          "covered80": true,
+          "interval_score80": 16.0601
+        },
+        "hybrid": {
+          "point": -1.7963,
+          "p": 0.4004,
+          "brier": 0.35952016000000003,
+          "error": 2.4286338093921382,
+          "abs_error": 2.4286338093921382,
+          "sq_error": 5.898262180122569,
+          "interval80": [
+            -10.9043,
+            7.3875
+          ],
+          "covered80": true,
+          "interval_score80": 18.2918
+        }
+      },
+      "matched_return": 0.6323338093921382
+    },
+    {
+      "id": "stoxx600",
+      "group": "C",
+      "unit": "percent_return",
+      "actual": 1.9818588469184828,
+      "actual_level": 656.6,
+      "status": "conditional",
+      "source": "https://www.investing.com/indices/stoxx-600-historical-data",
+      "note": "frozen 643.84 vs provider 643.85; BNY recap confirms 656.60",
+      "event": 1,
+      "scores": {
+        "llm": {
+          "point": 0.05,
+          "p": 0.51,
+          "brier": 0.24009999999999998,
+          "error": 1.9318588469184828,
+          "abs_error": 1.9318588469184828,
+          "sq_error": 3.7320786044172096,
+          "interval80": [
+            -5.1082,
+            5.2082
+          ],
+          "covered80": true,
+          "interval_score80": 10.3164
+        },
+        "statistical": {
+          "point": 0.0072,
+          "p": 0.5021,
+          "brier": 0.24790441000000002,
+          "error": 1.9746588469184827,
+          "abs_error": 1.9746588469184827,
+          "sq_error": 3.899277561713432,
+          "interval80": [
+            -4.5261,
+            4.4986
+          ],
+          "covered80": true,
+          "interval_score80": 9.0247
+        },
+        "hybrid": {
+          "point": -0.872,
+          "p": 0.4135,
+          "brier": 0.34398225000000004,
+          "error": 2.8538588469184827,
+          "abs_error": 2.8538588469184827,
+          "sq_error": 8.144510318134891,
+          "interval80": [
+            -5.8137,
+            3.9942
+          ],
+          "covered80": true,
+          "interval_score80": 9.8079
+        }
+      },
+      "matched_return": 1.9802749087520333
+    },
+    {
+      "id": "nikkei225",
+      "group": "C",
+      "unit": "percent_return",
+      "actual": 2.1011696082734677,
+      "actual_level": 59944.73,
+      "status": "verified",
+      "source": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261204&idx=nk225",
+      "note": "",
+      "event": 1,
+      "scores": {
+        "llm": {
+          "point": -0.1,
+          "p": 0.49,
+          "brier": 0.2601,
+          "error": 2.2011696082734677,
+          "abs_error": 2.2011696082734677,
+          "sq_error": 4.845147644386771,
+          "interval80": [
+            -9.2375,
+            9.0375
+          ],
+          "covered80": true,
+          "interval_score80": 18.275
+        },
+        "statistical": {
+          "point": -0.0369,
+          "p": 0.4957,
+          "brier": 0.25431848999999995,
+          "error": 2.138069608273468,
+          "abs_error": 2.138069608273468,
+          "sq_error": 4.57134164982266,
+          "interval80": [
+            -7.9897,
+            7.9162
+          ],
+          "covered80": true,
+          "interval_score80": 15.905899999999999
+        },
+        "hybrid": {
+          "point": -0.9942,
+          "p": 0.4411,
+          "brier": 0.31236920999999995,
+          "error": 3.095369608273468,
+          "abs_error": 3.095369608273468,
+          "sq_error": 9.581313011823042,
+          "interval80": [
+            -9.4691,
+            7.6058
+          ],
+          "covered80": true,
+          "interval_score80": 17.0749
+        }
+      },
+      "matched_return": 2.1011696082734677
+    },
+    {
+      "id": "kospi",
+      "group": "C",
+      "unit": "percent_return",
+      "actual": 6.629194740097,
+      "actual_level": 5241.55,
+      "status": "verified",
+      "source": "https://ph.investing.com/indices/kospi-historical-data",
+      "note": "",
+      "event": 1,
+      "scores": {
+        "llm": {
+          "point": 0.2,
+          "p": 0.51,
+          "brier": 0.24009999999999998,
+          "error": 6.4291947400969995,
+          "abs_error": 6.4291947400969995,
+          "sq_error": 41.33454500609093,
+          "interval80": [
+            -11.5903,
+            11.9903
+          ],
+          "covered80": true,
+          "interval_score80": 23.580599999999997
+        },
+        "statistical": {
+          "point": 0.0146,
+          "p": 0.5035,
+          "brier": 0.24651225000000004,
+          "error": 6.614594740097,
+          "abs_error": 6.614594740097,
+          "sq_error": 43.7528635757189,
+          "interval80": [
+            -10.3033,
+            10.2093
+          ],
+          "covered80": true,
+          "interval_score80": 20.5126
+        },
+        "hybrid": {
+          "point": -1.2875,
+          "p": 0.4386,
+          "brier": 0.31516996,
+          "error": 7.916694740097,
+          "abs_error": 7.916694740097,
+          "sq_error": 62.67405560787951,
+          "interval80": [
+            -12.3708,
+            9.8011
+          ],
+          "covered80": true,
+          "interval_score80": 22.1719
+        }
+      },
+      "matched_return": 6.629194740097
+    },
+    {
+      "id": "csi300",
+      "group": "C",
+      "unit": "percent_return",
+      "actual": -1.4095287788021826,
+      "actual_level": 4005.79,
+      "status": "verified",
+      "source": "https://www.investing.com/indices/csi300-historical-data",
+      "note": "same provider different regional page; final dated close",
+      "event": 0,
+      "scores": {
+        "llm": {
+          "point": 0.3,
+          "p": 0.54,
+          "brier": 0.2916,
+          "error": -1.7095287788021827,
+          "abs_error": 1.7095287788021827,
+          "sq_error": 2.9224886455528822,
+          "interval80": [
+            -4.1214,
+            4.7214
+          ],
+          "covered80": true,
+          "interval_score80": 8.8428
+        },
+        "statistical": {
+          "point": 0.0291,
+          "p": 0.5054,
+          "brier": 0.25542915999999993,
+          "error": -1.4386287788021825,
+          "abs_error": 1.4386287788021825,
+          "sq_error": 2.069652763197859,
+          "interval80": [
+            -3.833,
+            3.8911
+          ],
+          "covered80": true,
+          "interval_score80": 7.7241
+        },
+        "hybrid": {
+          "point": -0.2869,
+          "p": 0.4632,
+          "brier": 0.21455424,
+          "error": -1.1226287788021827,
+          "abs_error": 1.1226287788021827,
+          "sq_error": 1.26029537499488,
+          "interval80": [
+            -4.2404,
+            3.7149
+          ],
+          "covered80": true,
+          "interval_score80": 7.9553
+        }
+      },
+      "matched_return": -1.4095287788021826
+    },
+    {
+      "id": "gold",
+      "group": "C",
+      "unit": "percent_return",
+      "actual": 3.717253418997535,
+      "actual_level": 3790.43,
+      "status": "conditional",
+      "source": "https://www.investing.com/currencies/xau-usd-historical-data",
+      "note": "frozen 3654.58 vs matched 3654.08; provider exact final timestamp unverified",
+      "event": 1,
+      "scores": {
+        "llm": {
+          "point": 0.1,
+          "p": 0.51,
+          "brier": 0.24009999999999998,
+          "error": 3.6172534189975347,
+          "abs_error": 3.6172534189975347,
+          "sq_error": 13.084522297249354,
+          "interval80": [
+            -9.1848,
+            9.3848
+          ],
+          "covered80": true,
+          "interval_score80": 18.5696
+        },
+        "statistical": {
+          "point": 0.015,
+          "p": 0.4993,
+          "brier": 0.25070048999999994,
+          "error": 3.7022534189975347,
+          "abs_error": 3.7022534189975347,
+          "sq_error": 13.706680378478936,
+          "interval80": [
+            -8.1086,
+            8.1004
+          ],
+          "covered80": true,
+          "interval_score80": 16.209
+        },
+        "hybrid": {
+          "point": 0.3822,
+          "p": 0.523,
+          "brier": 0.22752899999999998,
+          "error": 3.3350534189975347,
+          "abs_error": 3.3350534189975347,
+          "sq_error": 11.122581307567145,
+          "interval80": [
+            -7.9201,
+            8.6569
+          ],
+          "covered80": true,
+          "interval_score80": 16.576999999999998
+        }
+      },
+      "matched_return": 3.7314453980208384
+    },
+    {
+      "id": "wti",
+      "group": "C",
+      "unit": "percent_return",
+      "actual": 0.08425613866154258,
+      "actual_level": 83.15,
+      "status": "verified",
+      "source": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/04/oil-snaps-4-week-decline-supply-stay",
+      "note": "NYMEX January fixed contract settlement and prior settlement explicitly identified; independent reporter, not exchange receipt",
+      "event": 1,
+      "scores": {
+        "llm": {
+          "point": 0.55,
+          "p": 0.53,
+          "brier": 0.22089999999999999,
+          "error": -0.46574386133845747,
+          "abs_error": 0.46574386133845747,
+          "sq_error": 0.21691734437445628,
+          "interval80": [
+            -9.7665,
+            10.8665
+          ],
+          "covered80": true,
+          "interval_score80": 20.633000000000003
+        },
+        "statistical": {
+          "point": -0.0185,
+          "p": 0.5012,
+          "brier": 0.24880144,
+          "error": 0.10275613866154258,
+          "abs_error": 0.10275613866154258,
+          "sq_error": 0.010558824032630166,
+          "interval80": [
+            -9.0401,
+            8.9818
+          ],
+          "covered80": true,
+          "interval_score80": 18.021900000000002
+        },
+        "hybrid": {
+          "point": 1.2476,
+          "p": 0.5605,
+          "brier": 0.19316025,
+          "error": -1.1633438613384575,
+          "abs_error": 1.1633438613384575,
+          "sq_error": 1.3533689397138722,
+          "interval80": [
+            -8.802,
+            11.3164
+          ],
+          "covered80": true,
+          "interval_score80": 20.1184
+        }
+      },
+      "matched_return": 0.08425613866154258
+    },
+    {
+      "id": "usdjpy",
+      "group": "C",
+      "unit": "percent_return",
+      "actual": 0.7144647781398783,
+      "actual_level": 160.7,
+      "status": "verified",
+      "source": "https://www.investing.com/currencies/usd-jpy-historical-data",
+      "note": "one cached snapshot 160.71, matched dated table 160.70; provider clock uncertified, 0.01 sensitivity",
+      "event": 1,
+      "scores": {
+        "llm": {
+          "point": -0.2,
+          "p": 0.46,
+          "brier": 0.2916,
+          "error": 0.9144647781398783,
+          "abs_error": 0.9144647781398783,
+          "sq_error": 0.8362458304584167,
+          "interval80": [
+            -3.0002,
+            2.6002
+          ],
+          "covered80": true,
+          "interval_score80": 5.6004000000000005
+        },
+        "statistical": {
+          "point": -0.0116,
+          "p": 0.4967,
+          "brier": 0.25331089000000007,
+          "error": 0.7260647781398784,
+          "abs_error": 0.7260647781398784,
+          "sq_error": 0.5271700620553108,
+          "interval80": [
+            -2.4362,
+            2.4157
+          ],
+          "covered80": true,
+          "interval_score80": 4.8519000000000005
+        },
+        "hybrid": {
+          "point": -0.3298,
+          "p": 0.4353,
+          "brier": 0.31888608999999996,
+          "error": 1.0442647781398784,
+          "abs_error": 1.0442647781398784,
+          "sq_error": 1.0904889268635294,
+          "interval80": [
+            -2.8727,
+            2.2045
+          ],
+          "covered80": true,
+          "interval_score80": 5.0771999999999995
+        }
+      },
+      "matched_return": 0.7144647781398783
+    },
+    {
+      "id": "us2y",
+      "group": "C",
+      "unit": "basis_points",
+      "actual": null,
+      "actual_level": null,
+      "status": "missing",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "note": "Treasury Dec4 row not retrieved; WSJ market yield 4.804 not same series",
+      "event": null,
+      "scores": {
+        "llm": {
+          "point": 3,
+          "p": 0.55,
+          "interval80": [
+            -35.3184,
+            41.3184
+          ]
+        },
+        "statistical": {
+          "point": 0.1581,
+          "p": 0.5042,
+          "interval80": [
+            -32.8869,
+            33.3964
+          ]
+        },
+        "hybrid": {
+          "point": -1.4574,
+          "p": 0.4803,
+          "interval80": [
+            -36.5433,
+            33.7871
+          ]
+        }
+      }
+    },
+    {
+      "id": "us10y",
+      "group": "C",
+      "unit": "basis_points",
+      "actual": null,
+      "actual_level": null,
+      "status": "missing",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "note": "Treasury Dec4 row not retrieved; WSJ market yield 5.021 not same series",
+      "event": null,
+      "scores": {
+        "llm": {
+          "point": 3,
+          "p": 0.55,
+          "interval80": [
+            -30.897,
+            36.897
+          ]
+        },
+        "statistical": {
+          "point": -0.0023,
+          "p": 0.4971,
+          "interval80": [
+            -29.2966,
+            29.2993
+          ]
+        },
+        "hybrid": {
+          "point": -0.7003,
+          "p": 0.4864,
+          "interval80": [
+            -31.8123,
+            30.4434
+          ]
+        }
+      }
+    },
+    {
+      "id": "us30y",
+      "group": "C",
+      "unit": "basis_points",
+      "actual": null,
+      "actual_level": null,
+      "status": "missing",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "note": "Treasury Dec4 row not retrieved",
+      "event": null,
+      "scores": {
+        "llm": {
+          "point": 2,
+          "p": 0.53,
+          "interval80": [
+            -27.4757,
+            31.4757
+          ]
+        },
+        "statistical": {
+          "point": -0.1746,
+          "p": 0.4928,
+          "interval80": [
+            -25.7678,
+            25.6797
+          ]
+        },
+        "hybrid": {
+          "point": -0.2343,
+          "p": 0.4924,
+          "interval80": [
+            -26.6724,
+            26.3333
+          ]
+        }
+      }
+    },
+    {
+      "id": "sp_abs",
+      "group": "B",
+      "unit": "percent",
+      "actual": 0.005755403570273376,
+      "actual_level": 0.005755403570273376,
+      "status": "verified",
+      "source": null,
+      "note": "SP500",
+      "event": 0,
+      "scores": {
+        "llm": {
+          "point": 3.3,
+          "p": 0.6,
+          "brier": 0.36,
+          "error": -3.2942445964297264,
+          "abs_error": 3.2942445964297264,
+          "sq_error": 10.852047461106451,
+          "interval80": [
+            0.3,
+            7.3
+          ],
+          "covered80": false,
+          "interval_score80": 9.942445964297267
+        },
+        "statistical": {
+          "point": 3.3385,
+          "p": 0.6316,
+          "brier": 0.3989185600000001,
+          "error": -3.3327445964297264,
+          "abs_error": 3.3327445964297264,
+          "sq_error": 11.10718654503154,
+          "interval80": [
+            0.5126,
+            6.9545
+          ],
+          "covered80": false,
+          "interval_score80": 11.510345964297265
+        },
+        "hybrid": {
+          "point": 3.9327,
+          "p": 0.6831,
+          "brier": 0.4666256100000001,
+          "error": -3.9269445964297267,
+          "abs_error": 3.9269445964297267,
+          "sq_error": 15.42089386342863,
+          "interval80": [
+            0.6035,
+            8.1361
+          ],
+          "covered80": false,
+          "interval_score80": 13.510045964297266
+        }
+      }
+    },
+    {
+      "id": "wti_abs",
+      "group": "B",
+      "unit": "percent",
+      "actual": 0.08425613866154258,
+      "actual_level": 0.08425613866154258,
+      "status": "verified",
+      "source": null,
+      "note": "fixed January contract",
+      "event": 0,
+      "scores": {
+        "llm": {
+          "point": 5.5,
+          "p": 0.5,
+          "brier": 0.25,
+          "error": -5.415743861338457,
+          "abs_error": 5.415743861338457,
+          "sq_error": 29.330281571625186,
+          "interval80": [
+            0.4,
+            12
+          ],
+          "covered80": false,
+          "interval_score80": 14.757438613384574
+        },
+        "statistical": {
+          "point": 5.6253,
+          "p": 0.4799,
+          "brier": 0.23030401,
+          "error": -5.541043861338458,
+          "abs_error": 5.541043861338458,
+          "sq_error": 30.703167073276603,
+          "interval80": [
+            0.8792,
+            11.5258
+          ],
+          "covered80": false,
+          "interval_score80": 18.59603861338457
+        },
+        "hybrid": {
+          "point": 6.3184,
+          "p": 0.5295,
+          "brier": 0.28037025,
+          "error": -6.234143861338457,
+          "abs_error": 6.234143861338457,
+          "sq_error": 38.86454968386396,
+          "interval80": [
+            0.9721,
+            12.9951
+          ],
+          "covered80": false,
+          "interval_score80": 20.901438613384578
+        }
+      }
+    },
+    {
+      "id": "yield_abs",
+      "group": "B",
+      "unit": "basis_points",
+      "actual": null,
+      "actual_level": null,
+      "status": "missing",
+      "source": null,
+      "note": "official December 4 Treasury row missing",
+      "event": null,
+      "scores": {
+        "llm": {
+          "point": 18,
+          "p": 0.5,
+          "interval80": [
+            1,
+            42
+          ]
+        },
+        "statistical": {
+          "point": 18.3024,
+          "p": 0.5165,
+          "interval80": [
+            2.9114,
+            37.6215
+          ]
+        },
+        "hybrid": {
+          "point": 19.3892,
+          "p": 0.5387,
+          "interval80": [
+            3.0545,
+            39.9988
+          ]
+        }
+      }
+    },
+    {
+      "id": "breadth",
+      "group": "B",
+      "unit": "index_count",
+      "actual": 0,
+      "actual_level": 0,
+      "status": "verified",
+      "source": null,
+      "note": "STOXX reference variation cannot change event or count",
+      "event": 0,
+      "scores": {
+        "llm": {
+          "point": 2.5,
+          "p": 0.45,
+          "brier": 0.2025,
+          "error": -2.5,
+          "abs_error": 2.5,
+          "sq_error": 6.25,
+          "interval80": [
+            0,
+            6
+          ],
+          "covered80": true,
+          "interval_score80": 6
+        },
+        "statistical": {
+          "point": 2.2265,
+          "p": 0.3963,
+          "brier": 0.15705369,
+          "error": -2.2265,
+          "abs_error": 2.2265,
+          "sq_error": 4.957302250000001,
+          "interval80": [
+            1,
+            4
+          ],
+          "covered80": false,
+          "interval_score80": 13
+        },
+        "hybrid": {
+          "point": 2.7416,
+          "p": 0.5499,
+          "brier": 0.30239001000000004,
+          "error": -2.7416,
+          "abs_error": 2.7416,
+          "sq_error": 7.51637056,
+          "interval80": [
+            1,
+            5
+          ],
+          "covered80": false,
+          "interval_score80": 14
+        }
+      }
+    },
+    {
+      "id": "joint",
+      "group": "B",
+      "unit": "binary_0or1",
+      "actual": 0,
+      "actual_level": 0,
+      "status": "verified",
+      "source": null,
+      "note": "matched SP500 and WTI",
+      "event": 0,
+      "scores": {
+        "llm": {
+          "point": 0.1,
+          "p": 0.1,
+          "brier": 0.010000000000000002,
+          "error": -0.1,
+          "abs_error": 0.1,
+          "sq_error": 0.010000000000000002,
+          "interval80": [
+            0,
+            1
+          ],
+          "covered80": true,
+          "interval_score80": 1
+        },
+        "statistical": {
+          "point": 0.0746,
+          "p": 0.0746,
+          "brier": 0.0055651599999999996,
+          "error": -0.0746,
+          "abs_error": 0.0746,
+          "sq_error": 0.0055651599999999996,
+          "interval80": [
+            0,
+            0
+          ],
+          "covered80": true,
+          "interval_score80": 0
+        },
+        "hybrid": {
+          "point": 0.1362,
+          "p": 0.1362,
+          "brier": 0.018550439999999998,
+          "error": -0.1362,
+          "abs_error": 0.1362,
+          "sq_error": 0.018550439999999998,
+          "interval80": [
+            0,
+            1
+          ],
+          "covered80": true,
+          "interval_score80": 1
+        }
+      }
+    }
+  ],
+  "groups": {
+    "A": {
+      "strict": {
+        "llm": {
+          "n": 7,
+          "brier": 0.27921428571428575,
+          "coverage80": 7,
+          "by_unit": {
+            "index_points": {
+              "n": 3,
+              "mae": 0.8233333333333319,
+              "rmse": 0.9901010049484834,
+              "interval80": 3.655066666666667
+            },
+            "thousands_openings": {
+              "n": 1,
+              "mae": 289,
+              "rmse": 289,
+              "interval80": 1031.649
+            },
+            "thousands_persons": {
+              "n": 2,
+              "mae": 62.5,
+              "rmse": 76.14788243936925,
+              "interval80": 187.17059999999998
+            },
+            "percentage_points": {
+              "n": 1,
+              "mae": 0.19999999999999965,
+              "rmse": 0.19999999999999965,
+              "interval80": 0.5896
+            }
+          },
+          "skill": -0.11685714285714299
+        },
+        "statistical": {
+          "n": 7,
+          "brier": 0.25,
+          "coverage80": 6,
+          "by_unit": {
+            "index_points": {
+              "n": 3,
+              "mae": 0.5966666666666662,
+              "rmse": 0.7857268397265453,
+              "interval80": 3.178266666666667
+            },
+            "thousands_openings": {
+              "n": 1,
+              "mae": 216,
+              "rmse": 216,
+              "interval80": 897.086
+            },
+            "thousands_persons": {
+              "n": 2,
+              "mae": 89.5,
+              "rmse": 121.04751133336033,
+              "interval80": 312.90360000000004
+            },
+            "percentage_points": {
+              "n": 1,
+              "mae": 0.09999999999999964,
+              "rmse": 0.09999999999999964,
+              "interval80": 0.5126
+            }
+          },
+          "skill": 0
+        },
+        "hybrid": {
+          "n": 7,
+          "brier": 0.2895653271428572,
+          "coverage80": 7,
+          "by_unit": {
+            "index_points": {
+              "n": 3,
+              "mae": 0.7499999999999987,
+              "rmse": 0.9205976319760968,
+              "interval80": 3.178266666666667
+            },
+            "thousands_openings": {
+              "n": 1,
+              "mae": 259,
+              "rmse": 259,
+              "interval80": 897.086
+            },
+            "thousands_persons": {
+              "n": 2,
+              "mae": 66,
+              "rmse": 82.80096617793781,
+              "interval80": 162.75709999999998
+            },
+            "percentage_points": {
+              "n": 1,
+              "mae": 0.16999999999999965,
+              "rmse": 0.16999999999999965,
+              "interval80": 0.5126
+            }
+          },
+          "skill": -0.15826130857142884
+        }
+      },
+      "n": 7,
+      "missing": 0,
+      "conditional": 0
+    },
+    "B": {
+      "strict": {
+        "llm": {
+          "n": 4,
+          "brier": 0.205625,
+          "coverage80": 2,
+          "by_unit": {
+            "percent": {
+              "n": 2,
+              "mae": 4.354994228884092,
+              "rmse": 4.482316869250301,
+              "interval80": 12.349942288840921
+            },
+            "index_count": {
+              "n": 1,
+              "mae": 2.5,
+              "rmse": 2.5,
+              "interval80": 6
+            },
+            "binary_0or1": {
+              "n": 1,
+              "mae": 0.1,
+              "rmse": 0.1,
+              "interval80": 1
+            }
+          },
+          "skill": -0.038718080698531665
+        },
+        "statistical": {
+          "n": 4,
+          "brier": 0.197960355,
+          "coverage80": 1,
+          "by_unit": {
+            "percent": {
+              "n": 2,
+              "mae": 4.436894228884092,
+              "rmse": 4.572217931065192,
+              "interval80": 15.053192288840918
+            },
+            "index_count": {
+              "n": 1,
+              "mae": 2.2265,
+              "rmse": 2.2265,
+              "interval80": 13
+            },
+            "binary_0or1": {
+              "n": 1,
+              "mae": 0.0746,
+              "rmse": 0.0746,
+              "interval80": 0
+            }
+          },
+          "skill": 0
+        },
+        "hybrid": {
+          "n": 4,
+          "brier": 0.2669840775,
+          "coverage80": 1,
+          "by_unit": {
+            "percent": {
+              "n": 2,
+              "mae": 5.080544228884092,
+              "rmse": 5.209867730916621,
+              "interval80": 17.205742288840923
+            },
+            "index_count": {
+              "n": 1,
+              "mae": 2.7416,
+              "rmse": 2.7416,
+              "interval80": 14
+            },
+            "binary_0or1": {
+              "n": 1,
+              "mae": 0.1362,
+              "rmse": 0.1362,
+              "interval80": 1
+            }
+          },
+          "skill": -0.34867447322975353
+        }
+      },
+      "n": 4,
+      "missing": 1,
+      "conditional": 0
+    },
+    "C": {
+      "strict": {
+        "llm": {
+          "n": 7,
+          "brier": 0.25954285714285713,
+          "coverage80": 7,
+          "by_unit": {
+            "percent_return": {
+              "n": 7,
+              "mae": 1.9066685960675502,
+              "rmse": 2.72339674492154,
+              "interval80": 15.369514285714287
+            }
+          },
+          "skill": -0.034579958145295464
+        },
+        "statistical": {
+          "n": 7,
+          "brier": 0.25086785714285714,
+          "coverage80": 7,
+          "by_unit": {
+            "percent_return": {
+              "n": 7,
+              "mae": 1.6586417785422767,
+              "rmse": 2.7061375326079418,
+              "interval80": 13.405128571428572
+            }
+          },
+          "skill": 0
+        },
+        "hybrid": {
+          "n": 7,
+          "brier": 0.26639251428571425,
+          "coverage80": 7,
+          "by_unit": {
+            "percent_return": {
+              "n": 7,
+              "mae": 2.5906971674961214,
+              "rmse": 3.4582846471197097,
+              "interval80": 14.69757142857143
+            }
+          },
+          "skill": -0.06188380336830712
+        }
+      },
+      "n": 7,
+      "missing": 3,
+      "conditional": 2
+    }
+  },
+  "cumulative": {
+    "A": {
+      "n": 40,
+      "arms": {
+        "llm": {
+          "brier": 0.20623539975,
+          "coverage80": 0.97500000025
+        },
+        "statistical": {
+          "brier": 0.22888540375000002,
+          "coverage80": 0.8750000505
+        },
+        "hybrid": {
+          "brier": 0.21068824275,
+          "coverage80": 0.9500000005
+        }
+      },
+      "hybrid_skill": 0.07950337025368315
+    },
+    "B": {
+      "n": 18,
+      "arms": {
+        "llm": {
+          "brier": 0.2436663911111111,
+          "coverage80": 0.7222223888888889
+        },
+        "statistical": {
+          "brier": 0.2851146133333333,
+          "coverage80": 0.44444411
+        },
+        "hybrid": {
+          "brier": 0.2757547605555556,
+          "coverage80": 0.5555557244444445
+        }
+      },
+      "hybrid_skill": 0.03282838669105659
+    },
+    "C": {
+      "n": 53,
+      "arms": {
+        "llm": {
+          "brier": 0.24638109660377358,
+          "coverage80": 0.8301887520754717
+        },
+        "statistical": {
+          "brier": 0.2501401656603774,
+          "coverage80": 0.7169811724528302
+        },
+        "hybrid": {
+          "brier": 0.261572118490566,
+          "coverage80": 0.7924534679245282
+        }
+      },
+      "hybrid_skill": -0.04570218781141322
+    }
+  },
+  "limitations": [
+    "Exact source retrieval minutes and first availability not independently authenticated; sources dated Dec4 or earlier; published after deadline for this record.",
+    "NDX source switch exact previous price; WTI secondary same contract; vendor provenance warnings retained. Treasury Dec4 not substituted with market yields."
+  ]
+}
