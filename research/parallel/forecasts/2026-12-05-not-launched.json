@@ -1,0 +1,13 @@
+{
+  "record_type": "parallel_tail_risk_no_launch",
+  "origin": "2026-12-05T12:00:00+09:00",
+  "source_commit": "14d30e85662795b1ecd4ed137b8a3a174a235cdc",
+  "reason": [
+    "Actual three-arm forecast sealed late, 12:05:47 JST",
+    "At initial forecast computation, official Dec4 Treasury reference was missing; recovered later by dated official homepage",
+    "Legacy and candidate same-source long panel, audited dates, timely remote receipt gates not independently established"
+  ],
+  "retrospective_backfill": false,
+  "candidate_predictions_generated": false,
+  "model_promoted": false
+}
