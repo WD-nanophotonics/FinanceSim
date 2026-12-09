@@ -1,0 +1,199 @@
+{
+  "record_type": "midweek_read_only_macro_vintage_and_frozen_mixture_audit",
+  "run_started_as_of": "2026-12-09T19:35:42+09:00",
+  "access_time": "2026-12-09 during this run; exact individual fetch timestamps not instrumented; cutoff is run start, no post-cutoff scheduled outcomes used",
+  "source_commit": "4f8afd1114ed9d49acfbb45c37093cc7b8fb2588",
+  "model_source_commit": "54f15f0225ecfe69b347e315b04a6425efa054d6",
+  "source_artifacts": {
+    "snapshot": {
+      "path": "research/inputs/2026-12-05-1200-snapshot.json",
+      "blob_sha": "e57ac2daadc03762f014b14ba7d620997eb8fe12"
+    },
+    "forecast": {
+      "path": "research/weekly/2026-12-05-forecast.json",
+      "blob_sha": "be7495785afa61e462b97c0a950fe5510aa61a4d"
+    },
+    "generator": {
+      "path": "research/scripts/generate_2026_12_05.js",
+      "blob_sha": "d20415ec349c38f98348d5d63dcbc44e859f98cc"
+    }
+  },
+  "observations": {
+    "productivity": {
+      "first_url": "https://www.bls.gov/news.release/archives/prod2_11052026.htm",
+      "revised_url": "https://www.bls.gov/news.release/prod2.nr0.htm",
+      "first_at": "2026-11-05T08:30:00-05:00",
+      "revised_at": "2026-12-08T08:30:00-05:00",
+      "period": "2026Q3",
+      "unit": "annualized quarterly percent except explicitly yoy",
+      "first": {
+        "productivity": 3.6,
+        "output": 3.7,
+        "hours": 0.1,
+        "compensation": 2.9,
+        "ulc": -0.7,
+        "productivity_yoy": 2.1,
+        "ulc_yoy": 2.4
+      },
+      "revised": {
+        "productivity": 4.9,
+        "output": 4.9,
+        "hours": 0,
+        "compensation": 2.8,
+        "ulc": -2,
+        "productivity_yoy": 2.4,
+        "ulc_yoy": 1.8
+      },
+      "note": "BLS revision cites Nov25 BEA and Nov6 employment inputs; not independent evidence of GDP revision; not frozen target."
+    },
+    "sp500": {
+      "url": "https://fred.stlouisfed.org/series/SP500",
+      "reference": 7297.07,
+      "values": {
+        "2026-12-04": 7297.07,
+        "2026-12-07": 7222.54
+      },
+      "updated": "2026-12-07T21:09:00-06:00",
+      "secondary": {
+        "url": "https://apnews.com/article/6070d27fec8b7d8d78c399395771e57e",
+        "date": "2026-12-08",
+        "value": 7257.08
+      }
+    },
+    "nasdaq100": {
+      "url": "https://fred.stlouisfed.org/series/NASDAQ100",
+      "reference": 26895.39,
+      "values": {
+        "2026-12-04": 26895.39,
+        "2026-12-07": 26454.18,
+        "2026-12-08": 26691.38
+      },
+      "updated": "2026-12-08T22:37:00-06:00"
+    },
+    "dgs10": {
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "values": {
+        "2026-12-04": 5.01,
+        "2026-12-07": 5.01
+      },
+      "updated": "2026-12-08T15:16:00-06:00",
+      "treasury_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "note": "Dec8 official Treasury row unavailable in retrieved text; FRED Dec7 not substituted."
+    },
+    "nikkei": {
+      "url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12092026&idx=nk225",
+      "quality": "issuer indexed daily summary; direct open failed",
+      "date": "2026-12-09",
+      "reference": 59944.73,
+      "close": 59354.99,
+      "day_change": -657.34,
+      "technology_contribution": -798.53,
+      "advances": 107,
+      "declines": 118
+    },
+    "japan_gdp": {
+      "url": "https://www.esri.cao.go.jp/jp/sna/menu.html",
+      "archive": "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/toukei_2026.html",
+      "date": "2026-12-08",
+      "real_qoq": -0.2,
+      "nominal_qoq": 0.3,
+      "first_vintage": null,
+      "quality": "official revised headline, first numeric vintage not verified; exact release minute not verified"
+    },
+    "calendar": {
+      "fed": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "fed_at": "2026-12-09T14:00:00-05:00",
+      "cpi_at": "2026-12-10T08:30:00-05:00",
+      "claims_at": "2026-12-10T08:30:00-05:00",
+      "wei_at": "2026-12-10T10:30:00-06:00",
+      "note": "all future relative to run start; no outcome scoring; WEI time from frozen snapshot not newly independently verified."
+    }
+  },
+  "output": {
+    "event_covariance_pct_squared": [
+      [
+        4.7757,
+        7.5211500000000004
+      ],
+      [
+        7.5211500000000004,
+        11.994675
+      ]
+    ],
+    "total_covariance_pct_squared": [
+      [
+        22.4157,
+        7.5211500000000004
+      ],
+      [
+        7.5211500000000004,
+        50.434675000000006
+      ]
+    ],
+    "implied_correlation": 0.22368841083045968,
+    "analytic_centers_pct": [
+      -1.28,
+      -1.655
+    ],
+    "mixture_components": 32,
+    "mixture_weight_sum": 0.9999999999999998,
+    "joint_both_le_minus5_pct": {
+      "hybrid": 9.413527676332102,
+      "statistical": 2.45542065891224
+    },
+    "opposing_tech_rebound_flags": {
+      "both_probability": 0.09,
+      "either_probability": 0.51,
+      "note": "independence allows co-occurrence, not necessarily contradictory within week; no assumption of exclusive states"
+    },
+    "macro_revision_pp": {
+      "productivity": 1.3000000000000003,
+      "output": 1.2000000000000002,
+      "hours": -0.1,
+      "compensation": -0.10000000000000009,
+      "ulc": -1.3,
+      "productivity_yoy": 0.2999999999999998,
+      "ulc_yoy": -0.5999999999999999
+    },
+    "unit_labor_cost_from_rounded_rates": {
+      "first": -0.675675675675691,
+      "revised": -2.0019065776930356
+    },
+    "interim": {
+      "sp500_dec7": -1.0213688507853091,
+      "sp500_dec8_secondary": -0.5480281811740872,
+      "stale_sp500_error_pp": -0.4733406696112219,
+      "ndx_dec7": -1.6404670094019802,
+      "ndx_dec8": -0.7585314806738186,
+      "nikkei_dec9": -0.9838062495235333,
+      "nikkei_daily": -1.0953415739732075,
+      "nikkei_nontech_contribution": 141.18999999999994,
+      "dgs10_dec7_change_bp": 0
+    },
+    "page_update_hours_after_close": {
+      "sp500": 6.15,
+      "ndx": 7.616666666666666
+    }
+  },
+  "execution": {
+    "actual": "V8 deterministic analytical 32-state enumeration and source-feature arithmetic twice; identical results and assertions passed; no RNG, no new fit, no production generator replay; normal CDF polynomial approximation",
+    "seed": null,
+    "frozen_seed": 20261205,
+    "prior_ci": {
+      "run": 47508474349,
+      "conclusion": "success"
+    },
+    "script": "research/scripts/audit_2026_12_09_mixture.js"
+  },
+  "interpretation": [
+    "Productivity revision weakens a simple labor-cost inflation narrative but does not identify AI causality; overlaps prior GDP input. Manufacturing productivity revised down from +0.3 to -0.5 (BLS revised report). No formal target score.",
+    "Interim equity declines are directionally consistent with frozen negative hybrid centers, but not settlement; S&P Dec8 secondary only, no mixed-date synchronized panel. Technology contribution exceeds net Nikkei decline; other sectors offset; not causal attribution.",
+    "Mixture conditional on fixed flags and independent Gaussian innovations. Analytic tail is model-implied, not new out-of-sample prediction or calibration. Co-occurrence of rebound and deleveraging could represent different sessions; alternative dependence requires prospective registration.",
+    "FOMC, CPI, claims and WEI outcomes not yet observed; do not revise frozen Dec5 probabilities. Dec5 late origin and parallel no-launch unchanged."
+  ],
+  "limitations": [
+    "No complete current cross-market panel or verified Dec8 Treasury row; China CPI/PPI issuer result not recovered; Japan GDP first numeric vintage not recovered.",
+    "No independent proof of first availability from FRED page timestamps; no complete repository test rerun locally; prior CI success only.",
+    "No historical files changed; no candidate promotion; index append only."
+  ]
+}
