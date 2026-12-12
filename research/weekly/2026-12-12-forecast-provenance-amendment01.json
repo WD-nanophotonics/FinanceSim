@@ -1,0 +1,17 @@
+{
+  "record_type": "append_only_forecast_provenance_amendment",
+  "forecast": "research/weekly/2026-12-12-forecast.json",
+  "forecast_commit": "fa9871911580730b682afbe6a840c4bf4bd18b12",
+  "forecast_blob_sha": "142531f7ff6f5b361e4cfe1cf508625c70c722f9",
+  "remote_git_committer_time": "2026-12-12T03:00:54Z",
+  "remote_actions_created_time": "2026-12-12T03:00:57Z",
+  "cutoff": "2026-12-12T03:00:00Z",
+  "late_seconds": 54,
+  "eligible_on_time": false,
+  "forecast_values_changed": false,
+  "corrections": {
+    "generator_path": "research/scripts/generate_2026_12_12.js",
+    "created_after_cutoff": true
+  },
+  "note": "Generator embedded old path due to copied underscore filename and null timing flag; preserve exact original forecast and replay bytes. Git metadata not independent timestamp. Dated evidence prior to cutoff, exact per-source access clocks not instrumented. Prior source scripts fetched and read; only Dec9 daily record in prior seven days. All three policy event probabilities and market outputs unchanged. 20,000 V8 draws repeated deterministically."
+}
