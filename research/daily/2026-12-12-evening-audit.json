@@ -1,0 +1,316 @@
+{
+  "record_type": "evening_weekly_read_only_audit",
+  "run_start_as_of": "2026-12-12T19:44:35+09:00",
+  "access_time": "2026-12-12 evening JST; individual fetch times not instrumented; no claim of noon availability",
+  "source_commit": "dff34386f26dc355d588522b5f01a5b4aad27721",
+  "model_source_commit": "d0085c56360545acad3a3e78d3a6708c5e30e5a9",
+  "artifacts": [
+    {
+      "path": "research/weekly/2026-12-05-forecast.json",
+      "blob_sha": "be7495785afa61e462b97c0a950fe5510aa61a4d"
+    },
+    {
+      "path": "research/weekly/2026-12-12-verification.json",
+      "blob_sha": "746145a12426cdfe0ba6826ce65c8dd4e40bd715"
+    },
+    {
+      "path": "research/inputs/2026-12-12-1200-snapshot.json",
+      "blob_sha": "79a183a4ff121d52a403e2ea8d3e94a42d69f830"
+    },
+    {
+      "path": "research/weekly/2026-12-12-forecast.json",
+      "blob_sha": "142531f7ff6f5b361e4cfe1cf508625c70c722f9"
+    }
+  ],
+  "observations": {
+    "us_cpi": {
+      "first_at": "2026-12-10T08:30:00-05:00",
+      "url": "https://www.bls.gov/news.release/cpi.htm",
+      "prior_first_url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "nov": {
+        "headline_mom": -0.1,
+        "core_mom": 0.2,
+        "headline_yoy": 3.7,
+        "core_yoy": 2.9,
+        "energy_mom": -4.6,
+        "gasoline_mom": -8.6,
+        "food_mom": 0.5
+      },
+      "oct_first": {
+        "headline_mom": 0.4,
+        "core_mom": 0.3
+      },
+      "oct_current": {
+        "headline_mom": 0.4,
+        "core_mom": 0.3
+      }
+    },
+    "claims": {
+      "first_at": "2026-12-10T08:30:00-05:00",
+      "url": "https://www.dol.gov/ui/data.pdf?release=20261210",
+      "first_k": 193,
+      "prior_first_k": 181,
+      "prior_current_k": 181,
+      "four_week_avg_k": 191.75,
+      "prior_four_week_avg_k": 194,
+      "continued_k": 1661,
+      "continued_prior_first_k": 1730,
+      "continued_prior_revised_k": 1712
+    },
+    "fed": {
+      "at": "2026-12-09T14:00:00-05:00",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+      "range": [
+        4,
+        4.25
+      ],
+      "change_bp": 25,
+      "vote": "12-0"
+    },
+    "wei": {
+      "url": "https://www.dallasfed.org/research/wei?d=1&s=tw",
+      "date": "2026-12-05",
+      "release_date": "2026-12-10",
+      "exact_release_minute": null,
+      "first": 3.13,
+      "prior_first": 3.75,
+      "prior_revised": 3.76
+    },
+    "china": {
+      "nov_release": "2026-12-09T09:30:00+08:00",
+      "oct_release": "2026-11-09T09:30:00+08:00",
+      "nov_url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html",
+      "nov_ppi_url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202612/t20261209_1966049.html",
+      "oct_cpi_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965795.html",
+      "oct_ppi_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965794.html",
+      "oct_interpretation": "https://www.stats.gov.cn/xxgk/jd/sjjd2020/202611/t20261109_1965796.html",
+      "oct_first": {
+        "cpi_mom": 0,
+        "cpi_yoy": 0.7,
+        "core_yoy": 0.8,
+        "ppi_mom": 0.7,
+        "ppi_yoy": 5.7,
+        "input_yoy": 7.9
+      },
+      "nov_first": {
+        "cpi_mom": -0.2,
+        "cpi_yoy": 0.6,
+        "core_yoy": 0.8,
+        "ppi_mom": -0.3,
+        "ppi_yoy": 5.3,
+        "input_yoy": 8.4
+      },
+      "oct_values_match_nov_comparators": true,
+      "note": "not a frozen target; no forecast rewrite; output/input aggregate indexes differ in weights"
+    },
+    "sp500": {
+      "url": "https://fred.stlouisfed.org/series/SP500",
+      "close": 7066.17,
+      "date": "2026-12-11",
+      "prior_day": 7046.57,
+      "page_update": "2026-12-11T20:05:00-06:00"
+    },
+    "nasdaq100": {
+      "url": "https://fred.stlouisfed.org/series/NASDAQ100",
+      "close": 26312.85,
+      "date": "2026-12-11",
+      "prior_day": 25980.12,
+      "page_update": "2026-12-11T22:37:00-06:00"
+    },
+    "treasury": {
+      "url": "https://www.ustreas.gov/",
+      "date": "2026-12-11",
+      "two_year": 4.74,
+      "ten_year": 4.88,
+      "thirty_year": null,
+      "note": "homepage excerpt confirms 2Y/10Y; 30Y not visible in excerpt; morning 5.26 retained as archived observational, not independently reverified here"
+    },
+    "calendar": {
+      "boj": "https://www.boj.or.jp/en/about/calendar",
+      "ecb": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.et.html",
+      "boe": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+      "bls": "https://www.bls.gov/schedule/2026/12_sched.htm",
+      "boj_statement_time": "undecided",
+      "ecb_at": "2026-12-17T14:15:00+01:00",
+      "boe_date": "2026-12-17"
+    }
+  },
+  "output": {
+    "summary": {
+      "A": {
+        "llm": {
+          "n": 5,
+          "brier": 0.13986,
+          "coverage_counts": {
+            "50": 3,
+            "80": 5,
+            "90": 5
+          }
+        },
+        "statistical": {
+          "n": 5,
+          "brier": 0.25,
+          "coverage_counts": {
+            "50": 2,
+            "80": 4,
+            "90": 4
+          }
+        },
+        "hybrid": {
+          "n": 5,
+          "brier": 0.161806126,
+          "coverage_counts": {
+            "50": 3,
+            "80": 4,
+            "90": 5
+          }
+        }
+      },
+      "B": {
+        "llm": {
+          "n": 5,
+          "brier": 0.19450000000000003,
+          "coverage_counts": {
+            "50": 4,
+            "80": 5,
+            "90": 5
+          }
+        },
+        "statistical": {
+          "n": 5,
+          "brier": 0.20763173999999998,
+          "coverage_counts": {
+            "50": 4,
+            "80": 4,
+            "90": 4
+          }
+        },
+        "hybrid": {
+          "n": 5,
+          "brier": 0.164025184,
+          "coverage_counts": {
+            "50": 4,
+            "80": 5,
+            "90": 5
+          }
+        }
+      },
+      "C": {
+        "llm": {
+          "n": 10,
+          "brier": 0.23271999999999998,
+          "coverage_counts": {
+            "50": 9,
+            "80": 10,
+            "90": 10
+          }
+        },
+        "statistical": {
+          "n": 10,
+          "brier": 0.249201022,
+          "coverage_counts": {
+            "50": 8,
+            "80": 10,
+            "90": 10
+          }
+        },
+        "hybrid": {
+          "n": 10,
+          "brier": 0.20396148099999997,
+          "coverage_counts": {
+            "50": 9,
+            "80": 10,
+            "90": 10
+          }
+        }
+      }
+    },
+    "equities": {
+      "actual_mean": -2.5088643165779074,
+      "arms": {
+        "llm": {
+          "mean": -0.16666666666666666,
+          "mae": 2.3421976499112414
+        },
+        "statistical": {
+          "mean": -0.0023999999999999994,
+          "mae": 2.5064643165779077
+        },
+        "hybrid": {
+          "mean": -1.1637,
+          "mae": 1.3781241860834663
+        }
+      }
+    },
+    "mixture": {
+      "states": 64,
+      "weight_sum": 1.0000000000000004,
+      "center": [
+        -0.6710000000000002,
+        -0.8120000000000002
+      ],
+      "event_cov": [
+        [
+          4.733130999999999,
+          7.480031999999999
+        ],
+        [
+          7.480031999999999,
+          11.981104
+        ]
+      ],
+      "total_cov": [
+        [
+          22.373131,
+          7.480031999999999
+        ],
+        [
+          7.480031999999999,
+          50.42110400000001
+        ]
+      ],
+      "corr": 0.22270701538353044,
+      "joint_hybrid": 0.07179321036514973,
+      "joint_statistical": 0.024554206589122402
+    },
+    "china": {
+      "cpi_mom_delta": -0.2,
+      "cpi_yoy_delta": -0.09999999999999998,
+      "core_yoy_delta": 0,
+      "ppi_mom_delta": -1,
+      "ppi_yoy_delta": -0.40000000000000036,
+      "input_yoy_delta": 0.5,
+      "input_output_gap_nov": 3.1000000000000005,
+      "input_output_gap_oct": 2.2
+    },
+    "latency": {
+      "sp500_update_jst": "2026-12-12T11:05:00+09:00",
+      "ndx_update_jst": "2026-12-12T13:37:00+09:00",
+      "ndx_update_after_cutoff_minutes": 97,
+      "sp500_stale_dec10_error_pp": -0.2686009590150617,
+      "ndx_stale_dec10_error_pp": -1.2371265112720045
+    }
+  },
+  "execution": {
+    "actual": "V8 independent deterministic score/coverage and 64-state mixture calculation twice, assertions passed; no new fit or RNG in evening; normal CDF approximation",
+    "seed": null,
+    "archived_seed": 20261212,
+    "archived_draws": 20000,
+    "prior_ci": {
+      "run": 48922754745,
+      "conclusion": "success",
+      "python": [
+        "3.10",
+        "3.12"
+      ],
+      "exact_forecast_and_scoring_replay": true
+    },
+    "script": "research/scripts/audit_2026_12_12_evening.js"
+  },
+  "limitations": [
+    "Dec5 and Dec12 origins late, Dec12 Git 12:00:54 JST and Actions 12:00:57 JST; neither is strict on-time. Nasdaq page update 13:37 JST is not first-availability proof.",
+    "Gold and FX conditional; historical yields use amended reference; B derives from C. Current cumulative ledger mixes late cohorts, not independently recomputed in full.",
+    "Morning 28-target forecast retained; no replacement or retroactive admission. New macro sources gathered in evening; not treated as morning input.",
+    "No new production run locally; CI replay verified. No parallel launch, production model change or candidate promotion."
+  ]
+}
