@@ -1,0 +1,1991 @@
+{
+  "record_type": "FinanceSim_three_arm_weekly_forecast_Dec12",
+  "information_cutoff": "2026-12-12T12:00:00+09:00",
+  "created_after_cutoff": null,
+  "model_version": "legacy shared shock MC, Dec12 input revision and multiple policy events",
+  "input_path": "research/inputs/2026-12-12-1200-snapshot.json",
+  "generator_path": "research/scripts/generate_2026_12_05.js",
+  "source_commit": "d0085c56360545acad3a3e78d3a6708c5e30e5a9",
+  "seed": 20261212,
+  "draws": 20000,
+  "arm_ids": [
+    "llm",
+    "statistical",
+    "hybrid"
+  ],
+  "holiday_rules": "Dec14-18 ordinary planned sessions; BoJ statement time unknown, press conference 15:30 JST",
+  "market_forecasts": {
+    "sp500": {
+      "group": "C",
+      "name": "S&P 500",
+      "reference_level": 7066.17,
+      "reference_unit": "index",
+      "target_date": "2026-12-18",
+      "target_close_rule": "NYSE/Nasdaq Dec18 regular cash close 16:00 EST",
+      "unit": "percent_return",
+      "source": "https://www.investing.com/indices/us-spx-500-historical-data",
+      "quality": "Dec11 dated close; same series required Dec18.",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": 0.3,
+          "prob_positive": 0.53,
+          "interval_50": [
+            -2.9578,
+            3.5578
+          ],
+          "interval_80": [
+            -5.8899,
+            6.4899
+          ],
+          "interval_90": [
+            -7.6446,
+            8.2446
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec12",
+          "point_change": -0.0021,
+          "prob_positive": 0.4978,
+          "interval_50": [
+            -2.8105,
+            2.817
+          ],
+          "interval_80": [
+            -5.3622,
+            5.3797
+          ],
+          "interval_90": [
+            -6.9454,
+            6.9376
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": -0.6987,
+          "prob_positive": 0.445,
+          "interval_50": [
+            -3.9094,
+            2.519
+          ],
+          "interval_80": [
+            -6.7722,
+            5.3935
+          ],
+          "interval_90": [
+            -8.5614,
+            7.0463
+          ]
+        }
+      }
+    },
+    "nasdaq100": {
+      "group": "C",
+      "name": "NASDAQ 100",
+      "reference_level": 26312.85,
+      "reference_unit": "index",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Nasdaq Dec18 cash close, Yahoo final historical row",
+      "unit": "percent_return",
+      "source": "https://www.investing.com/indices/nq-100-historical-data",
+      "quality": "Dec11 dated close; same series required Dec18.",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": 0.5,
+          "prob_positive": 0.54,
+          "interval_50": [
+            -4.3091,
+            5.3091
+          ],
+          "interval_80": [
+            -8.6375,
+            9.6375
+          ],
+          "interval_90": [
+            -11.2278,
+            12.2278
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec12",
+          "point_change": 0.0219,
+          "prob_positive": 0.5013,
+          "interval_50": [
+            -4.124,
+            4.2123
+          ],
+          "interval_80": [
+            -7.9322,
+            7.9597
+          ],
+          "interval_90": [
+            -10.3486,
+            10.1801
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": -0.8278,
+          "prob_positive": 0.4546,
+          "interval_50": [
+            -5.6043,
+            4.0195
+          ],
+          "interval_80": [
+            -9.9788,
+            8.2634
+          ],
+          "interval_90": [
+            -12.563,
+            10.7985
+          ]
+        }
+      }
+    },
+    "stoxx600": {
+      "group": "C",
+      "name": "STOXX 600",
+      "reference_level": 643.66,
+      "reference_unit": "index",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Europe Dec18 regular cash close",
+      "unit": "percent_return",
+      "source": "https://www.investing.com/indices/stoxx-600-historical-data",
+      "quality": "Dec11 dated close; same series required Dec18.",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": -0.15,
+          "prob_positive": 0.48,
+          "interval_50": [
+            -2.8648,
+            2.5648
+          ],
+          "interval_80": [
+            -5.3082,
+            5.0082
+          ],
+          "interval_90": [
+            -6.7705,
+            6.4705
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec12",
+          "point_change": 0.0179,
+          "prob_positive": 0.5009,
+          "interval_50": [
+            -2.3203,
+            2.354
+          ],
+          "interval_80": [
+            -4.4509,
+            4.5406
+          ],
+          "interval_90": [
+            -5.7106,
+            5.8707
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": -0.4573,
+          "prob_positive": 0.4555,
+          "interval_50": [
+            -3.0145,
+            2.1236
+          ],
+          "interval_80": [
+            -5.299,
+            4.3651
+          ],
+          "interval_90": [
+            -6.74,
+            5.8163
+          ]
+        }
+      }
+    },
+    "nikkei225": {
+      "group": "C",
+      "name": "Nikkei 225",
+      "reference_level": 57564.61,
+      "reference_unit": "index",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Tokyo Dec18 15:30 JST",
+      "unit": "percent_return",
+      "source": "https://indexes.nikkei.co.jp/en/nkave/archives/data",
+      "quality": "Dec11 dated close; same series required Dec18.",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": -0.45,
+          "prob_positive": 0.46,
+          "interval_50": [
+            -5.2591,
+            4.3591
+          ],
+          "interval_80": [
+            -9.5875,
+            8.6875
+          ],
+          "interval_90": [
+            -12.1778,
+            11.2778
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec12",
+          "point_change": -0.008,
+          "prob_positive": 0.4981,
+          "interval_50": [
+            -4.2012,
+            4.1747
+          ],
+          "interval_80": [
+            -7.9887,
+            7.971
+          ],
+          "interval_90": [
+            -10.1436,
+            10.1522
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": -0.4527,
+          "prob_positive": 0.4738,
+          "interval_50": [
+            -4.988,
+            4.0556
+          ],
+          "interval_80": [
+            -8.9484,
+            8.0745
+          ],
+          "interval_90": [
+            -11.3648,
+            10.5044
+          ]
+        }
+      }
+    },
+    "kospi": {
+      "group": "C",
+      "name": "KOSPI",
+      "reference_level": 5064.32,
+      "reference_unit": "index",
+      "target_date": "2026-12-18",
+      "target_close_rule": "KRX Dec18 15:30 KST",
+      "unit": "percent_return",
+      "source": "https://ph.investing.com/indices/kospi-historical-data",
+      "quality": "Dec11 dated close; same series required Dec18.",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": 0.3,
+          "prob_positive": 0.52,
+          "interval_50": [
+            -5.9053,
+            6.5053
+          ],
+          "interval_80": [
+            -11.4903,
+            12.0903
+          ],
+          "interval_90": [
+            -14.8327,
+            15.4327
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec12",
+          "point_change": -0.0093,
+          "prob_positive": 0.4946,
+          "interval_50": [
+            -5.3073,
+            5.3836
+          ],
+          "interval_80": [
+            -10.2357,
+            10.1717
+          ],
+          "interval_90": [
+            -13.125,
+            13.1192
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": -0.7927,
+          "prob_positive": 0.4615,
+          "interval_50": [
+            -6.6277,
+            5.0749
+          ],
+          "interval_80": [
+            -11.8039,
+            10.2175
+          ],
+          "interval_90": [
+            -14.9557,
+            13.4519
+          ]
+        }
+      }
+    },
+    "csi300": {
+      "group": "C",
+      "name": "CSI 300",
+      "reference_level": 3989.75,
+      "reference_unit": "index",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Shanghai/Shenzhen Dec18 15:00 CST",
+      "unit": "percent_return",
+      "source": "https://www.investing.com/indices/csi300-historical-data",
+      "quality": "Dec11 dated close; same series required Dec18.",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": 0.15,
+          "prob_positive": 0.52,
+          "interval_50": [
+            -2.177,
+            2.477
+          ],
+          "interval_80": [
+            -4.2714,
+            4.5714
+          ],
+          "interval_90": [
+            -5.5247,
+            5.8247
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec12",
+          "point_change": -0.0169,
+          "prob_positive": 0.4962,
+          "interval_50": [
+            -2.0797,
+            2.01
+          ],
+          "interval_80": [
+            -3.8467,
+            3.8141
+          ],
+          "interval_90": [
+            -4.9423,
+            4.9071
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": -0.297,
+          "prob_positive": 0.4602,
+          "interval_50": [
+            -2.4156,
+            1.84
+          ],
+          "interval_80": [
+            -4.2973,
+            3.6933
+          ],
+          "interval_90": [
+            -5.4192,
+            4.8691
+          ]
+        }
+      }
+    },
+    "gold": {
+      "group": "C",
+      "name": "Gold XAU/USD spot",
+      "reference_level": 3730.74,
+      "reference_unit": "USD/oz",
+      "target_date": "2026-12-18",
+      "target_close_rule": "same vendor Dec18 daily close, require matching frozen reference; provider timezone not independently certified",
+      "unit": "percent_return",
+      "source": "https://www.investing.com/currencies/xau-usd-historical-data",
+      "quality": "Daily close; vendor clock uncertified.",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": 0.3,
+          "prob_positive": 0.53,
+          "interval_50": [
+            -4.5867,
+            5.1867
+          ],
+          "interval_80": [
+            -8.9848,
+            9.5848
+          ],
+          "interval_90": [
+            -11.617,
+            12.217
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec12",
+          "point_change": -0.0234,
+          "prob_positive": 0.4972,
+          "interval_50": [
+            -4.2728,
+            4.2138
+          ],
+          "interval_80": [
+            -8.0622,
+            8.01
+          ],
+          "interval_90": [
+            -10.2247,
+            10.3581
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": 0.0338,
+          "prob_positive": 0.5016,
+          "interval_50": [
+            -4.3033,
+            4.3482
+          ],
+          "interval_80": [
+            -8.1904,
+            8.2759
+          ],
+          "interval_90": [
+            -10.5141,
+            10.6061
+          ]
+        }
+      }
+    },
+    "wti": {
+      "group": "C",
+      "name": "NYMEX January 2027 WTI fixed contract",
+      "reference_level": 77.2,
+      "reference_unit": "USD/bbl",
+      "target_date": "2026-12-18",
+      "target_close_rule": "NYMEX Jan2027 fixed contract Dec18 official settlement",
+      "unit": "percent_return",
+      "source": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/11/oil-futures-7-week-amid-middle-east",
+      "quality": "Same Jan2027 NYMEX fixed settlement; no continuous splice.",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": -0.25,
+          "prob_positive": 0.48,
+          "interval_50": [
+            -5.6796,
+            5.1796
+          ],
+          "interval_80": [
+            -10.5665,
+            10.0665
+          ],
+          "interval_90": [
+            -13.4911,
+            12.9911
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec12",
+          "point_change": 0.0619,
+          "prob_positive": 0.5014,
+          "interval_50": [
+            -4.701,
+            4.8348
+          ],
+          "interval_80": [
+            -8.907,
+            9.0997
+          ],
+          "interval_90": [
+            -11.5444,
+            11.6414
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": -0.6124,
+          "prob_positive": 0.4638,
+          "interval_50": [
+            -5.8998,
+            4.5704
+          ],
+          "interval_80": [
+            -10.5614,
+            9.3616
+          ],
+          "interval_90": [
+            -13.2607,
+            12.357
+          ]
+        }
+      }
+    },
+    "usdjpy": {
+      "group": "C",
+      "name": "USD/JPY",
+      "reference_level": 161.39,
+      "reference_unit": "JPY/USD",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Investing.com USD/JPY historical Price daily Dec18 matched Dec11 daily close; not Treasury",
+      "unit": "percent_return",
+      "source": "https://www.investing.com/currencies/usd-jpy-historical-data",
+      "quality": "Daily close; vendor clock uncertified.",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": -0.55,
+          "prob_positive": 0.4,
+          "interval_50": [
+            -2.0238,
+            0.9238
+          ],
+          "interval_80": [
+            -3.3502,
+            2.2502
+          ],
+          "interval_90": [
+            -4.144,
+            3.044
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec12",
+          "point_change": -0.0021,
+          "prob_positive": 0.4993,
+          "interval_50": [
+            -1.2722,
+            1.283
+          ],
+          "interval_80": [
+            -2.4436,
+            2.4268
+          ],
+          "interval_90": [
+            -3.1352,
+            3.1253
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": -0.3025,
+          "prob_positive": 0.4431,
+          "interval_50": [
+            -1.6349,
+            1.042
+          ],
+          "interval_80": [
+            -2.8465,
+            2.2151
+          ],
+          "interval_90": [
+            -3.5726,
+            2.9437
+          ]
+        }
+      }
+    },
+    "us2y": {
+      "group": "C",
+      "name": "US Treasury 2Y par yield",
+      "reference_level": 4.74,
+      "reference_unit": "percent_yield",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Treasury official Dec18 daily par yield",
+      "unit": "basis_points",
+      "source": "https://www.treas.gov/",
+      "quality": "Dec11 dated close; same series required Dec18.",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": -1,
+          "prob_positive": 0.48,
+          "interval_50": [
+            -21.1672,
+            19.1672
+          ],
+          "interval_80": [
+            -39.3184,
+            37.3184
+          ],
+          "interval_90": [
+            -50.1811,
+            48.1811
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec12",
+          "point_change": 0.0845,
+          "prob_positive": 0.4982,
+          "interval_50": [
+            -17.757,
+            17.8982
+          ],
+          "interval_80": [
+            -33.5003,
+            33.8654
+          ],
+          "interval_90": [
+            -42.9179,
+            43.4072
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": -2.4914,
+          "prob_positive": 0.4655,
+          "interval_50": [
+            -21.1521,
+            16.341
+          ],
+          "interval_80": [
+            -37.7806,
+            33.2686
+          ],
+          "interval_90": [
+            -47.9668,
+            42.9069
+          ]
+        }
+      }
+    },
+    "us10y": {
+      "group": "C",
+      "name": "US Treasury 10Y par yield",
+      "reference_level": 4.88,
+      "reference_unit": "percent_yield",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Treasury official Dec18 daily par yield",
+      "unit": "basis_points",
+      "source": "https://www.treas.gov/",
+      "quality": "Dec11 dated close; same series required Dec18.",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": -2,
+          "prob_positive": 0.47,
+          "interval_50": [
+            -19.8403,
+            15.8403
+          ],
+          "interval_80": [
+            -35.897,
+            31.897
+          ],
+          "interval_90": [
+            -45.5064,
+            41.5064
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec12",
+          "point_change": 0.0569,
+          "prob_positive": 0.5037,
+          "interval_50": [
+            -15.4829,
+            15.3449
+          ],
+          "interval_80": [
+            -29.1867,
+            29.3384
+          ],
+          "interval_90": [
+            -37.8895,
+            37.6277
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": -2.025,
+          "prob_positive": 0.4659,
+          "interval_50": [
+            -18.2332,
+            14.2614
+          ],
+          "interval_80": [
+            -32.9592,
+            28.9377
+          ],
+          "interval_90": [
+            -42.5704,
+            38.0728
+          ]
+        }
+      }
+    },
+    "us30y": {
+      "group": "C",
+      "name": "US Treasury 30Y par yield",
+      "reference_level": 5.26,
+      "reference_unit": "percent_yield",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Treasury official Dec18 daily par yield",
+      "unit": "basis_points",
+      "source": "https://www.treas.gov/",
+      "quality": "Dec11 dated close; same series required Dec18.",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": -1,
+          "prob_positive": 0.48,
+          "interval_50": [
+            -16.5133,
+            14.5133
+          ],
+          "interval_80": [
+            -30.4757,
+            28.4757
+          ],
+          "interval_90": [
+            -38.8316,
+            36.8316
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec12",
+          "point_change": -0.0704,
+          "prob_positive": 0.499,
+          "interval_50": [
+            -13.5676,
+            13.475
+          ],
+          "interval_80": [
+            -25.778,
+            25.7603
+          ],
+          "interval_90": [
+            -32.8344,
+            33.058
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": -1.4273,
+          "prob_positive": 0.4703,
+          "interval_50": [
+            -15.4337,
+            12.5337
+          ],
+          "interval_80": [
+            -27.8616,
+            25.3308
+          ],
+          "interval_90": [
+            -35.4415,
+            32.9033
+          ]
+        }
+      }
+    }
+  },
+  "macro_forecasts": {
+    "ppi_mom_dec15": {
+      "group": "A",
+      "name": "US Nov PPI MoM",
+      "definition": "first release minus frozen prior first release",
+      "unit": "percentage_points",
+      "reference_level": 0.3,
+      "target_at": "2026-12-15T08:30:00-05:00",
+      "release_status": "first release; weekly dates provisional",
+      "source": "https://www.bls.gov/ppi/",
+      "confidence": "low, subjective/model-conditional",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "center_level": 0.05,
+          "point_change": -0.25,
+          "prob_positive": 0.35,
+          "interval_50": [
+            -0.7154,
+            0.2154
+          ],
+          "interval_80": [
+            -1.1343,
+            0.6343
+          ],
+          "interval_90": [
+            -1.3849,
+            0.8849
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 0.3,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -0.4047,
+            0.4047
+          ],
+          "interval_80": [
+            -0.7689,
+            0.7689
+          ],
+          "interval_90": [
+            -0.9869,
+            0.9869
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec12",
+          "center_level": 0.12,
+          "point_change": -0.18,
+          "prob_positive": 0.3821,
+          "interval_50": [
+            -0.5847,
+            0.2247
+          ],
+          "interval_80": [
+            -0.9489,
+            0.5889
+          ],
+          "interval_90": [
+            -1.1669,
+            0.8069
+          ]
+        }
+      }
+    },
+    "ppi_yoy_dec15": {
+      "group": "A",
+      "name": "US Nov PPI YoY",
+      "definition": "first release minus frozen prior first release",
+      "unit": "percentage_points",
+      "reference_level": 6.5,
+      "target_at": "2026-12-15T08:30:00-05:00",
+      "release_status": "first release; weekly dates provisional",
+      "source": "https://www.bls.gov/ppi/",
+      "confidence": "low, subjective/model-conditional",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "center_level": 6.2,
+          "point_change": -0.3,
+          "prob_positive": 0.4,
+          "interval_50": [
+            -0.8042,
+            0.2042
+          ],
+          "interval_80": [
+            -1.258,
+            0.658
+          ],
+          "interval_90": [
+            -1.5295,
+            0.9295
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 6.5,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -0.4384,
+            0.4384
+          ],
+          "interval_80": [
+            -0.833,
+            0.833
+          ],
+          "interval_90": [
+            -1.0692,
+            1.0692
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec12",
+          "center_level": 6.3,
+          "point_change": -0.2,
+          "prob_positive": 0.3792,
+          "interval_50": [
+            -0.6384,
+            0.2384
+          ],
+          "interval_80": [
+            -1.033,
+            0.633
+          ],
+          "interval_90": [
+            -1.2692,
+            0.8692
+          ]
+        }
+      }
+    },
+    "imports_dec17": {
+      "group": "A",
+      "name": "US Nov import prices MoM",
+      "definition": "first release minus frozen prior first release",
+      "unit": "percentage_points",
+      "reference_level": 1.1,
+      "target_at": "2026-12-17T08:30:00-05:00",
+      "release_status": "first release; weekly dates provisional",
+      "source": "https://www.bls.gov/news.release/archives/ximpim_11172026.htm",
+      "confidence": "low, subjective/model-conditional",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "center_level": 0.25,
+          "point_change": -0.85,
+          "prob_positive": 0.25,
+          "interval_50": [
+            -1.4705,
+            -0.2295
+          ],
+          "interval_80": [
+            -2.029,
+            0.329
+          ],
+          "interval_90": [
+            -2.3633,
+            0.6633
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 1.1,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -0.5396,
+            0.5396
+          ],
+          "interval_80": [
+            -1.0252,
+            1.0252
+          ],
+          "interval_90": [
+            -1.3159,
+            1.3159
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec12",
+          "center_level": 0.3,
+          "point_change": -0.8,
+          "prob_positive": 0.1587,
+          "interval_50": [
+            -1.3396,
+            -0.2604
+          ],
+          "interval_80": [
+            -1.8252,
+            0.2252
+          ],
+          "interval_90": [
+            -2.1159,
+            0.5159
+          ]
+        }
+      }
+    },
+    "exports_dec17": {
+      "group": "A",
+      "name": "US Nov export prices MoM",
+      "definition": "first release minus frozen prior first release",
+      "unit": "percentage_points",
+      "reference_level": 1.1,
+      "target_at": "2026-12-17T08:30:00-05:00",
+      "release_status": "first release; weekly dates provisional",
+      "source": "https://www.bls.gov/news.release/archives/ximpim_11172026.htm",
+      "confidence": "low, subjective/model-conditional",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "center_level": 0.45,
+          "point_change": -0.65,
+          "prob_positive": 0.3,
+          "interval_50": [
+            -1.3481,
+            0.0481
+          ],
+          "interval_80": [
+            -1.9764,
+            0.6764
+          ],
+          "interval_90": [
+            -2.3524,
+            1.0524
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 1.1,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -0.607,
+            0.607
+          ],
+          "interval_80": [
+            -1.1534,
+            1.1534
+          ],
+          "interval_90": [
+            -1.4804,
+            1.4804
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec12",
+          "center_level": 0.5,
+          "point_change": -0.6,
+          "prob_positive": 0.2525,
+          "interval_50": [
+            -1.207,
+            0.007
+          ],
+          "interval_80": [
+            -1.7534,
+            0.5534
+          ],
+          "interval_90": [
+            -2.0804,
+            0.8804
+          ]
+        }
+      }
+    },
+    "uk_cpi_yoy_dec16": {
+      "group": "A",
+      "name": "UK Nov CPI YoY",
+      "definition": "first release minus frozen prior first release",
+      "unit": "percentage_points",
+      "reference_level": 3.6,
+      "target_at": "2026-12-16T07:00:00+00:00",
+      "release_status": "first release; weekly dates provisional",
+      "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026",
+      "confidence": "low, subjective/model-conditional",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "center_level": 3.7,
+          "point_change": 0.1,
+          "prob_positive": 0.6,
+          "interval_50": [
+            -0.0939,
+            0.2939
+          ],
+          "interval_80": [
+            -0.2684,
+            0.4684
+          ],
+          "interval_90": [
+            -0.3729,
+            0.5729
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 3.6,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -0.1686,
+            0.1686
+          ],
+          "interval_80": [
+            -0.3204,
+            0.3204
+          ],
+          "interval_90": [
+            -0.4112,
+            0.4112
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec12",
+          "center_level": 3.65,
+          "point_change": 0.05,
+          "prob_positive": 0.5793,
+          "interval_50": [
+            -0.1186,
+            0.2186
+          ],
+          "interval_80": [
+            -0.2704,
+            0.3704
+          ],
+          "interval_90": [
+            -0.3612,
+            0.4612
+          ]
+        }
+      }
+    },
+    "uk_cpi_mom_dec16": {
+      "group": "A",
+      "name": "UK Nov CPI MoM",
+      "definition": "first release minus frozen prior first release",
+      "unit": "percentage_points",
+      "reference_level": 0.5,
+      "target_at": "2026-12-16T07:00:00+00:00",
+      "release_status": "first release; weekly dates provisional",
+      "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026",
+      "confidence": "low, subjective/model-conditional",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "center_level": 0.3,
+          "point_change": -0.2,
+          "prob_positive": 0.35,
+          "interval_50": [
+            -0.4327,
+            0.0327
+          ],
+          "interval_80": [
+            -0.6421,
+            0.2421
+          ],
+          "interval_90": [
+            -0.7675,
+            0.3675
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 0.5,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -0.2023,
+            0.2023
+          ],
+          "interval_80": [
+            -0.3845,
+            0.3845
+          ],
+          "interval_90": [
+            -0.4935,
+            0.4935
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec12",
+          "center_level": 0.32,
+          "point_change": -0.18,
+          "prob_positive": 0.2743,
+          "interval_50": [
+            -0.3823,
+            0.0223
+          ],
+          "interval_80": [
+            -0.5645,
+            0.2045
+          ],
+          "interval_90": [
+            -0.6735,
+            0.3135
+          ]
+        }
+      }
+    },
+    "claims_dec17": {
+      "group": "A",
+      "name": "US initial claims week ended Dec12",
+      "definition": "first release minus frozen prior first release",
+      "unit": "thousands_persons",
+      "reference_level": 193,
+      "target_at": "2026-12-17T08:30:00-05:00",
+      "release_status": "first release; weekly dates provisional",
+      "source": "https://www.dol.gov/ui/data.pdf?release=20261210",
+      "confidence": "low, subjective/model-conditional",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "center_level": 195,
+          "point_change": 2,
+          "prob_positive": 0.53,
+          "interval_50": [
+            -11.1863,
+            15.1863
+          ],
+          "interval_80": [
+            -23.0543,
+            27.0543
+          ],
+          "interval_90": [
+            -30.1569,
+            34.1569
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 193,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -11.4663,
+            11.4663
+          ],
+          "interval_80": [
+            -21.7864,
+            21.7864
+          ],
+          "interval_90": [
+            -27.9625,
+            27.9625
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec12",
+          "center_level": 195,
+          "point_change": 2,
+          "prob_positive": 0.5468,
+          "interval_50": [
+            -9.4663,
+            13.4663
+          ],
+          "interval_80": [
+            -19.7864,
+            23.7864
+          ],
+          "interval_90": [
+            -25.9625,
+            29.9625
+          ]
+        }
+      }
+    },
+    "wei_dec17": {
+      "group": "A",
+      "name": "Dallas Fed WEI week ended Dec12",
+      "definition": "first release minus frozen prior first release",
+      "unit": "index_points",
+      "reference_level": 3.13,
+      "target_at": "2026-12-17T10:30:00-06:00",
+      "release_status": "first release; weekly dates provisional",
+      "source": "https://www.dallasfed.org/research/wei?d=1&s=tw",
+      "confidence": "low, subjective/model-conditional",
+      "arms": {
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "center_level": 3.15,
+          "point_change": 0.02,
+          "prob_positive": 0.51,
+          "interval_50": [
+            -0.3833,
+            0.4233
+          ],
+          "interval_80": [
+            -0.7464,
+            0.7864
+          ],
+          "interval_90": [
+            -0.9636,
+            1.0036
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 3.13,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -0.3507,
+            0.3507
+          ],
+          "interval_80": [
+            -0.6664,
+            0.6664
+          ],
+          "interval_90": [
+            -0.8553,
+            0.8553
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec12",
+          "center_level": 3.17,
+          "point_change": 0.04,
+          "prob_positive": 0.5307,
+          "interval_50": [
+            -0.3107,
+            0.3907
+          ],
+          "interval_80": [
+            -0.6264,
+            0.7064
+          ],
+          "interval_90": [
+            -0.8153,
+            0.8953
+          ]
+        }
+      }
+    },
+    "boj_hike_dec18": {
+      "group": "A",
+      "name": "BOJ hike >=25bp",
+      "definition": "1 if BOJ rate >=1.50%, else 0",
+      "unit": "binary_0or1",
+      "reference_level": 0,
+      "target_at": "2026-12-18T23:59:59+09:00",
+      "source": "https://www.boj.or.jp/about/calendar",
+      "calendar": "https://www.boj.or.jp/about/calendar",
+      "baseline_upper": 1.25,
+      "confidence": "low, uncalibrated",
+      "rationale": "All 70 Reuters poll respondents expect hike; statement time uncertain",
+      "arms": {
+        "llm": {
+          "model_id": "llm-policy-judgement-Dec12",
+          "point_change": 0.94,
+          "prob_positive": 0.94,
+          "center_level": 0.94,
+          "interval_50": [
+            1,
+            1
+          ],
+          "interval_80": [
+            1,
+            1
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        },
+        "statistical": {
+          "model_id": "neutral-Bernoulli-baseline",
+          "point_change": 0.5,
+          "prob_positive": 0.5,
+          "center_level": 0.5,
+          "interval_50": [
+            0,
+            1
+          ],
+          "interval_80": [
+            0,
+            1
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        },
+        "hybrid": {
+          "model_id": "hybrid-policy-judgement-Dec12",
+          "point_change": 0.9,
+          "prob_positive": 0.9,
+          "center_level": 0.9,
+          "interval_50": [
+            1,
+            1
+          ],
+          "interval_80": [
+            1,
+            1
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "ecb_hike_dec17": {
+      "group": "A",
+      "name": "ECB hike >=25bp",
+      "definition": "1 if ECB deposit rate >=2.75%, else 0",
+      "unit": "binary_0or1",
+      "reference_level": 0,
+      "target_at": "2026-12-17T14:15:00+01:00",
+      "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+      "calendar": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "baseline_upper": 2.5,
+      "confidence": "low, uncalibrated",
+      "rationale": "Reuters Dec9 unanimous poll; growth risk",
+      "arms": {
+        "llm": {
+          "model_id": "llm-policy-judgement-Dec12",
+          "point_change": 0.9,
+          "prob_positive": 0.9,
+          "center_level": 0.9,
+          "interval_50": [
+            1,
+            1
+          ],
+          "interval_80": [
+            1,
+            1
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        },
+        "statistical": {
+          "model_id": "neutral-Bernoulli-baseline",
+          "point_change": 0.5,
+          "prob_positive": 0.5,
+          "center_level": 0.5,
+          "interval_50": [
+            0,
+            1
+          ],
+          "interval_80": [
+            0,
+            1
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        },
+        "hybrid": {
+          "model_id": "hybrid-policy-judgement-Dec12",
+          "point_change": 0.85,
+          "prob_positive": 0.85,
+          "center_level": 0.85,
+          "interval_50": [
+            1,
+            1
+          ],
+          "interval_80": [
+            0,
+            1
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "boe_hike_dec17": {
+      "group": "A",
+      "name": "BoE hike >=25bp",
+      "definition": "1 if Bank Rate >=4.25%, else 0",
+      "unit": "binary_0or1",
+      "reference_level": 0,
+      "target_at": "2026-12-17T12:00:00+00:00",
+      "source": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+      "calendar": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+      "baseline_upper": 4,
+      "confidence": "low, uncalibrated",
+      "rationale": "Dec11 Reuters poll 34/60 hike, market >80%, UK stagnation",
+      "arms": {
+        "llm": {
+          "model_id": "llm-policy-judgement-Dec12",
+          "point_change": 0.67,
+          "prob_positive": 0.67,
+          "center_level": 0.67,
+          "interval_50": [
+            0,
+            1
+          ],
+          "interval_80": [
+            0,
+            1
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        },
+        "statistical": {
+          "model_id": "neutral-Bernoulli-baseline",
+          "point_change": 0.5,
+          "prob_positive": 0.5,
+          "center_level": 0.5,
+          "interval_50": [
+            0,
+            1
+          ],
+          "interval_80": [
+            0,
+            1
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        },
+        "hybrid": {
+          "model_id": "hybrid-policy-judgement-Dec12",
+          "point_change": 0.65,
+          "prob_positive": 0.65,
+          "center_level": 0.65,
+          "interval_50": [
+            0,
+            1
+          ],
+          "interval_80": [
+            0,
+            1
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "risk_forecasts": {
+    "sp_abs": {
+      "group": "B",
+      "name": "|S&P500 weekly return| >2%",
+      "definition": "abs SP500 Friday return >2%",
+      "unit": "percent",
+      "quality": "Derived from C, not independent observations",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "statistical": {
+          "model_id": "independent-zero-drift-sigma-assumed",
+          "point_change": 3.352,
+          "event_probability": 0.6337,
+          "interval_50": [
+            1.3386,
+            4.8292
+          ],
+          "interval_80": [
+            0.5176,
+            6.9434
+          ],
+          "interval_90": [
+            0.2685,
+            8.2817
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": 3.8309,
+          "event_probability": 0.6751,
+          "interval_50": [
+            1.5279,
+            5.5266
+          ],
+          "interval_80": [
+            0.6177,
+            7.8868
+          ],
+          "interval_90": [
+            0.3086,
+            9.3502
+          ]
+        },
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": 3.2,
+          "event_probability": 0.58,
+          "interval_50": [
+            1,
+            4.7
+          ],
+          "interval_80": [
+            0.3,
+            7.2
+          ],
+          "interval_90": [
+            0,
+            9
+          ]
+        }
+      }
+    },
+    "wti_abs": {
+      "group": "B",
+      "name": "|January 2027 WTI weekly settlement return| >5%",
+      "definition": "abs NYMEX January 2027 WTI same-contract Friday settlement return >5%",
+      "unit": "percent",
+      "quality": "WTI January 2027 fixed contract: matching settlement required",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "statistical": {
+          "model_id": "independent-zero-drift-sigma-assumed",
+          "point_change": 5.6293,
+          "event_probability": 0.4793,
+          "interval_50": [
+            2.2465,
+            8.0946
+          ],
+          "interval_80": [
+            0.883,
+            11.584
+          ],
+          "interval_90": [
+            0.449,
+            13.8559
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": 6.2391,
+          "event_probability": 0.5211,
+          "interval_50": [
+            2.5037,
+            9.0002
+          ],
+          "interval_80": [
+            0.9873,
+            12.8578
+          ],
+          "interval_90": [
+            0.4931,
+            15.298
+          ]
+        },
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": 5.7,
+          "event_probability": 0.52,
+          "interval_50": [
+            1.8,
+            8
+          ],
+          "interval_80": [
+            0.4,
+            12
+          ],
+          "interval_90": [
+            0,
+            15
+          ]
+        }
+      }
+    },
+    "yield_abs": {
+      "group": "B",
+      "name": "|US10Y yield change| >15bp",
+      "definition": "abs US10Y Friday par yield change >15bp",
+      "unit": "basis_points",
+      "quality": "Derived from C, not independent observations",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "statistical": {
+          "model_id": "independent-zero-drift-sigma-assumed",
+          "point_change": 18.2383,
+          "event_probability": 0.5119,
+          "interval_50": [
+            7.2937,
+            26.2684
+          ],
+          "interval_80": [
+            2.8978,
+            37.7821
+          ],
+          "interval_90": [
+            1.4079,
+            45.3576
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": 19.3587,
+          "event_probability": 0.5326,
+          "interval_50": [
+            7.7384,
+            27.9912
+          ],
+          "interval_80": [
+            3.0718,
+            40.4412
+          ],
+          "interval_90": [
+            1.5251,
+            47.8352
+          ]
+        },
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": 17,
+          "event_probability": 0.48,
+          "interval_50": [
+            6,
+            26
+          ],
+          "interval_80": [
+            1,
+            41
+          ],
+          "interval_90": [
+            0,
+            52
+          ]
+        }
+      }
+    },
+    "breadth": {
+      "group": "B",
+      "name": "At least 3 of six equity indexes fall >=1.5%",
+      "definition": "at least 3 of SP500 NASDAQ100 STOXX600 Nikkei225 KOSPI CSI300 decline >=1.5%",
+      "unit": "index_count",
+      "quality": "Derived from C, not independent observations",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "statistical": {
+          "model_id": "independent-zero-drift-sigma-assumed",
+          "point_change": 2.2473,
+          "event_probability": 0.4041,
+          "interval_50": [
+            1,
+            3
+          ],
+          "interval_80": [
+            1,
+            4
+          ],
+          "interval_90": [
+            0,
+            4
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": 2.541,
+          "event_probability": 0.4973,
+          "interval_50": [
+            1,
+            4
+          ],
+          "interval_80": [
+            1,
+            4
+          ],
+          "interval_90": [
+            0,
+            5
+          ]
+        },
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": 2.3,
+          "event_probability": 0.42,
+          "interval_50": [
+            1,
+            4
+          ],
+          "interval_80": [
+            0,
+            6
+          ],
+          "interval_90": [
+            0,
+            6
+          ]
+        }
+      }
+    },
+    "joint": {
+      "group": "B",
+      "name": "S&P500 <=-2% and WTI >=5%",
+      "definition": "SP500 <=-2% AND January 2027 WTI >=5% (strict if matching contract confirmed)",
+      "unit": "binary_0or1",
+      "quality": "WTI January 2027 fixed contract: matching settlement required",
+      "confidence": "low, uncalibrated",
+      "arms": {
+        "statistical": {
+          "model_id": "independent-zero-drift-sigma-assumed",
+          "point_change": 0.0777,
+          "event_probability": 0.0777,
+          "interval_50": [
+            0,
+            0
+          ],
+          "interval_80": [
+            0,
+            0
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261212",
+          "point_change": 0.0876,
+          "event_probability": 0.0876,
+          "interval_50": [
+            0,
+            0
+          ],
+          "interval_80": [
+            0,
+            0
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        },
+        "llm": {
+          "model_id": "LLM-Dec12-subjective",
+          "point_change": 0.08,
+          "event_probability": 0.08,
+          "interval_50": [
+            0,
+            0
+          ],
+          "interval_80": [
+            0,
+            1
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "id": "technology_capex_deleveraging",
+      "p": 0.28,
+      "description": "Tech financing stress continues after Dec10 selloff",
+      "impacts": {
+        "sp500": -2.9,
+        "nasdaq100": -4.8,
+        "stoxx600": -1.8,
+        "nikkei225": -3.5,
+        "kospi": -5.2,
+        "csi300": -0.9,
+        "gold": -1.4,
+        "wti": -1.2,
+        "usdjpy": -0.6,
+        "us2y": -9,
+        "us10y": -8,
+        "us30y": -5
+      }
+    },
+    {
+      "id": "oversold_equity_rebound",
+      "p": 0.35,
+      "description": "Relief rebound after Dec11 semiconductor recovery",
+      "impacts": {
+        "sp500": 2.8,
+        "nasdaq100": 4.8,
+        "stoxx600": 1.9,
+        "nikkei225": 3.5,
+        "kospi": 4.3,
+        "csi300": 1,
+        "gold": 0,
+        "wti": 0.6,
+        "usdjpy": 0.3,
+        "us2y": 4,
+        "us10y": 5,
+        "us30y": 3
+      }
+    },
+    {
+      "id": "global_policy_hawkish_surprise",
+      "p": 0.25,
+      "description": "ECB/BoE/BOJ tightening beyond expectations; Asia pre-close expectation shock only",
+      "impacts": {
+        "sp500": -1.6,
+        "nasdaq100": -2.2,
+        "stoxx600": -0.65,
+        "nikkei225": -0.75,
+        "kospi": -0.85,
+        "csi300": -0.35,
+        "gold": -1.2,
+        "wti": 1,
+        "usdjpy": 0.6,
+        "us2y": 11,
+        "us10y": 9,
+        "us30y": 6
+      }
+    },
+    {
+      "id": "growth_scare",
+      "p": 0.25,
+      "description": "Growth scare after weak payroll; services/WEI counterevidence",
+      "impacts": {
+        "sp500": -1.9,
+        "nasdaq100": -2.4,
+        "stoxx600": -1.3,
+        "nikkei225": -1.7,
+        "kospi": -2.2,
+        "csi300": -1.2,
+        "gold": 1.9,
+        "wti": -3,
+        "usdjpy": -0.8,
+        "us2y": -13,
+        "us10y": -11,
+        "us30y": -7
+      }
+    },
+    {
+      "id": "middle_east_oil_supply",
+      "p": 0.18,
+      "description": "Residual supply disruption",
+      "impacts": {
+        "sp500": -0.6,
+        "nasdaq100": -0.7,
+        "stoxx600": -1,
+        "nikkei225": -1,
+        "kospi": -1,
+        "csi300": -0.25,
+        "gold": 1.5,
+        "wti": 6.5,
+        "usdjpy": -0.2,
+        "us2y": 2,
+        "us10y": 3,
+        "us30y": 3
+      }
+    },
+    {
+      "id": "oil_risk_premium_reversal",
+      "p": 0.32,
+      "description": "Oil continues lower as supply risk premium declines",
+      "impacts": {
+        "sp500": 0.45,
+        "nasdaq100": 0.4,
+        "stoxx600": 0.15,
+        "nikkei225": 0.4,
+        "kospi": 0.45,
+        "csi300": 0.2,
+        "gold": -0.3,
+        "wti": -3.5,
+        "usdjpy": -0.15,
+        "us2y": -4,
+        "us10y": -5,
+        "us30y": -4
+      }
+    }
+  ],
+  "missingness": "Gold/FX close clock uncertain; fixed January WTI; see omissions.",
+  "accessed_at": "2026-12-12 JST; exact access clocks not instrumented",
+  "omissions": [
+    "US retail sales and industrial production, other policy decisions and China releases lack audited baseline/calendar; no fabricated targets",
+    "Parallel v1 not launched, original gate missed",
+    "Gold/FX vendor clocks uncertain"
+  ],
+  "forecast_rationale": {
+    "equities": "Friday relief vs AI funding stress and rate repricing; LLM mild rebound US and ROK, Europe and Japan mixed; Dec9 audit S&P/NDX dependence weak in model",
+    "rates": "Fed hiked but Treasury fell, headline CPI -0.1, core 0.2, oil lower; sticky YoY inflation",
+    "fx": "BOJ hike expected, US rates high",
+    "oil": "Jan settlement down 7.16%; reduced risk premium, supply disruption remains possible",
+    "macro": "WEI 3.13, claims 193; Q3 revised productivity 4.9 and ULC -2.0 are overlapping GDP evidence"
+  },
+  "limitations": [
+    "subjective independent Bernoulli events, shared impacts, not calibrated",
+    "same Nov28 assumed weekly sigma, no fitted recalibration",
+    "zero drift assumed normal; finite sample noise",
+    "subjective pre-simulation centers/probabilities",
+    "same shared shock MC, macro normal proxies, policy judgment",
+    "Dated evidence precedes cutoff; access clocks not certified. Assess remote commit separately.",
+    "Three different forecasting arms use common definitions; baseline itself is a simple assumed normal null model, not empirically fitted.",
+    "B events derived from C assets, so B and C outcomes must not be counted as independent wins."
+  ]
+}
