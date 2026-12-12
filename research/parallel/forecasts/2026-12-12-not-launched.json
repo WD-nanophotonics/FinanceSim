@@ -1,0 +1,6 @@
+{
+  "record_type": "parallel_nonlaunch",
+  "date": "2026-12-12",
+  "reason": "Original Nov28 preregistered launch missed; no new prospective policy or audited complete panel, Dec12 legacy origin late by 54 seconds. Do not backfill.",
+  "eligible": false
+}
