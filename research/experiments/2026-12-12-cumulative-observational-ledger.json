@@ -1,0 +1,68 @@
+{
+  "record_type": "seven_week_observational_ledger",
+  "prior": "research/weekly/2026-12-05-verification-correction01.json",
+  "current": "research/weekly/2026-12-12-verification.json",
+  "groups": {
+    "A": {
+      "n": 45,
+      "arms": {
+        "llm": {
+          "brier": 0.19886035533333335,
+          "coverage80": 0.977777778,
+          "skill": 0.13999441627329823
+        },
+        "statistical": {
+          "brier": 0.23123147000000002,
+          "coverage80": 0.8666667115555555,
+          "skill": 0
+        },
+        "hybrid": {
+          "brier": 0.20525689644444445,
+          "coverage80": 0.9333333337777778,
+          "skill": 0.11233148133147952
+        }
+      }
+    },
+    "B": {
+      "n": 24,
+      "arms": {
+        "llm": {
+          "brier": 0.23368729333333335,
+          "coverage80": 0.7916667916666666,
+          "skill": 0.1287089829953374
+        },
+        "statistical": {
+          "brier": 0.26820808291666665,
+          "coverage80": 0.5416664158333333,
+          "skill": 0
+        },
+        "hybrid": {
+          "brier": 0.25307955416666666,
+          "coverage80": 0.6666667933333335,
+          "skill": 0.05640593894666657
+        }
+      }
+    },
+    "C": {
+      "n": 66,
+      "arms": {
+        "llm": {
+          "brier": 0.24259542606060605,
+          "coverage80": 0.8636364221212122,
+          "skill": 0.029936763990455306
+        },
+        "statistical": {
+          "brier": 0.25008207409090916,
+          "coverage80": 0.7727273051515151,
+          "skill": 0
+        },
+        "hybrid": {
+          "brier": 0.2529464833333333,
+          "coverage80": 0.8333338454545454,
+          "skill": -0.011453876703625188
+        }
+      }
+    }
+  },
+  "method": "Weighted previous reported cumulative by count and append same-target current observational scores; prior rounded coverage; not independently recomputed earlier cohorts; includes late and source caveats, B derived from C. Not preregistered eligible cohort."
+}
