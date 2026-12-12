@@ -1,0 +1,153 @@
+{
+  "record_type": "weekly_observations",
+  "date": "2026-12-12",
+  "access_date": "2026-12-12 JST; exact per-source clock unavailable",
+  "prior_blob_sha": "be7495785afa61e462b97c0a950fe5510aa61a4d",
+  "market": {
+    "sp500": {
+      "level": 7066.17,
+      "reference": 7297.07,
+      "actual_change": -3.164283746764107,
+      "source": "https://www.investing.com/indices/us-spx-500-historical-data",
+      "status": "verified_observational",
+      "note": "Alternate dated cash index source confirms exact frozen reference; not independently official issuer."
+    },
+    "nasdaq100": {
+      "level": 26312.85,
+      "reference": 26895.39,
+      "actual_change": -2.1659473984203315,
+      "source": "https://www.investing.com/indices/nq-100-historical-data",
+      "status": "verified_observational",
+      "note": "Alternate dated cash index source confirms exact frozen reference; not independently official issuer."
+    },
+    "stoxx600": {
+      "level": 643.66,
+      "reference": 656.6,
+      "actual_change": -1.970758452634791,
+      "source": "https://www.investing.com/indices/stoxx-600-historical-data",
+      "status": "verified_observational",
+      "note": ""
+    },
+    "nikkei225": {
+      "level": 57564.61,
+      "reference": 59944.73,
+      "actual_change": -3.9705241811915815,
+      "source": "https://indexes.nikkei.co.jp/en/nkave/archives/data",
+      "status": "verified_observational",
+      "note": ""
+    },
+    "kospi": {
+      "level": 5064.32,
+      "reference": 5241.55,
+      "actual_change": -3.3812517289733113,
+      "source": "https://ph.investing.com/indices/kospi-historical-data",
+      "status": "verified_observational",
+      "note": ""
+    },
+    "csi300": {
+      "level": 3989.75,
+      "reference": 4005.79,
+      "actual_change": -0.40042039148332487,
+      "source": "https://www.investing.com/indices/csi300-historical-data",
+      "status": "verified_observational",
+      "note": ""
+    },
+    "gold": {
+      "level": 3730.74,
+      "reference": 3790.43,
+      "actual_change": -1.5747553707626816,
+      "source": "https://www.investing.com/currencies/xau-usd-historical-data",
+      "status": "conditional",
+      "note": "Frozen 3790.43; current source Dec4 3790.45, do not score strict."
+    },
+    "wti": {
+      "level": 77.2,
+      "reference": 83.15,
+      "actual_change": -7.155742633794349,
+      "source": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/11/oil-futures-7-week-amid-middle-east",
+      "status": "verified_observational",
+      "note": "DTN explicitly January NYMEX official settlement; same source as Dec4."
+    },
+    "usdjpy": {
+      "level": 161.39,
+      "reference": 160.7,
+      "actual_change": 0.4293714996888687,
+      "source": "https://www.investing.com/currencies/usd-jpy-historical-data",
+      "status": "conditional",
+      "note": "Both daily vendor values match dates; clock not independently certified; frozen wording incorrectly says Nov27, use Dec4 level conditionally."
+    },
+    "us2y": {
+      "level": 4.74,
+      "reference": 4.79,
+      "actual_change": -4.999999999999982,
+      "source": "https://www.treas.gov/",
+      "status": "verified_observational",
+      "note": "Dec5 append-only reference amendment; late origin."
+    },
+    "us10y": {
+      "level": 4.88,
+      "reference": 5.01,
+      "actual_change": -12.99999999999999,
+      "source": "https://www.treas.gov/",
+      "status": "verified_observational",
+      "note": "Dec5 append-only reference amendment; late origin."
+    },
+    "us30y": {
+      "level": 5.26,
+      "reference": 5.37,
+      "actual_change": -11.000000000000032,
+      "source": "https://www.treas.gov/",
+      "status": "verified_observational",
+      "note": "Dec5 append-only reference amendment; late origin."
+    }
+  },
+  "macro": {
+    "cpi_mom_dec10": {
+      "level": -0.1,
+      "reference": 0.4,
+      "actual_change": -0.5,
+      "source": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "status": "verified_observational"
+    },
+    "core_cpi_mom_dec10": {
+      "level": 0.2,
+      "reference": 0.3,
+      "actual_change": -0.09999999999999998,
+      "source": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "status": "verified_observational"
+    },
+    "claims_dec10": {
+      "level": 193,
+      "reference": 181,
+      "actual_change": 12,
+      "source": "https://www.reuters.com/world/us/us-weekly-jobless-claims-increase-moderately-2026-12-10/",
+      "status": "verified_observational"
+    },
+    "wei_dec10": {
+      "level": 3.13,
+      "reference": 3.75,
+      "actual_change": -0.6200000000000001,
+      "source": "https://www.dallasfed.org/research/wei?d=1&s=tw",
+      "status": "verified_observational"
+    },
+    "fed_hike_dec09": {
+      "level": 1,
+      "reference": 0,
+      "actual_change": 1,
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "status": "verified_observational"
+    }
+  },
+  "risk": {
+    "sp_abs": 3.164283746764107,
+    "wti_abs": 7.155742633794349,
+    "yield_abs": 12.99999999999999,
+    "breadth": 5,
+    "joint": 0
+  },
+  "notes": [
+    "WEI prior revised to 3.76; frozen 3.75.",
+    "Treasury amended baselines post-noon, late observational only.",
+    "No retrospective forecasting or independent publication receipt."
+  ]
+}
