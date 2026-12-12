@@ -305,3 +305,11 @@ jobs:
           assert len(v['rows'])==24 and [v['groups'][k]['n'] for k in 'ABC']==[7,5,10]
           assert all(set(z['arms'])=={'llm','statistical','hybrid'} for g in ('macro_forecasts','market_forecasts','risk_forecasts') for z in f[g].values())
           PY
+      - name: Replay December12 forecast and verify exact archived JSON
+        run: |
+          node research/scripts/generate_2026_12_12.js research/inputs/2026-12-12-1200-snapshot.json > /tmp/financesim_dec12_replayed.json
+          cmp research/weekly/2026-12-12-forecast.json /tmp/financesim_dec12_replayed.json
+      - name: Replay December12 scoring and compare frozen rows and summary
+        run: |
+          node research/scripts/score_2026_12_12.js > /tmp/financesim_dec12_score.json
+          python -c 'import json; a=json.load(open("/tmp/financesim_dec12_score.json")); b=json.load(open("research/weekly/2026-12-12-verification.json")); assert a["rows"]==b["rows"] and a["summary"]==b["summary"]'
