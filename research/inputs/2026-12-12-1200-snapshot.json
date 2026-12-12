@@ -1,0 +1,573 @@
+{
+  "record_type": "FinanceSim_Dec12_input_snapshot",
+  "data_cutoff": "2026-12-12T12:00:00+09:00",
+  "compiled_after_cutoff": null,
+  "market_asof": "2026-12-11",
+  "source_references": {
+    "settlement": "research/inputs/2026-12-12-settlement-sources.json",
+    "daily": "research/daily/2026-12-09.json",
+    "bls": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+    "fed": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "markets": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-11/",
+    "boj_poll": "https://www.investing.com/news/economy-news/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll-5077661",
+    "ecb_poll": "https://www.investing.com/news/economy-news/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll-5076229",
+    "boe_poll": "https://www.reuters.com/world/boe-hike-rates-425-december-17-majority-view-flips-hold-2026-12-11/"
+  },
+  "source_commit": "d0085c56360545acad3a3e78d3a6708c5e30e5a9",
+  "seed": 20261212,
+  "n": 20000,
+  "model_version": "legacy shared shock MC, Dec12 input revision and multiple policy events",
+  "arm_ids": [
+    "llm",
+    "statistical",
+    "hybrid"
+  ],
+  "market": {
+    "sp500": {
+      "name": "S&P 500",
+      "reference": 7066.17,
+      "sigma_week": 4.2,
+      "llm_point_change": 0.3,
+      "llm_prob_positive": 0.53,
+      "hybrid_residual_center": 0,
+      "reference_unit": "index",
+      "source_url": "https://www.investing.com/indices/us-spx-500-historical-data",
+      "target_date": "2026-12-18",
+      "target_close_rule": "NYSE/Nasdaq Dec18 regular cash close 16:00 EST",
+      "quality": "Dec11 dated close; same series required Dec18."
+    },
+    "nasdaq100": {
+      "name": "NASDAQ 100",
+      "reference": 26312.85,
+      "sigma_week": 6.2,
+      "llm_point_change": 0.5,
+      "llm_prob_positive": 0.54,
+      "hybrid_residual_center": 0,
+      "reference_unit": "index",
+      "source_url": "https://www.investing.com/indices/nq-100-historical-data",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Nasdaq Dec18 cash close, Yahoo final historical row",
+      "quality": "Dec11 dated close; same series required Dec18."
+    },
+    "stoxx600": {
+      "name": "STOXX 600",
+      "reference": 643.66,
+      "sigma_week": 3.5,
+      "llm_point_change": -0.15,
+      "llm_prob_positive": 0.48,
+      "hybrid_residual_center": 0,
+      "reference_unit": "index",
+      "source_url": "https://www.investing.com/indices/stoxx-600-historical-data",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Europe Dec18 regular cash close",
+      "quality": "Dec11 dated close; same series required Dec18."
+    },
+    "nikkei225": {
+      "name": "Nikkei 225",
+      "reference": 57564.61,
+      "sigma_week": 6.2,
+      "llm_point_change": -0.45,
+      "llm_prob_positive": 0.46,
+      "hybrid_residual_center": 0,
+      "reference_unit": "index",
+      "source_url": "https://indexes.nikkei.co.jp/en/nkave/archives/data",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Tokyo Dec18 15:30 JST",
+      "quality": "Dec11 dated close; same series required Dec18."
+    },
+    "kospi": {
+      "name": "KOSPI",
+      "reference": 5064.32,
+      "sigma_week": 8,
+      "llm_point_change": 0.3,
+      "llm_prob_positive": 0.52,
+      "hybrid_residual_center": 0,
+      "reference_unit": "index",
+      "source_url": "https://ph.investing.com/indices/kospi-historical-data",
+      "target_date": "2026-12-18",
+      "target_close_rule": "KRX Dec18 15:30 KST",
+      "quality": "Dec11 dated close; same series required Dec18."
+    },
+    "csi300": {
+      "name": "CSI 300",
+      "reference": 3989.75,
+      "sigma_week": 3,
+      "llm_point_change": 0.15,
+      "llm_prob_positive": 0.52,
+      "hybrid_residual_center": 0,
+      "reference_unit": "index",
+      "source_url": "https://www.investing.com/indices/csi300-historical-data",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Shanghai/Shenzhen Dec18 15:00 CST",
+      "quality": "Dec11 dated close; same series required Dec18."
+    },
+    "gold": {
+      "name": "Gold XAU/USD spot",
+      "reference": 3730.74,
+      "sigma_week": 6.3,
+      "llm_point_change": 0.3,
+      "llm_prob_positive": 0.53,
+      "hybrid_residual_center": 0.1,
+      "reference_unit": "USD/oz",
+      "source_url": "https://www.investing.com/currencies/xau-usd-historical-data",
+      "target_date": "2026-12-18",
+      "target_close_rule": "same vendor Dec18 daily close, require matching frozen reference; provider timezone not independently certified",
+      "quality": "Daily close; vendor clock uncertified."
+    },
+    "wti": {
+      "name": "NYMEX January 2027 WTI fixed contract",
+      "reference": 77.2,
+      "sigma_week": 7,
+      "llm_point_change": -0.25,
+      "llm_prob_positive": 0.48,
+      "hybrid_residual_center": -0.1,
+      "reference_unit": "USD/bbl",
+      "source_url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/11/oil-futures-7-week-amid-middle-east",
+      "target_date": "2026-12-18",
+      "target_close_rule": "NYMEX Jan2027 fixed contract Dec18 official settlement",
+      "quality": "Same Jan2027 NYMEX fixed settlement; no continuous splice."
+    },
+    "usdjpy": {
+      "name": "USD/JPY",
+      "reference": 161.39,
+      "sigma_week": 1.9,
+      "llm_point_change": -0.55,
+      "llm_prob_positive": 0.4,
+      "hybrid_residual_center": -0.1,
+      "reference_unit": "JPY/USD",
+      "source_url": "https://www.investing.com/currencies/usd-jpy-historical-data",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Investing.com USD/JPY historical Price daily Dec18 matched Dec11 daily close; not Treasury",
+      "quality": "Daily close; vendor clock uncertified."
+    },
+    "us2y": {
+      "name": "US Treasury 2Y par yield",
+      "reference": 4.74,
+      "sigma_week": 26,
+      "llm_point_change": -1,
+      "llm_prob_positive": 0.48,
+      "hybrid_residual_center": 0,
+      "reference_unit": "percent_yield",
+      "source_url": "https://www.treas.gov/",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Treasury official Dec18 daily par yield",
+      "quality": "Dec11 dated close; same series required Dec18."
+    },
+    "us10y": {
+      "name": "US Treasury 10Y par yield",
+      "reference": 4.88,
+      "sigma_week": 23,
+      "llm_point_change": -2,
+      "llm_prob_positive": 0.47,
+      "hybrid_residual_center": 0,
+      "reference_unit": "percent_yield",
+      "source_url": "https://www.treas.gov/",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Treasury official Dec18 daily par yield",
+      "quality": "Dec11 dated close; same series required Dec18."
+    },
+    "us30y": {
+      "name": "US Treasury 30Y par yield",
+      "reference": 5.26,
+      "sigma_week": 20,
+      "llm_point_change": -1,
+      "llm_prob_positive": 0.48,
+      "hybrid_residual_center": 0,
+      "reference_unit": "percent_yield",
+      "source_url": "https://www.treas.gov/",
+      "target_date": "2026-12-18",
+      "target_close_rule": "Treasury official Dec18 daily par yield",
+      "quality": "Dec11 dated close; same series required Dec18."
+    }
+  },
+  "macro": {
+    "ppi_mom_dec15": {
+      "name": "US Nov PPI MoM",
+      "reference": 0.3,
+      "llm_center_level": 0.05,
+      "llm_prob_positive": 0.35,
+      "hybrid_center_level": 0.12,
+      "sigma_change": 0.6,
+      "unit": "percentage_points",
+      "target_at": "2026-12-15T08:30:00-05:00",
+      "source_url": "https://www.bls.gov/ppi/",
+      "release_status": "first release; weekly dates provisional",
+      "definition": "first release minus frozen prior first release",
+      "rationale": "Gasoline CPI fell; PPI baskets differ"
+    },
+    "ppi_yoy_dec15": {
+      "name": "US Nov PPI YoY",
+      "reference": 6.5,
+      "llm_center_level": 6.2,
+      "llm_prob_positive": 0.4,
+      "hybrid_center_level": 6.3,
+      "sigma_change": 0.65,
+      "unit": "percentage_points",
+      "target_at": "2026-12-15T08:30:00-05:00",
+      "source_url": "https://www.bls.gov/ppi/",
+      "release_status": "first release; weekly dates provisional",
+      "definition": "first release minus frozen prior first release",
+      "rationale": "Energy easing versus base effects"
+    },
+    "imports_dec17": {
+      "name": "US Nov import prices MoM",
+      "reference": 1.1,
+      "llm_center_level": 0.25,
+      "llm_prob_positive": 0.25,
+      "hybrid_center_level": 0.3,
+      "sigma_change": 0.8,
+      "unit": "percentage_points",
+      "target_at": "2026-12-17T08:30:00-05:00",
+      "source_url": "https://www.bls.gov/news.release/archives/ximpim_11172026.htm",
+      "release_status": "first release; weekly dates provisional",
+      "definition": "first release minus frozen prior first release",
+      "rationale": "Lower energy, nonfuel prices still strong"
+    },
+    "exports_dec17": {
+      "name": "US Nov export prices MoM",
+      "reference": 1.1,
+      "llm_center_level": 0.45,
+      "llm_prob_positive": 0.3,
+      "hybrid_center_level": 0.5,
+      "sigma_change": 0.9,
+      "unit": "percentage_points",
+      "target_at": "2026-12-17T08:30:00-05:00",
+      "source_url": "https://www.bls.gov/news.release/archives/ximpim_11172026.htm",
+      "release_status": "first release; weekly dates provisional",
+      "definition": "first release minus frozen prior first release",
+      "rationale": "Commodity price easing"
+    },
+    "uk_cpi_yoy_dec16": {
+      "name": "UK Nov CPI YoY",
+      "reference": 3.6,
+      "llm_center_level": 3.7,
+      "llm_prob_positive": 0.6,
+      "hybrid_center_level": 3.65,
+      "sigma_change": 0.25,
+      "unit": "percentage_points",
+      "target_at": "2026-12-16T07:00:00+00:00",
+      "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026",
+      "release_status": "first release; weekly dates provisional",
+      "definition": "first release minus frozen prior first release",
+      "rationale": "Consensus 3.7, oil decline counterevidence"
+    },
+    "uk_cpi_mom_dec16": {
+      "name": "UK Nov CPI MoM",
+      "reference": 0.5,
+      "llm_center_level": 0.3,
+      "llm_prob_positive": 0.35,
+      "hybrid_center_level": 0.32,
+      "sigma_change": 0.3,
+      "unit": "percentage_points",
+      "target_at": "2026-12-16T07:00:00+00:00",
+      "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026",
+      "release_status": "first release; weekly dates provisional",
+      "definition": "first release minus frozen prior first release",
+      "rationale": "Monthly inflation may slow"
+    },
+    "claims_dec17": {
+      "name": "US initial claims week ended Dec12",
+      "reference": 193,
+      "llm_center_level": 195,
+      "llm_prob_positive": 0.53,
+      "hybrid_center_level": 195,
+      "sigma_change": 17,
+      "unit": "thousands_persons",
+      "target_at": "2026-12-17T08:30:00-05:00",
+      "source_url": "https://www.dol.gov/ui/data.pdf?release=20261210",
+      "release_status": "first release; weekly dates provisional",
+      "definition": "first release minus frozen prior first release",
+      "rationale": "Claims still low; four-week average 191.75"
+    },
+    "wei_dec17": {
+      "name": "Dallas Fed WEI week ended Dec12",
+      "reference": 3.13,
+      "llm_center_level": 3.15,
+      "llm_prob_positive": 0.51,
+      "hybrid_center_level": 3.17,
+      "sigma_change": 0.52,
+      "unit": "index_points",
+      "target_at": "2026-12-17T10:30:00-06:00",
+      "source_url": "https://www.dallasfed.org/research/wei?d=1&s=tw",
+      "release_status": "first release; weekly dates provisional",
+      "definition": "first release minus frozen prior first release",
+      "rationale": "13-week average 3.15"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "technology_capex_deleveraging",
+      "p": 0.28,
+      "description": "Tech financing stress continues after Dec10 selloff",
+      "impacts": {
+        "sp500": -2.9,
+        "nasdaq100": -4.8,
+        "stoxx600": -1.8,
+        "nikkei225": -3.5,
+        "kospi": -5.2,
+        "csi300": -0.9,
+        "gold": -1.4,
+        "wti": -1.2,
+        "usdjpy": -0.6,
+        "us2y": -9,
+        "us10y": -8,
+        "us30y": -5
+      }
+    },
+    {
+      "id": "oversold_equity_rebound",
+      "p": 0.35,
+      "description": "Relief rebound after Dec11 semiconductor recovery",
+      "impacts": {
+        "sp500": 2.8,
+        "nasdaq100": 4.8,
+        "stoxx600": 1.9,
+        "nikkei225": 3.5,
+        "kospi": 4.3,
+        "csi300": 1,
+        "gold": 0,
+        "wti": 0.6,
+        "usdjpy": 0.3,
+        "us2y": 4,
+        "us10y": 5,
+        "us30y": 3
+      }
+    },
+    {
+      "id": "global_policy_hawkish_surprise",
+      "p": 0.25,
+      "description": "ECB/BoE/BOJ tightening beyond expectations; Asia pre-close expectation shock only",
+      "impacts": {
+        "sp500": -1.6,
+        "nasdaq100": -2.2,
+        "stoxx600": -0.65,
+        "nikkei225": -0.75,
+        "kospi": -0.85,
+        "csi300": -0.35,
+        "gold": -1.2,
+        "wti": 1,
+        "usdjpy": 0.6,
+        "us2y": 11,
+        "us10y": 9,
+        "us30y": 6
+      }
+    },
+    {
+      "id": "growth_scare",
+      "p": 0.25,
+      "description": "Growth scare after weak payroll; services/WEI counterevidence",
+      "impacts": {
+        "sp500": -1.9,
+        "nasdaq100": -2.4,
+        "stoxx600": -1.3,
+        "nikkei225": -1.7,
+        "kospi": -2.2,
+        "csi300": -1.2,
+        "gold": 1.9,
+        "wti": -3,
+        "usdjpy": -0.8,
+        "us2y": -13,
+        "us10y": -11,
+        "us30y": -7
+      }
+    },
+    {
+      "id": "middle_east_oil_supply",
+      "p": 0.18,
+      "description": "Residual supply disruption",
+      "impacts": {
+        "sp500": -0.6,
+        "nasdaq100": -0.7,
+        "stoxx600": -1,
+        "nikkei225": -1,
+        "kospi": -1,
+        "csi300": -0.25,
+        "gold": 1.5,
+        "wti": 6.5,
+        "usdjpy": -0.2,
+        "us2y": 2,
+        "us10y": 3,
+        "us30y": 3
+      }
+    },
+    {
+      "id": "oil_risk_premium_reversal",
+      "p": 0.32,
+      "description": "Oil continues lower as supply risk premium declines",
+      "impacts": {
+        "sp500": 0.45,
+        "nasdaq100": 0.4,
+        "stoxx600": 0.15,
+        "nikkei225": 0.4,
+        "kospi": 0.45,
+        "csi300": 0.2,
+        "gold": -0.3,
+        "wti": -3.5,
+        "usdjpy": -0.15,
+        "us2y": -4,
+        "us10y": -5,
+        "us30y": -4
+      }
+    }
+  ],
+  "quality": {
+    "all_scenario_probabilities": "subjective independent Bernoulli events, shared impacts, not calibrated",
+    "sigma": "same Nov28 assumed weekly sigma, no fitted recalibration",
+    "statistical": "zero drift assumed normal; finite sample noise",
+    "llm": "subjective pre-simulation centers/probabilities",
+    "hybrid": "same shared shock MC, macro normal proxies, policy judgment",
+    "holiday": "Dec14-18 ordinary planned sessions; BoJ statement time unknown, press conference 15:30 JST",
+    "source_mismatch": "Gold/FX clocks uncertain, official Treasury Dec11, WTI fixed Jan",
+    "no_forward_data": "Dated observations <=Dec11, exact availability clock not authenticated; remote seal check required"
+  },
+  "risk_definitions": {
+    "sp_abs": "abs SP500 Friday return >2%",
+    "wti_abs": "abs NYMEX January 2027 WTI same-contract Friday settlement return >5%",
+    "yield_abs": "abs US10Y Friday par yield change >15bp",
+    "breadth": "at least 3 of SP500 NASDAQ100 STOXX600 Nikkei225 KOSPI CSI300 decline >=1.5%",
+    "joint": "SP500 <=-2% AND January 2027 WTI >=5% (strict if matching contract confirmed)"
+  },
+  "confidence": "low, subjective/model conditional not empirically calibrated",
+  "accessed_at": "2026-12-12 JST; exact access clocks not instrumented",
+  "llm_risk": {
+    "sp_abs": [
+      3.2,
+      0.58,
+      [
+        1,
+        4.7
+      ],
+      [
+        0.3,
+        7.2
+      ],
+      [
+        0,
+        9
+      ]
+    ],
+    "wti_abs": [
+      5.7,
+      0.52,
+      [
+        1.8,
+        8
+      ],
+      [
+        0.4,
+        12
+      ],
+      [
+        0,
+        15
+      ]
+    ],
+    "yield_abs": [
+      17,
+      0.48,
+      [
+        6,
+        26
+      ],
+      [
+        1,
+        41
+      ],
+      [
+        0,
+        52
+      ]
+    ],
+    "breadth": [
+      2.3,
+      0.42,
+      [
+        1,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "joint": [
+      0.08,
+      0.08,
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "forecast_rationale": {
+    "equities": "Friday relief vs AI funding stress and rate repricing; LLM mild rebound US and ROK, Europe and Japan mixed; Dec9 audit S&P/NDX dependence weak in model",
+    "rates": "Fed hiked but Treasury fell, headline CPI -0.1, core 0.2, oil lower; sticky YoY inflation",
+    "fx": "BOJ hike expected, US rates high",
+    "oil": "Jan settlement down 7.16%; reduced risk premium, supply disruption remains possible",
+    "macro": "WEI 3.13, claims 193; Q3 revised productivity 4.9 and ULC -2.0 are overlapping GDP evidence"
+  },
+  "omissions": [
+    "US retail sales and industrial production, other policy decisions and China releases lack audited baseline/calendar; no fabricated targets",
+    "Parallel v1 not launched, original gate missed",
+    "Gold/FX vendor clocks uncertain"
+  ],
+  "policies": [
+    {
+      "id": "boj_hike_dec18",
+      "name": "BOJ hike >=25bp",
+      "definition": "1 if BOJ rate >=1.50%, else 0",
+      "target_at": "2026-12-18T23:59:59+09:00",
+      "source": "https://www.boj.or.jp/about/calendar",
+      "calendar": "https://www.boj.or.jp/about/calendar",
+      "baseline_upper": 1.25,
+      "probabilities": {
+        "llm": 0.94,
+        "statistical": 0.5,
+        "hybrid": 0.9
+      },
+      "rationale": "All 70 Reuters poll respondents expect hike; statement time uncertain"
+    },
+    {
+      "id": "ecb_hike_dec17",
+      "name": "ECB hike >=25bp",
+      "definition": "1 if ECB deposit rate >=2.75%, else 0",
+      "target_at": "2026-12-17T14:15:00+01:00",
+      "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+      "calendar": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "baseline_upper": 2.5,
+      "probabilities": {
+        "llm": 0.9,
+        "statistical": 0.5,
+        "hybrid": 0.85
+      },
+      "rationale": "Reuters Dec9 unanimous poll; growth risk"
+    },
+    {
+      "id": "boe_hike_dec17",
+      "name": "BoE hike >=25bp",
+      "definition": "1 if Bank Rate >=4.25%, else 0",
+      "target_at": "2026-12-17T12:00:00+00:00",
+      "source": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+      "calendar": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+      "baseline_upper": 4,
+      "probabilities": {
+        "llm": 0.67,
+        "statistical": 0.5,
+        "hybrid": 0.65
+      },
+      "rationale": "Dec11 Reuters poll 34/60 hike, market >80%, UK stagnation"
+    }
+  ]
+}
