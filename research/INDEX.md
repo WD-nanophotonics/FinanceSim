@@ -399,3 +399,10 @@ Current stage: **v0.2 research memory and scenario exploration**.
 - FRED Dec11 S&P/NDX 7066.17/26312.85 match morning observations; NDX page updated 13:37 JST, 97 min after cutoff, not proof of first availability. DOL official claims 193k, prior 181k unchanged; WEI 3.13 vs 3.75 first/3.76 revised; Fed +25bp, CPI -0.1/core +0.2. Treasury homepage 2Y/10Y 4.74/4.88 independently confirmed; 30Y not visible in evening excerpt.
 - China official Nov CPI +0.6% yoy, core +0.8%, PPI +5.3%, PPI mom -0.3%; prior official +0.7/+0.8/+5.7/+0.7, respectively. Input/output PPI yoy gap widened 2.2 to 3.1pp; no causal attribution or new target.
 - Dec12 frozen analytic SP/NDX correlation 0.2227, joint <=-5% probability 7.1793% hybrid vs 2.4554% statistical; internal diagnostic only. Dec12 12:00:54 late, no strict admission, parallel no-launch unchanged.
+
+
+## 2026-12-16: midweek first-vintage prices and model tail attribution
+- [Record](daily/2026-12-16.json), [replay](scripts/audit_2026_12_16_tail_attribution.js); independent deterministic V8 twice, assertions passed, prior CI 48965049971 success. No new RNG, fit, forecast, historical edit or parallel launch.
+- US PPI Nov -0.1% mom/5.7% yoy vs Oct first +0.3/6.5 and revised +0.1/6.3; services +0.5% vs Oct revised -0.2%, ex food/energy/trade +0.4%. UK CPI 3.6% yoy unchanged, -0.3% mom vs +0.5%; four partial A scores LLM/stat/hybrid 0.191250/0.250000/0.175156. No formal settlement yet, late-origin observational only.
+- BOJ Tankan large manufacturing DI 27 vs 24, prior survey expectation 21; nonmanufacturing 36 vs 35, all 22 vs 21. March outlook lower. Interim FRED Dec15 S&P 6893.46 and NDX 25728.48, Nikkei issuer Dec16 58033.11; DGS10 stale Dec14 4.86%; no Treasury Dec15 numeric row, no splice.
+- Frozen 64-state mixture joint SP/NDX <=-5% 0.07179321, same-marginals independent 0.05008365, lift 1.4335; event attribution conditional on model only, not causal or new forecast. Individual web access timestamps not instrumented; new CI unverified.
