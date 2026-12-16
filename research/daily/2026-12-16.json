@@ -1,0 +1,483 @@
+{
+  "record_type": "midweek_first_vintage_and_frozen_tail_attribution",
+  "run_start_as_of": "2026-12-16T19:13:24+09:00",
+  "access_time": "2026-12-16 evening JST; individual web fetch timestamps not instrumented, first availability not independently certified",
+  "source_commit": "0df46c0f2b56452e6cd0c97c5352ec08e5f36f0c",
+  "model_source_commit": "d0085c56360545acad3a3e78d3a6708c5e30e5a9",
+  "artifacts": [
+    {
+      "path": "research/weekly/2026-12-12-forecast.json",
+      "blob_sha": "142531f7ff6f5b361e4cfe1cf508625c70c722f9"
+    },
+    {
+      "path": "research/inputs/2026-12-12-1200-snapshot.json",
+      "blob_sha": "79a183a4ff121d52a403e2ea8d3e94a42d69f830"
+    }
+  ],
+  "observations": {
+    "us_ppi": {
+      "first_at": "2026-12-15T08:30:00-05:00",
+      "prior_first_at": "2026-11-13T08:30:00-05:00",
+      "source": "https://www.bls.gov/news.release/ppi.htm",
+      "prior_source": "https://www.bls.gov/news.release/archives/ppi_11132026.htm",
+      "nov": {
+        "mom": -0.1,
+        "yoy": 5.7,
+        "goods_mom": -1.4,
+        "energy_mom": -6.8,
+        "gasoline_mom": -15.6,
+        "services_mom": 0.5,
+        "ex_food_energy_trade_mom": 0.4,
+        "ex_food_energy_trade_yoy": 4.9
+      },
+      "oct_first": {
+        "mom": 0.3,
+        "yoy": 6.5,
+        "services_mom": 0.2
+      },
+      "oct_revised": {
+        "mom": 0.1,
+        "yoy": 6.3,
+        "services_mom": -0.2,
+        "ex_food_energy_trade_mom": 0.4
+      }
+    },
+    "uk_cpi": {
+      "release_date": "2026-12-16",
+      "release_clock": "07:00 GMT scheduled; actual minute not independently verified",
+      "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+      "prior_source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026",
+      "nov": {
+        "mom": -0.3,
+        "yoy": 3.6,
+        "core_yoy": 2.8,
+        "services_yoy": 3.7
+      },
+      "oct_first": {
+        "mom": 0.5,
+        "yoy": 3.6,
+        "core_yoy": 2.8,
+        "services_yoy": 3.7
+      },
+      "oct_current": {
+        "mom": 0.5,
+        "yoy": 3.6,
+        "core_yoy": 2.8,
+        "services_yoy": 3.7
+      }
+    },
+    "tankan": {
+      "source": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm",
+      "calendar": "https://www.boj.or.jp/en/about/calendar/index.htm",
+      "release_at": "2026-12-14T08:50:00+09:00",
+      "large_mfg": {
+        "sep": 24,
+        "sep_forecast_for_dec": 21,
+        "dec": 27,
+        "dec_forecast_for_mar": 23
+      },
+      "large_nonmfg": {
+        "sep": 35,
+        "sep_forecast_for_dec": 30,
+        "dec": 36,
+        "dec_forecast_for_mar": 31
+      },
+      "all": {
+        "sep": 21,
+        "sep_forecast_for_dec": 15,
+        "dec": 22,
+        "dec_forecast_for_mar": 16
+      },
+      "fy26_usdjpy_sep": 154.23,
+      "fy26_usdjpy_dec": 155.36,
+      "note": "September figures from December comparative survey table; original September release not independently reread; forecasts are survey responses, not realized future values."
+    },
+    "market": {
+      "sp500": {
+        "url": "https://fred.stlouisfed.org/series/SP500",
+        "dates": [
+          "2026-12-11",
+          "2026-12-14",
+          "2026-12-15"
+        ],
+        "levels": [
+          7066.17,
+          6984.58,
+          6893.46
+        ],
+        "page_updated": "2026-12-15T19:02:00-06:00"
+      },
+      "nasdaq100": {
+        "url": "https://fred.stlouisfed.org/series/NASDAQ100",
+        "dates": [
+          "2026-12-11",
+          "2026-12-14",
+          "2026-12-15"
+        ],
+        "levels": [
+          26312.85,
+          25951.63,
+          25728.48
+        ],
+        "page_updated": "2026-12-15T22:37:00-06:00"
+      },
+      "nikkei225": {
+        "url": "https://indexes.nikkei.co.jp/en/nkave/statistics",
+        "dates": [
+          "2026-12-11",
+          "2026-12-14",
+          "2026-12-15",
+          "2026-12-16"
+        ],
+        "levels": [
+          57564.61,
+          58683.56,
+          58198.21,
+          58033.11
+        ]
+      },
+      "dgs10": {
+        "url": "https://fred.stlouisfed.org/series/DGS10",
+        "dates": [
+          "2026-12-11",
+          "2026-12-14"
+        ],
+        "levels": [
+          4.88,
+          4.86
+        ],
+        "page_updated": "2026-12-15T15:16:00-06:00",
+        "note": "Dec15 Treasury official numeric row not recovered; dynamic page date is not quote. Not substitute FRED for Treasury settlement."
+      }
+    },
+    "pending": [
+      "imports_dec17",
+      "exports_dec17",
+      "claims_dec17",
+      "wei_dec17",
+      "ecb_hike_dec17",
+      "boe_hike_dec17",
+      "boj_hike_dec18",
+      "all Friday market and risk outcomes"
+    ],
+    "missing": [
+      "Dec15 official Treasury 2/10/30Y numerical row",
+      "WTI fixed Jan2027 settlement and other market closes not verified this run",
+      "consensus forecasts not retrieved"
+    ]
+  },
+  "output": {
+    "partial_macro_rows": [
+      {
+        "id": "ppi_mom_dec15",
+        "level": -0.1,
+        "baseline": 0.3,
+        "y": -0.4,
+        "event": 0,
+        "arms": {
+          "llm": {
+            "brier": 0.12249999999999998,
+            "absolute_error": 0.15000000000000002,
+            "covered": {
+              "50": 1,
+              "80": 1,
+              "90": 1
+            }
+          },
+          "statistical": {
+            "brier": 0.25,
+            "absolute_error": 0.4,
+            "covered": {
+              "50": 1,
+              "80": 1,
+              "90": 1
+            }
+          },
+          "hybrid": {
+            "brier": 0.14600041,
+            "absolute_error": 0.22000000000000003,
+            "covered": {
+              "50": 1,
+              "80": 1,
+              "90": 1
+            }
+          }
+        }
+      },
+      {
+        "id": "ppi_yoy_dec15",
+        "level": 5.7,
+        "baseline": 6.5,
+        "y": -0.7999999999999998,
+        "event": 0,
+        "arms": {
+          "llm": {
+            "brier": 0.16000000000000003,
+            "absolute_error": 0.49999999999999983,
+            "covered": {
+              "50": 1,
+              "80": 1,
+              "90": 1
+            }
+          },
+          "statistical": {
+            "brier": 0.25,
+            "absolute_error": 0.7999999999999998,
+            "covered": {
+              "50": 0,
+              "80": 1,
+              "90": 1
+            }
+          },
+          "hybrid": {
+            "brier": 0.14379264,
+            "absolute_error": 0.5999999999999999,
+            "covered": {
+              "50": 0,
+              "80": 1,
+              "90": 1
+            }
+          }
+        }
+      },
+      {
+        "id": "uk_cpi_yoy_dec16",
+        "level": 3.6,
+        "baseline": 3.6,
+        "y": 0,
+        "event": 0,
+        "arms": {
+          "llm": {
+            "brier": 0.36,
+            "absolute_error": 0.1,
+            "covered": {
+              "50": 1,
+              "80": 1,
+              "90": 1
+            }
+          },
+          "statistical": {
+            "brier": 0.25,
+            "absolute_error": 0,
+            "covered": {
+              "50": 1,
+              "80": 1,
+              "90": 1
+            }
+          },
+          "hybrid": {
+            "brier": 0.33558849,
+            "absolute_error": 0.05,
+            "covered": {
+              "50": 1,
+              "80": 1,
+              "90": 1
+            }
+          }
+        }
+      },
+      {
+        "id": "uk_cpi_mom_dec16",
+        "level": -0.3,
+        "baseline": 0.5,
+        "y": -0.8,
+        "event": 0,
+        "arms": {
+          "llm": {
+            "brier": 0.12249999999999998,
+            "absolute_error": 0.6000000000000001,
+            "covered": {
+              "50": 0,
+              "80": 0,
+              "90": 0
+            }
+          },
+          "statistical": {
+            "brier": 0.25,
+            "absolute_error": 0.8,
+            "covered": {
+              "50": 0,
+              "80": 0,
+              "90": 0
+            }
+          },
+          "hybrid": {
+            "brier": 0.07524049,
+            "absolute_error": 0.6200000000000001,
+            "covered": {
+              "50": 0,
+              "80": 0,
+              "90": 0
+            }
+          }
+        }
+      }
+    ],
+    "partial_macro": {
+      "llm": {
+        "n": 4,
+        "brier": 0.19125,
+        "coverage": {
+          "50": 0.75,
+          "80": 0.75,
+          "90": 0.75
+        }
+      },
+      "statistical": {
+        "n": 4,
+        "brier": 0.25,
+        "coverage": {
+          "50": 0.5,
+          "80": 0.75,
+          "90": 0.75
+        }
+      },
+      "hybrid": {
+        "n": 4,
+        "brier": 0.1751555075,
+        "coverage": {
+          "50": 0.5,
+          "80": 0.75,
+          "90": 0.75
+        }
+      }
+    },
+    "macro_features": {
+      "ppi_mom_first_to_first": -0.4,
+      "ppi_mom_first_to_revised": -0.2,
+      "ppi_yoy_first_to_first": -0.7999999999999998,
+      "ppi_yoy_first_to_revised": -0.5999999999999996,
+      "ppi_services_first_to_first": 0.3,
+      "ppi_services_first_to_revised": 0.7,
+      "uk_cpi_mom_delta": -0.8,
+      "tankan": {
+        "large_mfg": {
+          "survey_change": 3,
+          "surprise_vs_previous_survey_forecast": 6,
+          "next_quarter_outlook_change": -4
+        },
+        "large_nonmfg": {
+          "survey_change": 1,
+          "surprise_vs_previous_survey_forecast": 6,
+          "next_quarter_outlook_change": -5
+        },
+        "all": {
+          "survey_change": 1,
+          "surprise_vs_previous_survey_forecast": 7,
+          "next_quarter_outlook_change": -6
+        }
+      }
+    },
+    "interim": {
+      "sp500": {
+        "date": "2026-12-15",
+        "level": 6893.46,
+        "change": -2.444181218396957,
+        "unit": "percent",
+        "status": "interim, not settlement"
+      },
+      "nasdaq100": {
+        "date": "2026-12-15",
+        "level": 25728.48,
+        "change": -2.220854069399547,
+        "unit": "percent",
+        "status": "interim, not settlement"
+      },
+      "nikkei225": {
+        "date": "2026-12-16",
+        "level": 58033.11,
+        "change": 0.813868104031279,
+        "unit": "percent",
+        "status": "interim, not settlement"
+      },
+      "dgs10": {
+        "date": "2026-12-14",
+        "level": 4.86,
+        "change": -1.9999999999999574,
+        "unit": "bp",
+        "status": "interim, not settlement"
+      }
+    },
+    "tail_attribution": {
+      "states": 64,
+      "weight_sum": 1.0000000000000004,
+      "joint": 0.07179321036514971,
+      "marginal": [
+        0.18030419774880213,
+        0.2777730870697723
+      ],
+      "independent_same_marginals": 0.05008365362032345,
+      "lift": 1.4334659150349354,
+      "correlation": 0.22270701538353044,
+      "events": [
+        {
+          "id": "technology_capex_deleveraging",
+          "prior": 0.28,
+          "posterior_given_both_le_minus5": 0.6410950080286736,
+          "tail_if_on": 0.1643795313408925,
+          "tail_if_off": 0.03578741887458306,
+          "covariance_contribution": 2.8062719999999994
+        },
+        {
+          "id": "oversold_equity_rebound",
+          "prior": 0.35,
+          "posterior_given_both_le_minus5": 0.09458243373824683,
+          "tail_if_on": 0.019401075892050822,
+          "tail_if_off": 0.10000435969681834,
+          "covariance_contribution": 3.0575999999999994
+        },
+        {
+          "id": "global_policy_hawkish_surprise",
+          "prior": 0.25,
+          "posterior_given_both_le_minus5": 0.4067478540453224,
+          "tail_if_on": 0.11680693700419616,
+          "tail_if_off": 0.0567886348188009,
+          "covariance_contribution": 0.6600000000000001
+        },
+        {
+          "id": "growth_scare",
+          "prior": 0.25,
+          "posterior_given_both_le_minus5": 0.433118843639632,
+          "tail_if_on": 0.12437996901812194,
+          "tail_if_off": 0.054264290814158976,
+          "covariance_contribution": 0.8549999999999999
+        },
+        {
+          "id": "middle_east_oil_supply",
+          "prior": 0.18,
+          "posterior_given_both_le_minus5": 0.2204956634710856,
+          "tail_if_on": 0.08794495306768281,
+          "tail_if_off": 0.06824770586947172,
+          "covariance_contribution": 0.061992
+        },
+        {
+          "id": "oil_risk_premium_reversal",
+          "prior": 0.32,
+          "posterior_given_both_le_minus5": 0.28255929029752586,
+          "tail_if_on": 0.06339324552799275,
+          "tail_if_off": 0.07574613499440006,
+          "covariance_contribution": 0.039168
+        }
+      ]
+    }
+  },
+  "execution": {
+    "actual": "Independent deterministic V8 twice on actual frozen input, assertions passed, replayed previous joint probability; no new forecast, production generator or RNG executed",
+    "seed": null,
+    "archived_seed": 20261212,
+    "archived_draws": 20000,
+    "prior_ci": {
+      "run": 48965049971,
+      "conclusion": "success",
+      "head_sha": "0df46c0f2b56452e6cd0c97c5352ec08e5f36f0c"
+    },
+    "script": "research/scripts/audit_2026_12_16_tail_attribution.js"
+  },
+  "limitations": [
+    "Dec12 forecast late; partial four macro rows observational only, not formal weekly settlement or eligible on-time cohort. No-change UK CPI YoY counts as event false under existing strictly positive definition.",
+    "Tankan original September release not independently verified; survey forecast difference is not market-consensus surprise.",
+    "Event attribution assumes model's independent Bernoulli events and Gaussian residuals; conditional posterior is internal model quantity, not observed cause or updated forecast.",
+    "Market interim FRED equity values match frozen base numerically but frozen vendor verification required on Friday; Treasury dated numeric row unavailable, no substitution; incomplete other markets.",
+    "No historical records, production parameters, or parallel experiment policy changed; no new full CI verified."
+  ]
+}
