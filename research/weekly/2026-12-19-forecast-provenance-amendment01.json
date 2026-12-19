@@ -1,0 +1,14 @@
+{
+  "record_type": "append_only_forecast_provenance",
+  "forecast_commit": "39f05ea3b88d2c96527cc663ab774b75d6fb36e2",
+  "forecast_path": "research/weekly/2026-12-19-forecast.json",
+  "remote_git_committer_time": "2026-12-19T03:00:48Z",
+  "remote_actions_created_time": "2026-12-19T03:00:51Z",
+  "cutoff": "2026-12-19T03:00:00Z",
+  "late_seconds": 48,
+  "eligible_on_time": false,
+  "forecast_values_changed": false,
+  "source_access": "Dec19 JST; exact per-source retrieval timestamps not recorded; cited releases dated before cutoff, availability not independently certified",
+  "prior_generator_blob": "fc169e5d8308083179a57b67e4530f31a8a34e81",
+  "notes": "Original generator and holiday adapter run twice, no byte changes. Holiday supplement excluded from Friday main panel. Source review incomplete in context; no parallel launch."
+}
