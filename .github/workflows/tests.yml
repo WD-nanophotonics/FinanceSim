@@ -313,3 +313,11 @@ jobs:
         run: |
           node research/scripts/score_2026_12_12.js > /tmp/financesim_dec12_score.json
           python -c 'import json; a=json.load(open("/tmp/financesim_dec12_score.json")); b=json.load(open("research/weekly/2026-12-12-verification.json")); assert a["rows"]==b["rows"] and a["summary"]==b["summary"]'
+      - name: Reproduce December 19 observational verification
+        run: |
+          node research/scripts/score_2026_12_19.js > /tmp/dec19-verification.json
+          cmp /tmp/dec19-verification.json research/weekly/2026-12-19-verification.json
+      - name: Reproduce December 19 holiday-aware forecast
+        run: |
+          node research/scripts/generate_2026_12_19.js > /tmp/dec19-forecast.json
+          cmp /tmp/dec19-forecast.json research/weekly/2026-12-19-forecast.json
