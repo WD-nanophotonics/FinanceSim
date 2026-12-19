@@ -1,0 +1,19 @@
+// Independent deterministic audit; Node 18+, from repository root.
+const fs=require('fs');
+function audit(old,v,s,f,ledger){
+ const arms=["llm","statistical","hybrid"],groups={A:"macro_forecasts",B:"risk_forecasts",C:"market_forecasts"},assert=(c,m)=>{if(!c)throw Error(m)},eq=(x,y)=>Math.abs(x-y)<1e-10,out={};
+ assert(v.rows.length===28,"row count");
+ for(const [g,k] of Object.entries(groups)){
+ const all=v.rows.filter(r=>r.group===g),rows=all.filter(r=>r.status==="verified_observational"),scores={};assert(all.length===Object.keys(old[k]).length,"count");
+ for(const arm of arms){
+ let b=0,covered=[0,0,0],mae={},bias={};for(const r of rows){const a=old[k][r.id].arms[arm],p=g==="B"?a.event_probability:a.prob_positive,err=r.y-a.point_change,bs=(p-r.event)**2;assert(eq(bs,r.arms[arm].brier),"brier "+r.id);assert(eq(err,r.arms[arm].error),"error "+r.id);b+=bs;[50,80,90].forEach((n,i)=>{const [lo,hi]=a["interval_"+n];covered[i]+=Number(lo<=r.y&&r.y<=hi)});(mae[r.unit]??=[]).push(Math.abs(err));(bias[r.unit]??=[]).push(err);}
+ const brier=b/rows.length,p=ledger.groups[g],cumulative=(p.arms[arm].brier*p.n+b)/(p.n+rows.length);assert(eq(brier,v.summary[g][arm].brier),"group");assert(eq(covered[1]/rows.length,v.summary[g][arm].coverage),"coverage");assert(eq(cumulative,v.cumulative[g].arms[arm].brier),"cumulative");const avg=o=>Object.fromEntries(Object.entries(o).map(([k,a])=>[k,a.reduce((x,y)=>x+y,0)/a.length]));scores[arm]={brier,covered,mae:avg(mae),bias_actual_minus_forecast:avg(bias),cumulative};
+ }out[g]={n:rows.length,excluded:all.filter(r=>r.status!=="verified_observational").map(r=>r.id),scores};}
+ const cdf=x=>{const a=Math.abs(x),t=1/(1+.2316419*a),d=.3989422804014327*Math.exp(-a*a/2),v=1-d*(.319381530*t-.356563782*t*t+1.781477937*t*t*t-1.821255978*t*t*t*t+1.330274429*t*t*t*t*t);return x>=0?v:1-v};
+ const ids=["sp500","nasdaq100"],sig=ids.map(i=>s.market[i].sigma_week);let mass=0,means=[0,0],seconds=[0,0],cross=0,joint=0;
+ for(let mask=0;mask<2**s.scenarios.length;mask++){let w=1,m=ids.map(i=>s.market[i].hybrid_residual_center);s.scenarios.forEach((e,j)=>{const on=Boolean(mask&(1<<j));w*=on?e.p:1-e.p;if(on)ids.forEach((id,k)=>m[k]+=e.impacts[id]||0)});mass+=w;for(let k=0;k<2;k++){means[k]+=w*m[k];seconds[k]+=w*(m[k]**2+sig[k]**2)}cross+=w*m[0]*m[1];joint+=w*cdf((-5-m[0])/sig[0])*cdf((-5-m[1])/sig[1]);}
+ assert(eq(mass,1),"mass");const corr=(cross-means[0]*means[1])/Math.sqrt((seconds[0]-means[0]**2)*(seconds[1]-means[1]**2));const holiday={assumption:"iid equal daily variance, zero drift, four full-day equivalents vs five; ignores early close, clustering and shocks; not a forecast",sigma5:sig[0],sigma4:sig[0]*Math.sqrt(4/5),p5:2*cdf(-2/sig[0]),p4:2*cdf(-2/(sig[0]*Math.sqrt(4/5))),frozen_mc:f.holiday_supplement.risk_forecasts.sp_abs.arms.statistical.event_probability};assert(holiday.p4<holiday.p5,"holiday monotonic");
+ return {scores:out,model:{states:2**s.scenarios.length,mass,means,corr,joint},holiday,stale:{sp500_pp:100*(7196.60-7301.33)/7066.17,us10y_bp:(4.99-4.98)*100,ndx_fred_update_jst:"2026-12-19T13:38:00+09:00"},features:{japan_cpi_yoy_change_pp:[2.5-2.3,2.6-2.2,2.2-2.2],sentiment_final_minus_flash:56.4-55.7,sentiment_final_minus_nov_final:56.4-51.5,claims_first_to_first:181-193,claims_revised_to_first:181-195,import_first_to_first:.8-1.1,export_first_to_first:-.7-1.1,export_revised_to_first:-.7-1.3,wei_first_to_first:2.60-3.13,wei_revised_to_first:2.60-2.98}};
+}
+const paths=["research/weekly/2026-12-12-forecast.json","research/weekly/2026-12-19-verification.json","research/inputs/2026-12-19-1200-snapshot.json","research/weekly/2026-12-19-forecast.json","research/experiments/2026-12-12-cumulative-observational-ledger.json"];
+console.log(JSON.stringify(audit(...paths.map(p=>JSON.parse(fs.readFileSync(p,'utf8')))),null,2));
