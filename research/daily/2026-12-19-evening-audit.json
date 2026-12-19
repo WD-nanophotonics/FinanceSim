@@ -1,0 +1,497 @@
+{
+  "record_type": "independent_evening_audit",
+  "run_started_at": "2026-12-19T19:08:41+09:00",
+  "as_of": "2026-12-19 evening JST; acquired in this run after start; exact per-source timestamps not instrumented; not noon snapshot",
+  "head_at_read": "304e15d820dcdc1769961e928cfc919225b597eb",
+  "forecast_first_commit": "39f05ea3b88d2c96527cc663ab774b75d6fb36e2",
+  "forecast_git_time": "2026-12-19T12:00:48+09:00",
+  "input_blobs": {
+    "research/weekly/2026-12-12-forecast.json": "142531f7ff6f5b361e4cfe1cf508625c70c722f9",
+    "research/weekly/2026-12-19-verification.json": "4a772d3e391927dd94df618a440105f5ffd5f799",
+    "research/inputs/2026-12-19-1200-snapshot.json": "f328f3e4f017e24276ae7eb2baeb630a46c15285",
+    "research/weekly/2026-12-19-forecast.json": "2ec3df4cbfeae115f9fa9585848cdd790d1f93cc",
+    "research/experiments/2026-12-12-cumulative-observational-ledger.json": "7f54fea37f67903d49bad79f02908840794ed9a1"
+  },
+  "execution": {
+    "environment": "V8 deterministic independent audit twice, equality and assertions passed; initial attempted independent audit used opposite error sign, corrected to actual minus forecast before archive",
+    "seed": null,
+    "production_seed": 20261219,
+    "production_draws": 20000,
+    "production_replay": "CI only, not independently run this evening",
+    "ci_run": 50435077634,
+    "jobs": [
+      {
+        "name": "unit-tests (3.12)",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Reproduce December 19 observational verification",
+            "conclusion": "success"
+          },
+          {
+            "name": "Reproduce December 19 holiday-aware forecast",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "name": "unit-tests (3.10)",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Reproduce December 19 observational verification",
+            "conclusion": "success"
+          },
+          {
+            "name": "Reproduce December 19 holiday-aware forecast",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "script": "research/scripts/audit_2026_12_19_evening.js"
+  },
+  "sources": [
+    {
+      "url": "https://www.bls.gov/news.release/ximpim.htm",
+      "release_or_observation": "2026-12-17 08:30 EST",
+      "values": {
+        "imports_mom": 0.8,
+        "exports_mom": -0.7,
+        "nonfuel_imports": 0.9,
+        "fuel_imports": -0.2,
+        "capital_goods_imports": 1.8,
+        "oct_imports_revised": 1.1,
+        "oct_exports_revised": 1.3
+      }
+    },
+    {
+      "url": "https://www.bls.gov/news.release/archives/ximpim_11172026.htm",
+      "release_or_observation": "2026-11-17 08:30 EST",
+      "values": {
+        "imports_mom": 1.1,
+        "exports_mom": 1.1
+      }
+    },
+    {
+      "url": "https://www.dol.gov/index.php/newsroom/releases/eta",
+      "release_or_observation": "2026-12-17",
+      "values": {
+        "claims_k": 181,
+        "prior_first": 193,
+        "prior_revised": 195,
+        "moving_average_k": 187
+      }
+    },
+    {
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "release_or_observation": "2026-12-18",
+      "values": {
+        "rate": 1.5,
+        "votes_for": 7,
+        "votes_against": 2,
+        "effective": "2026-12-21"
+      }
+    },
+    {
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html?date=20261217",
+      "release_or_observation": "2026-12-17",
+      "values": {
+        "deposit_rate": 2.75,
+        "change_bp": 25,
+        "effective": "2026-12-23"
+      }
+    },
+    {
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "release_or_observation": "2026-12-17",
+      "values": {
+        "rate": 4,
+        "hold_votes": 5,
+        "hike_votes": 4
+      }
+    },
+    {
+      "url": "https://www.dallasfed.org/research/wei",
+      "release_or_observation": "2026-12-17",
+      "values": {
+        "wei": 2.6,
+        "previous_revised": 2.98,
+        "previous_first_from_frozen": 3.13,
+        "method_change": "annual weights and deflation of 2 inputs"
+      }
+    },
+    {
+      "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
+      "release_or_observation": "2026-12-18",
+      "values": {
+        "headline_yoy": 2.5,
+        "ex_fresh_food": 2.6,
+        "ex_fresh_food_energy": 2.2
+      }
+    },
+    {
+      "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html?mod=article_inline",
+      "release_or_observation": "2026-11-20",
+      "values": {
+        "headline_yoy": 2.3,
+        "ex_fresh_food": 2.2,
+        "ex_fresh_food_energy": 2.2,
+        "note": "dated indexed prior page; revision not independently checked"
+      }
+    },
+    {
+      "url": "https://www.sca.isr.umich.edu/?_sp=a1e1a69a-f742-4dbd-ada9-8d3e2203f4b7",
+      "release_or_observation": "2026-12-18",
+      "values": {
+        "final": 56.4,
+        "nov_final": 51.5
+      }
+    },
+    {
+      "url": "https://www.sca.isr.umich.edu/?ICID=ref_fark",
+      "release_or_observation": "Dec preliminary; date not verified",
+      "values": {
+        "flash": 55.7
+      }
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/NASDAQ100",
+      "release_or_observation": "2026-12-18",
+      "values": {
+        "value": 27826.76,
+        "updated": "2026-12-18T22:38:00-06:00"
+      }
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/SP500",
+      "release_or_observation": "2026-12-17",
+      "values": {
+        "value": 7196.6,
+        "note": "stale"
+      }
+    },
+    {
+      "url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
+      "release_or_observation": "2026-12-18",
+      "values": {
+        "value": 7301.33,
+        "note": "secondary corroboration"
+      }
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "release_or_observation": "2026-12-17",
+      "values": {
+        "value": 4.99,
+        "note": "stale"
+      }
+    },
+    {
+      "url": "https://home.treasury.gov/",
+      "release_or_observation": "2026-12-18",
+      "values": {
+        "y2": 4.81,
+        "y10": 4.98,
+        "y30": 5.37,
+        "note": "dated issuer indexed excerpt"
+      }
+    },
+    {
+      "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261218&idx=nk225",
+      "release_or_observation": "2026-12-18",
+      "values": {
+        "value": 60482.35
+      }
+    },
+    {
+      "url": "https://www.bea.gov/news/schedule",
+      "release_or_observation": "2026-12-23 08:30 EST",
+      "values": {
+        "scheduled": "PCE and GDP third estimate"
+      }
+    },
+    {
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-October-2026/",
+      "release_or_observation": "October vintage",
+      "values": {
+        "pce_price": 0.3,
+        "core": 0.3,
+        "income": 0.7,
+        "nominal_pce": 0.3,
+        "real_pce_rounded": 0
+      }
+    },
+    {
+      "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+      "release_or_observation": "2026-11-25",
+      "values": {
+        "first": 3.4,
+        "second": 4.3
+      }
+    },
+    {
+      "url": "https://www.sifma.org/resources/general/holiday-schedule",
+      "release_or_observation": "2026-12-24/25",
+      "values": {
+        "note": "Dec24 14 ET recommended early close; Dec25 closed"
+      }
+    },
+    {
+      "url": "https://www.cmegroup.com/cn-s/markets/energy/crude-oil/light-sweet-crude/calendar",
+      "release_or_observation": "2026-12-21",
+      "values": {
+        "note": "CLF27 expiration"
+      }
+    },
+    {
+      "url": "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude/settlements?redirect=%2Fwti&videoId=6387675589112",
+      "release_or_observation": "2026-12-17",
+      "values": {
+        "feb_settle": 80.91,
+        "note": "Dec18 only intraday quote, not valid reference"
+      }
+    }
+  ],
+  "result": {
+    "scores": {
+      "A": {
+        "n": 10,
+        "excluded": [
+          "wei_dec17"
+        ],
+        "scores": {
+          "llm": {
+            "brier": 0.16609000000000002,
+            "covered": [
+              7,
+              9,
+              9
+            ],
+            "mae": {
+              "percentage_points": 0.5083333333333334,
+              "thousands_persons": 14,
+              "binary_0or1": 0.27666666666666667
+            },
+            "bias_actual_minus_forecast": {
+              "percentage_points": -0.325,
+              "thousands_persons": -14,
+              "binary_0or1": -0.17
+            },
+            "cumulative": 0.1929021089090909
+          },
+          "statistical": {
+            "brier": 0.25,
+            "covered": [
+              6,
+              8,
+              8
+            ],
+            "mae": {
+              "percentage_points": 0.6833333333333335,
+              "thousands_persons": 12,
+              "binary_0or1": 0.5
+            },
+            "bias_actual_minus_forecast": {
+              "percentage_points": -0.6833333333333335,
+              "thousands_persons": -12,
+              "binary_0or1": 0.16666666666666666
+            },
+            "cumulative": 0.23464393
+          },
+          "hybrid": {
+            "brier": 0.154355421,
+            "covered": [
+              6,
+              8,
+              9
+            ],
+            "mae": {
+              "percentage_points": 0.5316666666666667,
+              "thousands_persons": 14,
+              "binary_0or1": 0.3
+            },
+            "bias_actual_minus_forecast": {
+              "percentage_points": -0.36500000000000005,
+              "thousands_persons": -14,
+              "binary_0or1": -0.13333333333333333
+            },
+            "cumulative": 0.19600208272727274
+          }
+        }
+      },
+      "B": {
+        "n": 4,
+        "excluded": [
+          "breadth"
+        ],
+        "scores": {
+          "llm": {
+            "brier": 0.1609,
+            "covered": [
+              4,
+              4,
+              4
+            ],
+            "mae": {
+              "percent": 0.29092787958996835,
+              "basis_points": 7,
+              "binary_0or1": 0.08
+            },
+            "bias_actual_minus_forecast": {
+              "percent": -0.1629581307727297,
+              "basis_points": -7,
+              "binary_0or1": -0.08
+            },
+            "cumulative": 0.22328910857142859
+          },
+          "statistical": {
+            "brier": 0.16834576999999998,
+            "covered": [
+              4,
+              4,
+              4
+            ],
+            "mae": {
+              "percent": 0.20360813077272932,
+              "basis_points": 8.238299999999999,
+              "binary_0or1": 0.0777
+            },
+            "bias_actual_minus_forecast": {
+              "percent": -0.20360813077272932,
+              "basis_points": -8.238299999999999,
+              "binary_0or1": -0.0777
+            },
+            "cumulative": 0.2539420382142857
+          },
+          "hybrid": {
+            "brier": 0.15656043499999997,
+            "covered": [
+              4,
+              4,
+              4
+            ],
+            "mae": {
+              "percent": 0.7479581307727294,
+              "basis_points": 9.358699999999999,
+              "binary_0or1": 0.0876
+            },
+            "bias_actual_minus_forecast": {
+              "percent": -0.7479581307727294,
+              "basis_points": -9.358699999999999,
+              "binary_0or1": -0.0876
+            },
+            "cumulative": 0.2392911085714286
+          }
+        }
+      },
+      "C": {
+        "n": 9,
+        "excluded": [
+          "stoxx600",
+          "gold",
+          "usdjpy"
+        ],
+        "scores": {
+          "llm": {
+            "brier": 0.25299999999999995,
+            "covered": [
+              6,
+              9,
+              9
+            ],
+            "mae": {
+              "percent_return": 3.4706204556124156,
+              "basis_points": 10.666666666666666
+            },
+            "bias_actual_minus_forecast": {
+              "percent_return": 3.428557460855013,
+              "basis_points": 10.666666666666666
+            },
+            "cumulative": 0.24384397493333335
+          },
+          "statistical": {
+            "brier": 0.2510859588888889,
+            "covered": [
+              5,
+              9,
+              9
+            ],
+            "mae": {
+              "percent_return": 3.512307460855013,
+              "basis_points": 9.309666666666667
+            },
+            "bias_actual_minus_forecast": {
+              "percent_return": 3.512307460855013,
+              "basis_points": 9.309666666666667
+            },
+            "cumulative": 0.2502025402666667
+          },
+          "hybrid": {
+            "brier": 0.28919827555555555,
+            "covered": [
+              5,
+              9,
+              9
+            ],
+            "mae": {
+              "percent_return": 4.13377412752168,
+              "basis_points": 11.314566666666666
+            },
+            "bias_actual_minus_forecast": {
+              "percent_return": 4.13377412752168,
+              "basis_points": 11.314566666666666
+            },
+            "cumulative": 0.2572966984
+          }
+        }
+      }
+    },
+    "model": {
+      "states": 64,
+      "mass": 1,
+      "means": [
+        -0.9099999999999997,
+        -1.1450000000000002
+      ],
+      "corr": 0.216520049614976,
+      "joint": 0.07870401882923717
+    },
+    "holiday": {
+      "assumption": "iid equal daily variance, zero drift, four full-day equivalents vs five; ignores early close, clustering and shocks; not a forecast",
+      "sigma5": 4.2,
+      "sigma4": 3.7565942021996466,
+      "p5": 0.6339386967156488,
+      "p4": 0.5944509203008566,
+      "frozen_mc": 0.6363
+    },
+    "stale": {
+      "sp500_pp": -1.4821324706311845,
+      "us10y_bp": 0.9999999999999787,
+      "ndx_fred_update_jst": "2026-12-19T13:38:00+09:00"
+    },
+    "features": {
+      "japan_cpi_yoy_change_pp": [
+        0.20000000000000018,
+        0.3999999999999999,
+        0
+      ],
+      "sentiment_final_minus_flash": 0.6999999999999957,
+      "sentiment_final_minus_nov_final": 4.899999999999999,
+      "claims_first_to_first": -12,
+      "claims_revised_to_first": -14,
+      "import_first_to_first": -0.30000000000000004,
+      "export_first_to_first": -1.8,
+      "export_revised_to_first": -2,
+      "wei_first_to_first": -0.5299999999999998,
+      "wei_revised_to_first": -0.3799999999999999
+    }
+  },
+  "limitations": [
+    "No new forecast, fit, or historical edits. Cumulative arithmetic checked against prior ledger, not independently audited earlier observations. 23 observational rows; late cohort not strict. B derived from C.",
+    "WEI methodology break; Japan CPI/sentiment non-targets. No causal inference.",
+    "Dec18 Feb WTI official settlement still missing; no late admission. FRED NDX updated 98 minutes after noon; earlier availability unproven.",
+    "Extracted numbers and URLs stored; not full raw pages. Some prior settlement observations not independently reread, access times not instrumented. Holiday iid counterfactual is not calibrated model.",
+    "Parallel experiment not launched, no backfill."
+  ]
+}
