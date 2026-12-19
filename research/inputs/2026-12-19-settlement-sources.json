@@ -1,0 +1,206 @@
+{
+  "record_type": "2026-12-19_settlement",
+  "access_date": "2026-12-19 JST; exact access times not independently logged",
+  "old_forecast_blob": "142531f7ff6f5b361e4cfe1cf508625c70c722f9",
+  "macro": {
+    "ppi_mom_dec15": {
+      "level": -0.1,
+      "actual_change": -0.4,
+      "baseline": 0.3,
+      "source": "https://www.bls.gov/news.release/ppi.htm",
+      "status": "verified_observational",
+      "note": null
+    },
+    "ppi_yoy_dec15": {
+      "level": 5.7,
+      "actual_change": -0.8,
+      "baseline": 6.5,
+      "source": "https://www.bls.gov/news.release/ppi.htm",
+      "status": "verified_observational",
+      "note": null
+    },
+    "imports_dec17": {
+      "level": 0.8,
+      "actual_change": -0.3,
+      "baseline": 1.1,
+      "source": "https://www.bls.gov/news.release/ximpim.htm",
+      "status": "verified_observational",
+      "note": null
+    },
+    "exports_dec17": {
+      "level": -0.7,
+      "actual_change": -1.8,
+      "baseline": 1.1,
+      "source": "https://www.bls.gov/news.release/ximpim.htm",
+      "status": "verified_observational",
+      "note": null
+    },
+    "uk_cpi_yoy_dec16": {
+      "level": 3.6,
+      "actual_change": 0,
+      "baseline": 3.6,
+      "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+      "status": "verified_observational",
+      "note": null
+    },
+    "uk_cpi_mom_dec16": {
+      "level": -0.3,
+      "actual_change": -0.8,
+      "baseline": 0.5,
+      "source": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+      "status": "verified_observational",
+      "note": null
+    },
+    "claims_dec17": {
+      "level": 181,
+      "actual_change": -12,
+      "baseline": 193,
+      "source": "https://www.dol.gov/ui/data.pdf",
+      "status": "verified_observational",
+      "note": null
+    },
+    "wei_dec17": {
+      "level": 2.6,
+      "actual_change": -0.53,
+      "baseline": 3.13,
+      "source": "https://www.dallasfed.org/research/wei?d=1&s=tw",
+      "status": "conditional",
+      "note": "Annual weights and inflation-deflation methodology changed Dec17; prior first 3.13 vs revised 2.98."
+    },
+    "boj_hike_dec18": {
+      "level": 1,
+      "actual_change": 1,
+      "baseline": 0,
+      "source": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "status": "verified_observational",
+      "note": null
+    },
+    "ecb_hike_dec17": {
+      "level": 1,
+      "actual_change": 1,
+      "baseline": 0,
+      "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html?date=20261217",
+      "status": "verified_observational",
+      "note": null
+    },
+    "boe_hike_dec17": {
+      "level": 0,
+      "actual_change": 0,
+      "baseline": 0,
+      "source": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "status": "verified_observational",
+      "note": null
+    }
+  },
+  "market": {
+    "sp500": {
+      "level": 7301.33,
+      "baseline": 7066.17,
+      "actual_change": 3.327969748817239,
+      "source": "https://www.investing.com/indices/us-spx-500-historical-data",
+      "status": "verified_observational",
+      "note": null
+    },
+    "nasdaq100": {
+      "level": 27826.76,
+      "baseline": 26312.85,
+      "actual_change": 5.753500666024403,
+      "source": "https://finance.yahoo.com/quote/%5ENDX/history/",
+      "status": "verified_observational",
+      "note": "Yahoo final historical row agrees with YCharts; issuer snapshot intraday/delayed differs."
+    },
+    "stoxx600": {
+      "level": 643.73,
+      "baseline": 643.66,
+      "actual_change": 0.01087530683903104,
+      "source": "https://www.reuters.com/markets/europe/european-shares-steady-investors-digest-ecb-decision-novo-nordisk-gains-2026-12-18/",
+      "status": "conditional",
+      "note": "Different vendor from frozen Investing.com reference."
+    },
+    "nikkei225": {
+      "level": 60482.35,
+      "baseline": 57564.61,
+      "actual_change": 5.068635051987669,
+      "source": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12182026&idx=nk225",
+      "status": "verified_observational",
+      "note": null
+    },
+    "kospi": {
+      "level": 5150.48,
+      "baseline": 5064.32,
+      "actual_change": 1.701314292935674,
+      "source": "https://www.investing.com/indices/kospi-historical-data",
+      "status": "verified_observational",
+      "note": null
+    },
+    "csi300": {
+      "level": 3990.7,
+      "baseline": 3989.75,
+      "actual_change": 0.02381101572779265,
+      "source": "https://cn.investing.com/indices/csi300-historical-data",
+      "status": "verified_observational",
+      "note": null
+    },
+    "gold": {
+      "level": 3657.4,
+      "baseline": 3730.74,
+      "actual_change": -1.9658298353677717,
+      "source": "https://ph.investing.com/currencies/xau-usd-historical-data",
+      "status": "conditional",
+      "note": "Matched historical reference; daily vendor clock not independently verified."
+    },
+    "wti": {
+      "level": 81.25,
+      "baseline": 77.2,
+      "actual_change": 5.246113989637302,
+      "source": "https://www.nampa.org/text/23094282",
+      "status": "verified_observational",
+      "note": "Xinhua explicitly identifies January NYMEX settlement; corroborated Reuters; prior DTN settlement."
+    },
+    "usdjpy": {
+      "level": 161.82,
+      "baseline": 161.39,
+      "actual_change": 0.26643534295804905,
+      "source": "https://www.investing.com/currencies/usd-jpy-historical-data",
+      "status": "conditional",
+      "note": "Matched reference; PH page 161.81; vendor clock uncertified."
+    },
+    "us2y": {
+      "level": 4.81,
+      "baseline": 4.74,
+      "actual_change": 7,
+      "source": "https://home.treasury.gov/",
+      "status": "verified_observational",
+      "note": null
+    },
+    "us10y": {
+      "level": 4.98,
+      "baseline": 4.88,
+      "actual_change": 10,
+      "source": "https://home.treasury.gov/",
+      "status": "verified_observational",
+      "note": null
+    },
+    "us30y": {
+      "level": 5.37,
+      "baseline": 5.26,
+      "actual_change": 11,
+      "source": "https://home.treasury.gov/",
+      "status": "verified_observational",
+      "note": null
+    }
+  },
+  "risk": {
+    "sp_abs": 3.327969748817239,
+    "wti_abs": 5.246113989637302,
+    "yield_abs": 10,
+    "breadth": 0,
+    "joint": 0
+  },
+  "notes": [
+    "PPI October first 0.3 and 6.5, revised 0.1 and 6.3; claims previous first 193, revised 195; exports previous first 1.1 revised 1.3.",
+    "BOJ/ECB score announced decision, effective Dec21/Dec23 respectively, not already effective rate on announcement day.",
+    "WEI change is numerical versus frozen prior, exclude primary observational aggregate due to structural revision.",
+    "Dec12 prior cohort late 54s."
+  ]
+}
