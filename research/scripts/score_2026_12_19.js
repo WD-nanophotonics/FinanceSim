@@ -1,0 +1,13 @@
+function score(old,o,prior){
+const arms=["llm","statistical","hybrid"],rows=[];
+for(const [group,targets] of Object.entries({A:old.macro_forecasts,B:old.risk_forecasts,C:old.market_forecasts}))for(const [id,t] of Object.entries(targets)){
+const x=group==="A"?o.macro[id]:group==="C"?o.market[id]:{actual_change:o.risk[id],status:id==="breadth"?"conditional":"verified_observational"};
+if(!x||!Number.isFinite(x.actual_change)){rows.push({group,id,status:"missing"});continue;}const y=x.actual_change,event=group==="B"?Number(id==="sp_abs"?y>2:id==="wti_abs"?y>5:id==="yield_abs"?y>15:id==="breadth"?y>=3:y===1):Number(y>0);
+let a={};for(const arm of arms){let p=t.arms[arm],q=p.prob_positive??p.event_probability,[l,h]=p.interval_80,e=y-p.point_change;a[arm]={point:p.point_change,prob:q,brier:(q-event)**2,error:e,abs_error:Math.abs(e),sq_error:e*e,covered:Number(l<=y&&y<=h),interval_score:h-l+10*Math.max(l-y,y-h,0)};}
+rows.push({group,id,unit:t.unit,y,event,status:x.status,arms:a});}
+const mean=a=>a.reduce((s,x)=>s+x,0)/a.length;
+const summarize=r=>Object.fromEntries(arms.map(a=>[a,{n:r.length,brier:mean(r.map(x=>x.arms[a].brier)),coverage:mean(r.map(x=>x.arms[a].covered)),units:Object.fromEntries([...new Set(r.map(x=>x.unit))].map(u=>{const q=r.filter(x=>x.unit===u).map(x=>x.arms[a]);return [u,{n:q.length,mae:mean(q.map(x=>x.abs_error)),rmse:Math.sqrt(mean(q.map(x=>x.sq_error))),interval_score:mean(q.map(x=>x.interval_score))}]}))}]));
+const summary={},cumulative={};for(const g of ["A","B","C"]){let q=rows.filter(x=>x.group===g&&x.status==="verified_observational");summary[g]=summarize(q);for(const a of arms)summary[g][a].skill=1-summary[g][a].brier/summary[g].statistical.brier;
+const p=prior.groups[g],n=p.n+q.length;const a=Object.fromEntries(arms.map(k=>[k,{brier:(p.n*p.arms[k].brier+q.length*summary[g][k].brier)/n,coverage80:(p.n*p.arms[k].coverage80+q.length*summary[g][k].coverage)/n}]));for(const k of arms)a[k].skill=1-a[k].brier/a.statistical.brier;cumulative[g]={n,arms:a};}
+return {record_type:"weekly_observational_verification",rows,summary,cumulative,limitations:"Late origin, not strict on-time cohort; conditional WEI method revision, STOXX vendor, gold/FX clock, breadth numerical value depends on STOXX; B derived from C. Prior cumulative copied from ledger, not independently reaudited."};}
+const fs=require("fs");const read=p=>JSON.parse(fs.readFileSync(p,"utf8"));console.log(JSON.stringify(score(read("research/weekly/2026-12-12-forecast.json"),read("research/inputs/2026-12-19-settlement-sources.json"),read("research/experiments/2026-12-12-cumulative-observational-ledger.json")),null,2));
