@@ -1,0 +1,1412 @@
+{
+  "record_type": "weekly_observational_verification",
+  "rows": [
+    {
+      "group": "A",
+      "id": "ppi_mom_dec15",
+      "unit": "percentage_points",
+      "y": -0.4,
+      "event": 0,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": -0.25,
+          "prob": 0.35,
+          "brier": 0.12249999999999998,
+          "error": -0.15000000000000002,
+          "abs_error": 0.15000000000000002,
+          "sq_error": 0.022500000000000006,
+          "covered": 1,
+          "interval_score": 1.7686000000000002
+        },
+        "statistical": {
+          "point": 0,
+          "prob": 0.5,
+          "brier": 0.25,
+          "error": -0.4,
+          "abs_error": 0.4,
+          "sq_error": 0.16000000000000003,
+          "covered": 1,
+          "interval_score": 1.5378
+        },
+        "hybrid": {
+          "point": -0.18,
+          "prob": 0.3821,
+          "brier": 0.14600041,
+          "error": -0.22000000000000003,
+          "abs_error": 0.22000000000000003,
+          "sq_error": 0.04840000000000001,
+          "covered": 1,
+          "interval_score": 1.5377999999999998
+        }
+      }
+    },
+    {
+      "group": "A",
+      "id": "ppi_yoy_dec15",
+      "unit": "percentage_points",
+      "y": -0.8,
+      "event": 0,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": -0.3,
+          "prob": 0.4,
+          "brier": 0.16000000000000003,
+          "error": -0.5,
+          "abs_error": 0.5,
+          "sq_error": 0.25,
+          "covered": 1,
+          "interval_score": 1.916
+        },
+        "statistical": {
+          "point": 0,
+          "prob": 0.5,
+          "brier": 0.25,
+          "error": -0.8,
+          "abs_error": 0.8,
+          "sq_error": 0.6400000000000001,
+          "covered": 1,
+          "interval_score": 1.666
+        },
+        "hybrid": {
+          "point": -0.2,
+          "prob": 0.3792,
+          "brier": 0.14379264,
+          "error": -0.6000000000000001,
+          "abs_error": 0.6000000000000001,
+          "sq_error": 0.3600000000000001,
+          "covered": 1,
+          "interval_score": 1.666
+        }
+      }
+    },
+    {
+      "group": "A",
+      "id": "imports_dec17",
+      "unit": "percentage_points",
+      "y": -0.3,
+      "event": 0,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": -0.85,
+          "prob": 0.25,
+          "brier": 0.0625,
+          "error": 0.55,
+          "abs_error": 0.55,
+          "sq_error": 0.30250000000000005,
+          "covered": 1,
+          "interval_score": 2.358
+        },
+        "statistical": {
+          "point": 0,
+          "prob": 0.5,
+          "brier": 0.25,
+          "error": -0.3,
+          "abs_error": 0.3,
+          "sq_error": 0.09,
+          "covered": 1,
+          "interval_score": 2.0504
+        },
+        "hybrid": {
+          "point": -0.8,
+          "prob": 0.1587,
+          "brier": 0.025185690000000004,
+          "error": 0.5,
+          "abs_error": 0.5,
+          "sq_error": 0.25,
+          "covered": 1,
+          "interval_score": 2.0504
+        }
+      }
+    },
+    {
+      "group": "A",
+      "id": "exports_dec17",
+      "unit": "percentage_points",
+      "y": -1.8,
+      "event": 0,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": -0.65,
+          "prob": 0.3,
+          "brier": 0.09,
+          "error": -1.15,
+          "abs_error": 1.15,
+          "sq_error": 1.3224999999999998,
+          "covered": 1,
+          "interval_score": 2.6528
+        },
+        "statistical": {
+          "point": 0,
+          "prob": 0.5,
+          "brier": 0.25,
+          "error": -1.8,
+          "abs_error": 1.8,
+          "sq_error": 3.24,
+          "covered": 0,
+          "interval_score": 8.7728
+        },
+        "hybrid": {
+          "point": -0.6,
+          "prob": 0.2525,
+          "brier": 0.06375625,
+          "error": -1.2000000000000002,
+          "abs_error": 1.2000000000000002,
+          "sq_error": 1.4400000000000004,
+          "covered": 0,
+          "interval_score": 2.7727999999999997
+        }
+      }
+    },
+    {
+      "group": "A",
+      "id": "uk_cpi_yoy_dec16",
+      "unit": "percentage_points",
+      "y": 0,
+      "event": 0,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": 0.1,
+          "prob": 0.6,
+          "brier": 0.36,
+          "error": -0.1,
+          "abs_error": 0.1,
+          "sq_error": 0.010000000000000002,
+          "covered": 1,
+          "interval_score": 0.7368
+        },
+        "statistical": {
+          "point": 0,
+          "prob": 0.5,
+          "brier": 0.25,
+          "error": 0,
+          "abs_error": 0,
+          "sq_error": 0,
+          "covered": 1,
+          "interval_score": 0.6408
+        },
+        "hybrid": {
+          "point": 0.05,
+          "prob": 0.5793,
+          "brier": 0.33558849,
+          "error": -0.05,
+          "abs_error": 0.05,
+          "sq_error": 0.0025000000000000005,
+          "covered": 1,
+          "interval_score": 0.6408
+        }
+      }
+    },
+    {
+      "group": "A",
+      "id": "uk_cpi_mom_dec16",
+      "unit": "percentage_points",
+      "y": -0.8,
+      "event": 0,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": -0.2,
+          "prob": 0.35,
+          "brier": 0.12249999999999998,
+          "error": -0.6000000000000001,
+          "abs_error": 0.6000000000000001,
+          "sq_error": 0.3600000000000001,
+          "covered": 0,
+          "interval_score": 2.4632000000000005
+        },
+        "statistical": {
+          "point": 0,
+          "prob": 0.5,
+          "brier": 0.25,
+          "error": -0.8,
+          "abs_error": 0.8,
+          "sq_error": 0.6400000000000001,
+          "covered": 0,
+          "interval_score": 4.924
+        },
+        "hybrid": {
+          "point": -0.18,
+          "prob": 0.2743,
+          "brier": 0.07524049,
+          "error": -0.6200000000000001,
+          "abs_error": 0.6200000000000001,
+          "sq_error": 0.38440000000000013,
+          "covered": 0,
+          "interval_score": 3.1240000000000006
+        }
+      }
+    },
+    {
+      "group": "A",
+      "id": "claims_dec17",
+      "unit": "thousands_persons",
+      "y": -12,
+      "event": 0,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": 2,
+          "prob": 0.53,
+          "brier": 0.28090000000000004,
+          "error": -14,
+          "abs_error": 14,
+          "sq_error": 196,
+          "covered": 1,
+          "interval_score": 50.1086
+        },
+        "statistical": {
+          "point": 0,
+          "prob": 0.5,
+          "brier": 0.25,
+          "error": -12,
+          "abs_error": 12,
+          "sq_error": 144,
+          "covered": 1,
+          "interval_score": 43.5728
+        },
+        "hybrid": {
+          "point": 2,
+          "prob": 0.5468,
+          "brier": 0.29899023999999996,
+          "error": -14,
+          "abs_error": 14,
+          "sq_error": 196,
+          "covered": 1,
+          "interval_score": 43.5728
+        }
+      }
+    },
+    {
+      "group": "A",
+      "id": "wei_dec17",
+      "unit": "index_points",
+      "y": -0.53,
+      "event": 0,
+      "status": "conditional",
+      "arms": {
+        "llm": {
+          "point": 0.02,
+          "prob": 0.51,
+          "brier": 0.2601,
+          "error": -0.55,
+          "abs_error": 0.55,
+          "sq_error": 0.30250000000000005,
+          "covered": 1,
+          "interval_score": 1.5328
+        },
+        "statistical": {
+          "point": 0,
+          "prob": 0.5,
+          "brier": 0.25,
+          "error": -0.53,
+          "abs_error": 0.53,
+          "sq_error": 0.28090000000000004,
+          "covered": 1,
+          "interval_score": 1.3328
+        },
+        "hybrid": {
+          "point": 0.04,
+          "prob": 0.5307,
+          "brier": 0.28164248999999997,
+          "error": -0.5700000000000001,
+          "abs_error": 0.5700000000000001,
+          "sq_error": 0.3249000000000001,
+          "covered": 1,
+          "interval_score": 1.3328
+        }
+      }
+    },
+    {
+      "group": "A",
+      "id": "boj_hike_dec18",
+      "unit": "binary_0or1",
+      "y": 1,
+      "event": 1,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": 0.94,
+          "prob": 0.94,
+          "brier": 0.0036000000000000064,
+          "error": 0.06000000000000005,
+          "abs_error": 0.06000000000000005,
+          "sq_error": 0.0036000000000000064,
+          "covered": 1,
+          "interval_score": 0
+        },
+        "statistical": {
+          "point": 0.5,
+          "prob": 0.5,
+          "brier": 0.25,
+          "error": 0.5,
+          "abs_error": 0.5,
+          "sq_error": 0.25,
+          "covered": 1,
+          "interval_score": 1
+        },
+        "hybrid": {
+          "point": 0.9,
+          "prob": 0.9,
+          "brier": 0.009999999999999995,
+          "error": 0.09999999999999998,
+          "abs_error": 0.09999999999999998,
+          "sq_error": 0.009999999999999995,
+          "covered": 1,
+          "interval_score": 0
+        }
+      }
+    },
+    {
+      "group": "A",
+      "id": "ecb_hike_dec17",
+      "unit": "binary_0or1",
+      "y": 1,
+      "event": 1,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": 0.9,
+          "prob": 0.9,
+          "brier": 0.009999999999999995,
+          "error": 0.09999999999999998,
+          "abs_error": 0.09999999999999998,
+          "sq_error": 0.009999999999999995,
+          "covered": 1,
+          "interval_score": 0
+        },
+        "statistical": {
+          "point": 0.5,
+          "prob": 0.5,
+          "brier": 0.25,
+          "error": 0.5,
+          "abs_error": 0.5,
+          "sq_error": 0.25,
+          "covered": 1,
+          "interval_score": 1
+        },
+        "hybrid": {
+          "point": 0.85,
+          "prob": 0.85,
+          "brier": 0.022500000000000006,
+          "error": 0.15000000000000002,
+          "abs_error": 0.15000000000000002,
+          "sq_error": 0.022500000000000006,
+          "covered": 1,
+          "interval_score": 1
+        }
+      }
+    },
+    {
+      "group": "A",
+      "id": "boe_hike_dec17",
+      "unit": "binary_0or1",
+      "y": 0,
+      "event": 0,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": 0.67,
+          "prob": 0.67,
+          "brier": 0.4489000000000001,
+          "error": -0.67,
+          "abs_error": 0.67,
+          "sq_error": 0.4489000000000001,
+          "covered": 1,
+          "interval_score": 1
+        },
+        "statistical": {
+          "point": 0.5,
+          "prob": 0.5,
+          "brier": 0.25,
+          "error": -0.5,
+          "abs_error": 0.5,
+          "sq_error": 0.25,
+          "covered": 1,
+          "interval_score": 1
+        },
+        "hybrid": {
+          "point": 0.65,
+          "prob": 0.65,
+          "brier": 0.42250000000000004,
+          "error": -0.65,
+          "abs_error": 0.65,
+          "sq_error": 0.42250000000000004,
+          "covered": 1,
+          "interval_score": 1
+        }
+      }
+    },
+    {
+      "group": "B",
+      "id": "sp_abs",
+      "unit": "percent",
+      "y": 3.327969748817239,
+      "event": 1,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": 3.2,
+          "prob": 0.58,
+          "brier": 0.17640000000000003,
+          "error": 0.12796974881723866,
+          "abs_error": 0.12796974881723866,
+          "sq_error": 0.016376256612347154,
+          "covered": 1,
+          "interval_score": 6.9
+        },
+        "statistical": {
+          "point": 3.352,
+          "prob": 0.6337,
+          "brier": 0.13417568999999996,
+          "error": -0.02403025118276103,
+          "abs_error": 0.02403025118276103,
+          "sq_error": 0.000577452971906588,
+          "covered": 1,
+          "interval_score": 6.4258
+        },
+        "hybrid": {
+          "point": 3.8309,
+          "prob": 0.6751,
+          "brier": 0.10556000999999998,
+          "error": -0.5029302511827614,
+          "abs_error": 0.5029302511827614,
+          "sq_error": 0.25293883755475544,
+          "covered": 1,
+          "interval_score": 7.2691
+        }
+      }
+    },
+    {
+      "group": "B",
+      "id": "wti_abs",
+      "unit": "percent",
+      "y": 5.246113989637302,
+      "event": 1,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": 5.7,
+          "prob": 0.52,
+          "brier": 0.2304,
+          "error": -0.45388601036269804,
+          "abs_error": 0.45388601036269804,
+          "sq_error": 0.20601251040296722,
+          "covered": 1,
+          "interval_score": 11.6
+        },
+        "statistical": {
+          "point": 5.6293,
+          "prob": 0.4793,
+          "brier": 0.27112848999999994,
+          "error": -0.3831860103626976,
+          "abs_error": 0.3831860103626976,
+          "sq_error": 0.1468315185376814,
+          "covered": 1,
+          "interval_score": 10.701
+        },
+        "hybrid": {
+          "point": 6.2391,
+          "prob": 0.5211,
+          "brier": 0.22934521,
+          "error": -0.9929860103626975,
+          "abs_error": 0.9929860103626975,
+          "sq_error": 0.9860212167760272,
+          "covered": 1,
+          "interval_score": 11.8705
+        }
+      }
+    },
+    {
+      "group": "B",
+      "id": "yield_abs",
+      "unit": "basis_points",
+      "y": 10,
+      "event": 0,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": 17,
+          "prob": 0.48,
+          "brier": 0.2304,
+          "error": -7,
+          "abs_error": 7,
+          "sq_error": 49,
+          "covered": 1,
+          "interval_score": 40
+        },
+        "statistical": {
+          "point": 18.2383,
+          "prob": 0.5119,
+          "brier": 0.26204161000000004,
+          "error": -8.238299999999999,
+          "abs_error": 8.238299999999999,
+          "sq_error": 67.86958688999998,
+          "covered": 1,
+          "interval_score": 34.884299999999996
+        },
+        "hybrid": {
+          "point": 19.3587,
+          "prob": 0.5326,
+          "brier": 0.28366275999999996,
+          "error": -9.358699999999999,
+          "abs_error": 9.358699999999999,
+          "sq_error": 87.58526568999999,
+          "covered": 1,
+          "interval_score": 37.3694
+        }
+      }
+    },
+    {
+      "group": "B",
+      "id": "breadth",
+      "unit": "index_count",
+      "y": 0,
+      "event": 0,
+      "status": "conditional",
+      "arms": {
+        "llm": {
+          "point": 2.3,
+          "prob": 0.42,
+          "brier": 0.17639999999999997,
+          "error": -2.3,
+          "abs_error": 2.3,
+          "sq_error": 5.289999999999999,
+          "covered": 1,
+          "interval_score": 6
+        },
+        "statistical": {
+          "point": 2.2473,
+          "prob": 0.4041,
+          "brier": 0.16329681000000001,
+          "error": -2.2473,
+          "abs_error": 2.2473,
+          "sq_error": 5.05035729,
+          "covered": 0,
+          "interval_score": 13
+        },
+        "hybrid": {
+          "point": 2.541,
+          "prob": 0.4973,
+          "brier": 0.24730729,
+          "error": -2.541,
+          "abs_error": 2.541,
+          "sq_error": 6.456681,
+          "covered": 0,
+          "interval_score": 13
+        }
+      }
+    },
+    {
+      "group": "B",
+      "id": "joint",
+      "unit": "binary_0or1",
+      "y": 0,
+      "event": 0,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": 0.08,
+          "prob": 0.08,
+          "brier": 0.0064,
+          "error": -0.08,
+          "abs_error": 0.08,
+          "sq_error": 0.0064,
+          "covered": 1,
+          "interval_score": 1
+        },
+        "statistical": {
+          "point": 0.0777,
+          "prob": 0.0777,
+          "brier": 0.006037290000000001,
+          "error": -0.0777,
+          "abs_error": 0.0777,
+          "sq_error": 0.006037290000000001,
+          "covered": 1,
+          "interval_score": 0
+        },
+        "hybrid": {
+          "point": 0.0876,
+          "prob": 0.0876,
+          "brier": 0.00767376,
+          "error": -0.0876,
+          "abs_error": 0.0876,
+          "sq_error": 0.00767376,
+          "covered": 1,
+          "interval_score": 0
+        }
+      }
+    },
+    {
+      "group": "C",
+      "id": "sp500",
+      "unit": "percent_return",
+      "y": 3.327969748817239,
+      "event": 1,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": 0.3,
+          "prob": 0.53,
+          "brier": 0.22089999999999999,
+          "error": 3.027969748817239,
+          "abs_error": 3.027969748817239,
+          "sq_error": 9.168600799752333,
+          "covered": 1,
+          "interval_score": 12.3798
+        },
+        "statistical": {
+          "point": -0.0021,
+          "prob": 0.4978,
+          "brier": 0.25220484,
+          "error": 3.330069748817239,
+          "abs_error": 3.330069748817239,
+          "sq_error": 11.089364531987709,
+          "covered": 1,
+          "interval_score": 10.7419
+        },
+        "hybrid": {
+          "point": -0.6987,
+          "prob": 0.445,
+          "brier": 0.30802499999999994,
+          "error": 4.0266697488172385,
+          "abs_error": 4.0266697488172385,
+          "sq_error": 16.214069266039882,
+          "covered": 1,
+          "interval_score": 12.165700000000001
+        }
+      }
+    },
+    {
+      "group": "C",
+      "id": "nasdaq100",
+      "unit": "percent_return",
+      "y": 5.753500666024403,
+      "event": 1,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": 0.5,
+          "prob": 0.54,
+          "brier": 0.21159999999999995,
+          "error": 5.253500666024403,
+          "abs_error": 5.253500666024403,
+          "sq_error": 27.59926924791884,
+          "covered": 1,
+          "interval_score": 18.275
+        },
+        "statistical": {
+          "point": 0.0219,
+          "prob": 0.5013,
+          "brier": 0.24870169000000003,
+          "error": 5.731600666024403,
+          "abs_error": 5.731600666024403,
+          "sq_error": 32.85124619477138,
+          "covered": 1,
+          "interval_score": 15.8919
+        },
+        "hybrid": {
+          "point": -0.8278,
+          "prob": 0.4546,
+          "brier": 0.29746116,
+          "error": 6.5813006660244024,
+          "abs_error": 6.5813006660244024,
+          "sq_error": 43.313518456613245,
+          "covered": 1,
+          "interval_score": 18.2422
+        }
+      }
+    },
+    {
+      "group": "C",
+      "id": "stoxx600",
+      "unit": "percent_return",
+      "y": 0.01087530683903104,
+      "event": 1,
+      "status": "conditional",
+      "arms": {
+        "llm": {
+          "point": -0.15,
+          "prob": 0.48,
+          "brier": 0.27040000000000003,
+          "error": 0.16087530683903103,
+          "abs_error": 0.16087530683903103,
+          "sq_error": 0.025880864350552386,
+          "covered": 1,
+          "interval_score": 10.316400000000002
+        },
+        "statistical": {
+          "point": 0.0179,
+          "prob": 0.5009,
+          "brier": 0.24910080999999998,
+          "error": -0.007024693160968959,
+          "abs_error": 0.007024693160968959,
+          "sq_error": 0.00004934631400576406,
+          "covered": 1,
+          "interval_score": 8.9915
+        },
+        "hybrid": {
+          "point": -0.4573,
+          "prob": 0.4555,
+          "brier": 0.29648025,
+          "error": 0.468175306839031,
+          "abs_error": 0.468175306839031,
+          "sq_error": 0.21918811793382084,
+          "covered": 1,
+          "interval_score": 9.664100000000001
+        }
+      }
+    },
+    {
+      "group": "C",
+      "id": "nikkei225",
+      "unit": "percent_return",
+      "y": 5.068635051987669,
+      "event": 1,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": -0.45,
+          "prob": 0.46,
+          "brier": 0.2916,
+          "error": 5.518635051987669,
+          "abs_error": 5.518635051987669,
+          "sq_error": 30.455332837026944,
+          "covered": 1,
+          "interval_score": 18.275
+        },
+        "statistical": {
+          "point": -0.008,
+          "prob": 0.4981,
+          "brier": 0.25190361,
+          "error": 5.076635051987669,
+          "abs_error": 5.076635051987669,
+          "sq_error": 25.77222345106984,
+          "covered": 1,
+          "interval_score": 15.9597
+        },
+        "hybrid": {
+          "point": -0.4527,
+          "prob": 0.4738,
+          "brier": 0.27688644,
+          "error": 5.521335051987669,
+          "abs_error": 5.521335051987669,
+          "sq_error": 30.485140756307676,
+          "covered": 1,
+          "interval_score": 17.0229
+        }
+      }
+    },
+    {
+      "group": "C",
+      "id": "kospi",
+      "unit": "percent_return",
+      "y": 1.701314292935674,
+      "event": 1,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": 0.3,
+          "prob": 0.52,
+          "brier": 0.2304,
+          "error": 1.4013142929356739,
+          "abs_error": 1.4013142929356739,
+          "sq_error": 1.9636817475858077,
+          "covered": 1,
+          "interval_score": 23.580599999999997
+        },
+        "statistical": {
+          "point": -0.0093,
+          "prob": 0.4946,
+          "brier": 0.2554291600000001,
+          "error": 1.710614292935674,
+          "abs_error": 1.710614292935674,
+          "sq_error": 2.9262012591958158,
+          "covered": 1,
+          "interval_score": 20.4074
+        },
+        "hybrid": {
+          "point": -0.7927,
+          "prob": 0.4615,
+          "brier": 0.28998225,
+          "error": 2.494014292935674,
+          "abs_error": 2.494014292935674,
+          "sq_error": 6.2201072933674295,
+          "covered": 1,
+          "interval_score": 22.0214
+        }
+      }
+    },
+    {
+      "group": "C",
+      "id": "csi300",
+      "unit": "percent_return",
+      "y": 0.02381101572779265,
+      "event": 1,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": 0.15,
+          "prob": 0.52,
+          "brier": 0.2304,
+          "error": -0.12618898427220734,
+          "abs_error": 0.12618898427220734,
+          "sq_error": 0.015923659751651394,
+          "covered": 1,
+          "interval_score": 8.8428
+        },
+        "statistical": {
+          "point": -0.0169,
+          "prob": 0.4962,
+          "brier": 0.25381444000000003,
+          "error": 0.04071101572779265,
+          "abs_error": 0.04071101572779265,
+          "sq_error": 0.0016573868015885805,
+          "covered": 1,
+          "interval_score": 7.6608
+        },
+        "hybrid": {
+          "point": -0.297,
+          "prob": 0.4602,
+          "brier": 0.29138404000000007,
+          "error": 0.32081101572779264,
+          "abs_error": 0.32081101572779264,
+          "sq_error": 0.10291970781229802,
+          "covered": 1,
+          "interval_score": 7.9906
+        }
+      }
+    },
+    {
+      "group": "C",
+      "id": "gold",
+      "unit": "percent_return",
+      "y": -1.9658298353677717,
+      "event": 0,
+      "status": "conditional",
+      "arms": {
+        "llm": {
+          "point": 0.3,
+          "prob": 0.53,
+          "brier": 0.28090000000000004,
+          "error": -2.2658298353677715,
+          "abs_error": 2.2658298353677715,
+          "sq_error": 5.133984842842742,
+          "covered": 1,
+          "interval_score": 18.5696
+        },
+        "statistical": {
+          "point": -0.0234,
+          "prob": 0.4972,
+          "brier": 0.24720783999999998,
+          "error": -1.9424298353677716,
+          "abs_error": 1.9424298353677716,
+          "sq_error": 3.773033665326868,
+          "covered": 1,
+          "interval_score": 16.072200000000002
+        },
+        "hybrid": {
+          "point": 0.0338,
+          "prob": 0.5016,
+          "brier": 0.25160256000000003,
+          "error": -1.9996298353677717,
+          "abs_error": 1.9996298353677717,
+          "sq_error": 3.9985194784929416,
+          "covered": 1,
+          "interval_score": 16.4663
+        }
+      }
+    },
+    {
+      "group": "C",
+      "id": "wti",
+      "unit": "percent_return",
+      "y": 5.246113989637302,
+      "event": 1,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": -0.25,
+          "prob": 0.48,
+          "brier": 0.27040000000000003,
+          "error": 5.496113989637302,
+          "abs_error": 5.496113989637302,
+          "sq_error": 30.207268987086863,
+          "covered": 1,
+          "interval_score": 20.633
+        },
+        "statistical": {
+          "point": 0.0619,
+          "prob": 0.5014,
+          "brier": 0.24860196000000004,
+          "error": 5.1842139896373025,
+          "abs_error": 5.1842139896373025,
+          "sq_error": 26.876074690351118,
+          "covered": 1,
+          "interval_score": 18.006700000000002
+        },
+        "hybrid": {
+          "point": -0.6124,
+          "prob": 0.4638,
+          "brier": 0.28751044000000003,
+          "error": 5.858513989637302,
+          "abs_error": 5.858513989637302,
+          "sq_error": 34.32218616677598,
+          "covered": 1,
+          "interval_score": 19.923000000000002
+        }
+      }
+    },
+    {
+      "group": "C",
+      "id": "usdjpy",
+      "unit": "percent_return",
+      "y": 0.26643534295804905,
+      "event": 1,
+      "status": "conditional",
+      "arms": {
+        "llm": {
+          "point": -0.55,
+          "prob": 0.4,
+          "brier": 0.36,
+          "error": 0.8164353429580491,
+          "abs_error": 0.8164353429580491,
+          "sq_error": 0.6665666692310273,
+          "covered": 1,
+          "interval_score": 5.6004000000000005
+        },
+        "statistical": {
+          "point": -0.0021,
+          "prob": 0.4993,
+          "brier": 0.25070048999999994,
+          "error": 0.26853534295804904,
+          "abs_error": 0.26853534295804904,
+          "sq_error": 0.07211123041759701,
+          "covered": 1,
+          "interval_score": 4.8704
+        },
+        "hybrid": {
+          "point": -0.3025,
+          "prob": 0.4431,
+          "brier": 0.31013760999999995,
+          "error": 0.568935342958049,
+          "abs_error": 0.568935342958049,
+          "sq_error": 0.3236874244667929,
+          "covered": 1,
+          "interval_score": 5.0616
+        }
+      }
+    },
+    {
+      "group": "C",
+      "id": "us2y",
+      "unit": "basis_points",
+      "y": 7,
+      "event": 1,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": -1,
+          "prob": 0.48,
+          "brier": 0.27040000000000003,
+          "error": 8,
+          "abs_error": 8,
+          "sq_error": 64,
+          "covered": 1,
+          "interval_score": 76.6368
+        },
+        "statistical": {
+          "point": 0.0845,
+          "prob": 0.4982,
+          "brier": 0.25180324000000004,
+          "error": 6.9155,
+          "abs_error": 6.9155,
+          "sq_error": 47.82414025,
+          "covered": 1,
+          "interval_score": 67.3657
+        },
+        "hybrid": {
+          "point": -2.4914,
+          "prob": 0.4655,
+          "brier": 0.28569025,
+          "error": 9.4914,
+          "abs_error": 9.4914,
+          "sq_error": 90.08667396000001,
+          "covered": 1,
+          "interval_score": 71.0492
+        }
+      }
+    },
+    {
+      "group": "C",
+      "id": "us10y",
+      "unit": "basis_points",
+      "y": 10,
+      "event": 1,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": -2,
+          "prob": 0.47,
+          "brier": 0.28090000000000004,
+          "error": 12,
+          "abs_error": 12,
+          "sq_error": 144,
+          "covered": 1,
+          "interval_score": 67.794
+        },
+        "statistical": {
+          "point": 0.0569,
+          "prob": 0.5037,
+          "brier": 0.24631368999999997,
+          "error": 9.9431,
+          "abs_error": 9.9431,
+          "sq_error": 98.86523761,
+          "covered": 1,
+          "interval_score": 58.525099999999995
+        },
+        "hybrid": {
+          "point": -2.025,
+          "prob": 0.4659,
+          "brier": 0.28526281000000003,
+          "error": 12.025,
+          "abs_error": 12.025,
+          "sq_error": 144.600625,
+          "covered": 1,
+          "interval_score": 61.8969
+        }
+      }
+    },
+    {
+      "group": "C",
+      "id": "us30y",
+      "unit": "basis_points",
+      "y": 11,
+      "event": 1,
+      "status": "verified_observational",
+      "arms": {
+        "llm": {
+          "point": -1,
+          "prob": 0.48,
+          "brier": 0.27040000000000003,
+          "error": 12,
+          "abs_error": 12,
+          "sq_error": 144,
+          "covered": 1,
+          "interval_score": 58.9514
+        },
+        "statistical": {
+          "point": -0.0704,
+          "prob": 0.499,
+          "brier": 0.251001,
+          "error": 11.0704,
+          "abs_error": 11.0704,
+          "sq_error": 122.55375615999999,
+          "covered": 1,
+          "interval_score": 51.5383
+        },
+        "hybrid": {
+          "point": -1.4273,
+          "prob": 0.4703,
+          "brier": 0.28058209000000006,
+          "error": 12.4273,
+          "abs_error": 12.4273,
+          "sq_error": 154.43778529000002,
+          "covered": 1,
+          "interval_score": 53.1924
+        }
+      }
+    }
+  ],
+  "summary": {
+    "A": {
+      "llm": {
+        "n": 10,
+        "brier": 0.16609000000000002,
+        "coverage": 0.9,
+        "units": {
+          "percentage_points": {
+            "n": 6,
+            "mae": 0.5083333333333334,
+            "rmse": 0.6147492713835997,
+            "interval_score": 1.9825666666666668
+          },
+          "thousands_persons": {
+            "n": 1,
+            "mae": 14,
+            "rmse": 14,
+            "interval_score": 50.1086
+          },
+          "binary_0or1": {
+            "n": 3,
+            "mae": 0.27666666666666667,
+            "rmse": 0.39264063297965823,
+            "interval_score": 0.3333333333333333
+          }
+        },
+        "skill": 0.33563999999999994
+      },
+      "statistical": {
+        "n": 10,
+        "brier": 0.25,
+        "coverage": 0.8,
+        "units": {
+          "percentage_points": {
+            "n": 6,
+            "mae": 0.6833333333333335,
+            "rmse": 0.8916277250063506,
+            "interval_score": 3.2653000000000003
+          },
+          "thousands_persons": {
+            "n": 1,
+            "mae": 12,
+            "rmse": 12,
+            "interval_score": 43.5728
+          },
+          "binary_0or1": {
+            "n": 3,
+            "mae": 0.5,
+            "rmse": 0.5,
+            "interval_score": 1
+          }
+        },
+        "skill": 0
+      },
+      "hybrid": {
+        "n": 10,
+        "brier": 0.154355421,
+        "coverage": 0.8,
+        "units": {
+          "percentage_points": {
+            "n": 6,
+            "mae": 0.5316666666666667,
+            "rmse": 0.6435966645863439,
+            "interval_score": 1.9653
+          },
+          "thousands_persons": {
+            "n": 1,
+            "mae": 14,
+            "rmse": 14,
+            "interval_score": 43.5728
+          },
+          "binary_0or1": {
+            "n": 3,
+            "mae": 0.3,
+            "rmse": 0.3894440481849308,
+            "interval_score": 0.6666666666666666
+          }
+        },
+        "skill": 0.38257831600000003
+      }
+    },
+    "B": {
+      "llm": {
+        "n": 4,
+        "brier": 0.1609,
+        "coverage": 1,
+        "units": {
+          "percent": {
+            "n": 2,
+            "mae": 0.29092787958996835,
+            "rmse": 0.33345821853368257,
+            "interval_score": 9.25
+          },
+          "basis_points": {
+            "n": 1,
+            "mae": 7,
+            "rmse": 7,
+            "interval_score": 40
+          },
+          "binary_0or1": {
+            "n": 1,
+            "mae": 0.08,
+            "rmse": 0.08,
+            "interval_score": 1
+          }
+        },
+        "skill": 0.04422902933646622
+      },
+      "statistical": {
+        "n": 4,
+        "brier": 0.16834576999999998,
+        "coverage": 1,
+        "units": {
+          "percent": {
+            "n": 2,
+            "mae": 0.20360813077272932,
+            "rmse": 0.2714857008293328,
+            "interval_score": 8.5634
+          },
+          "basis_points": {
+            "n": 1,
+            "mae": 8.238299999999999,
+            "rmse": 8.238299999999999,
+            "interval_score": 34.884299999999996
+          },
+          "binary_0or1": {
+            "n": 1,
+            "mae": 0.0777,
+            "rmse": 0.0777,
+            "interval_score": 0
+          }
+        },
+        "skill": 0
+      },
+      "hybrid": {
+        "n": 4,
+        "brier": 0.15656043499999997,
+        "coverage": 1,
+        "units": {
+          "percent": {
+            "n": 2,
+            "mae": 0.7479581307727294,
+            "rmse": 0.787070535063657,
+            "interval_score": 9.5698
+          },
+          "basis_points": {
+            "n": 1,
+            "mae": 9.358699999999999,
+            "rmse": 9.358699999999999,
+            "interval_score": 37.3694
+          },
+          "binary_0or1": {
+            "n": 1,
+            "mae": 0.0876,
+            "rmse": 0.0876,
+            "interval_score": 0
+          }
+        },
+        "skill": 0.07000671890953958
+      }
+    },
+    "C": {
+      "llm": {
+        "n": 9,
+        "brier": 0.25299999999999995,
+        "coverage": 1,
+        "units": {
+          "percent_return": {
+            "n": 6,
+            "mae": 3.4706204556124156,
+            "rmse": 4.070423345696007,
+            "interval_score": 16.9977
+          },
+          "basis_points": {
+            "n": 3,
+            "mae": 10.666666666666666,
+            "rmse": 10.83205120618128,
+            "interval_score": 67.79406666666667
+          }
+        },
+        "skill": -0.007623051163757166
+      },
+      "statistical": {
+        "n": 9,
+        "brier": 0.2510859588888889,
+        "coverage": 1,
+        "units": {
+          "percent_return": {
+            "n": 6,
+            "mae": 3.512307460855013,
+            "rmse": 4.072607017504828,
+            "interval_score": 14.778066666666666
+          },
+          "basis_points": {
+            "n": 3,
+            "mae": 9.309666666666667,
+            "rmse": 9.47352686912324,
+            "interval_score": 59.143033333333335
+          }
+        },
+        "skill": 0
+      },
+      "hybrid": {
+        "n": 9,
+        "brier": 0.28919827555555555,
+        "coverage": 1,
+        "units": {
+          "percent_return": {
+            "n": 6,
+            "mae": 4.13377412752168,
+            "rmse": 4.666510860141592,
+            "interval_score": 16.227633333333333
+          },
+          "basis_points": {
+            "n": 3,
+            "mae": 11.314566666666666,
+            "rmse": 11.388957872284307,
+            "interval_score": 62.046166666666664
+          }
+        },
+        "skill": -0.15178991623156501
+      }
+    }
+  },
+  "cumulative": {
+    "A": {
+      "n": 55,
+      "arms": {
+        "llm": {
+          "brier": 0.1929021089090909,
+          "coverage80": 0.9636363638181819,
+          "skill": 0.17789431455102678
+        },
+        "statistical": {
+          "brier": 0.23464393,
+          "coverage80": 0.8545454912727272,
+          "skill": 0
+        },
+        "hybrid": {
+          "brier": 0.19600208272727274,
+          "coverage80": 0.9090909094545455,
+          "skill": 0.16468291880692276
+        }
+      }
+    },
+    "B": {
+      "n": 28,
+      "arms": {
+        "llm": {
+          "brier": 0.22328910857142859,
+          "coverage80": 0.8214286785714285,
+          "skill": 0.12070837053371608
+        },
+        "statistical": {
+          "brier": 0.2539420382142857,
+          "coverage80": 0.6071426421428571,
+          "skill": 0
+        },
+        "hybrid": {
+          "brier": 0.2392911085714286,
+          "coverage80": 0.7142858228571429,
+          "skill": 0.0576939909039168
+        }
+      }
+    },
+    "C": {
+      "n": 75,
+      "arms": {
+        "llm": {
+          "brier": 0.24384397493333335,
+          "coverage80": 0.8800000514666666,
+          "skill": 0.025413672165583878
+        },
+        "statistical": {
+          "brier": 0.2502025402666667,
+          "coverage80": 0.8000000285333333,
+          "skill": 0
+        },
+        "hybrid": {
+          "brier": 0.2572966984,
+          "coverage80": 0.8533337839999999,
+          "skill": -0.028353661500687855
+        }
+      }
+    }
+  },
+  "limitations": "Late origin, not strict on-time cohort; conditional WEI method revision, STOXX vendor, gold/FX clock, breadth numerical value depends on STOXX; B derived from C. Prior cumulative copied from ledger, not independently reaudited."
+}
