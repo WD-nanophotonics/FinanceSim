@@ -1,0 +1,285 @@
+{
+  "record_type": "midweek_observation_and_frozen_model_diagnostic",
+  "as_of": "2026-12-23T19:53:15+09:00",
+  "as_of_note": "Run context start; per-source actual retrieval seconds not instrumented. All observations are dated before cutoff, excluding today's US releases still scheduled.",
+  "repository_read_head": "714deee0fa7385c319cc109c07c2b137c21d1bcf",
+  "frozen_input_blob": "f328f3e4f017e24276ae7eb2baeb630a46c15285",
+  "frozen_forecast_blob": "2ec3df4cbfeae115f9fa9585848cdd790d1f93cc",
+  "frozen_model_source_commit": "f112fee65bd69b6d49aa3d349630f2967bff1fd7",
+  "prior_CI": {
+    "head": "714deee0fa7385c319cc109c07c2b137c21d1bcf",
+    "run": 50474917086,
+    "status": "success"
+  },
+  "script": "research/scripts/audit_2026_12_23_covariance.js",
+  "execution": {
+    "engine": "V8",
+    "deterministic_runs": 2,
+    "exact_repeat": true,
+    "assertions": "passed",
+    "seed": null,
+    "random_draws": 0,
+    "production_model_executed": false
+  },
+  "sources": [
+    {
+      "url": "https://www.conference-board.org/topics/consumer-confidence/?os=dioCDbCxO1a",
+      "release": "2026-12-22 10:00 EST (scheduled)",
+      "current": 92.2,
+      "prior_revised": 102.4,
+      "present": 119.9,
+      "expectations": 73.8
+    },
+    {
+      "url": "https://www.conference-board.org/topics/consumer-confidence/",
+      "release": "2026-11-24",
+      "prior_first": 103.3,
+      "present": 132.8,
+      "expectations": 83.6
+    },
+    {
+      "url": "https://www.cmegroup.com/education/events/econoday/716479",
+      "release": "2026-12-22",
+      "consensus": 101.5,
+      "qualification": "reported Econoday consensus, not frozen model target"
+    },
+    {
+      "url": "https://www.richmondfed.org/region_communities/regional_data_analysis/business_surveys/manufacturing",
+      "release": "2026-12-22 10:00–10:10 EST",
+      "composite": [
+        3,
+        4
+      ],
+      "new_orders": [
+        2,
+        -3
+      ],
+      "shipments": [
+        2,
+        7
+      ],
+      "employment": [
+        6,
+        10
+      ],
+      "qualification": "prior from current release, first vintage not independently verified"
+    },
+    {
+      "url": "https://www.richmondfed.org/region_communities/regional_data_analysis/business_surveys/non-manufacturing",
+      "release": "2026-12-22 10:00–10:10 EST",
+      "revenues": [
+        -7,
+        -8
+      ],
+      "demand": [
+        3,
+        -2
+      ],
+      "employment": [
+        6,
+        1
+      ],
+      "qualification": "prior from current release"
+    },
+    {
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "release": "2026-12-18T08:30:00-05:00",
+      "deficit_usd_bn": 361.4,
+      "prior_revised": 260,
+      "gdp_pct": 4.4,
+      "qualification": "supplement to last run, rounded figures"
+    },
+    {
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-2nd-quarter-2026",
+      "release": "2026-09-24T08:30:00-04:00",
+      "deficit_first_usd_bn": 246
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/SP500",
+      "observed_dates": [
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "levels": [
+        7301.33,
+        7349.16,
+        7318.07
+      ],
+      "page_update": "2026-12-22T22:02:00-06:00"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/NASDAQ100",
+      "observed_dates": [
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "levels": [
+        27826.76,
+        27897.92,
+        27528.26
+      ],
+      "page_update": "2026-12-22T22:37:00-06:00"
+    },
+    {
+      "url": "https://indexes.nikkei.co.jp/nkave/archives/data",
+      "observed_dates": [
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "levels": [
+        60482.35,
+        61438.76,
+        61013.6,
+        60196.63
+      ]
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "observed_dates": [
+        "2026-12-18",
+        "2026-12-21"
+      ],
+      "levels": [
+        4.98,
+        5.02
+      ],
+      "page_update": "2026-12-22T15:16:00-06:00",
+      "qualification": "stale relative to Dec22; no splice or final score"
+    },
+    {
+      "url": "https://www.bea.gov/news/schedule/full",
+      "scheduled": "2026-12-23T08:30:00-05:00",
+      "status": "pending at run cutoff: GDP third estimate and personal income/outlays"
+    },
+    {
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "rule": "Dec24 early close 13:00 EST, Dec25 closed"
+    },
+    {
+      "url": "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-the-christmas-day-and-u-k-boxing-day-holidays-2026",
+      "rule": "Dec24 14:00 EST recommended fixed income close"
+    },
+    {
+      "url": "https://www.investing.com/news/stock-market-news/us-house-of-representatives-approves-chips-exportcontrol-legislation-5098987",
+      "event": "House passage Dec21; Reuters secondary; signature not verified"
+    },
+    {
+      "url": "https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530",
+      "event": "Dec22 signature undecided per Reuters; not enacted at this evidence cutoff"
+    }
+  ],
+  "results": {
+    "states": 64,
+    "sig": [
+      4.2,
+      6.2
+    ],
+    "event_variance": [
+      4.574675999999999,
+      11.532739000000001
+    ],
+    "event_covariance": 7.214141999999999,
+    "event_contributions": [
+      {
+        "id": "technology_capex_deleveraging",
+        "variance": [
+          1.6954559999999999,
+          4.644864
+        ],
+        "covariance": 2.8062719999999994
+      },
+      {
+        "id": "oversold_equity_rebound",
+        "variance": [
+          1.6463999999999999,
+          4.8384
+        ],
+        "covariance": 2.8223999999999996
+      },
+      {
+        "id": "global_policy_hawkish_surprise",
+        "variance": [
+          0.4392960000000001,
+          0.8305440000000002
+        ],
+        "covariance": 0.6040320000000001
+      },
+      {
+        "id": "growth_scare",
+        "variance": [
+          0.6768749999999999,
+          1.0799999999999998
+        ],
+        "covariance": 0.8549999999999999
+      },
+      {
+        "id": "middle_east_oil_supply",
+        "variance": [
+          0.08189999999999999,
+          0.11147499999999998
+        ],
+        "covariance": 0.09554999999999998
+      },
+      {
+        "id": "oil_risk_premium_reversal",
+        "variance": [
+          0.034749,
+          0.027456000000000005
+        ],
+        "covariance": 0.030888
+      }
+    ],
+    "base": {
+      "scale": 1,
+      "mass": 1,
+      "correlation": 0.216520049614976,
+      "joint": 0.07870401882923715,
+      "sp_abs_gt2": 0.6770976999976501,
+      "residual_correlation_for_historical_target": 0.9048477857593225,
+      "max_correlation_at_fixed_marginals": 0.9980658095922507
+    },
+    "short": {
+      "scale": 0.8412444993533733,
+      "mass": 1,
+      "correlation": 0.28064424390285264,
+      "joint": 0.06889031290250534,
+      "sp_abs_gt2": 0.6365315107579761,
+      "residual_correlation_for_historical_target": 0.8969985117349738,
+      "max_correlation_at_fixed_marginals": 0.9975414825095805
+    },
+    "short_session_equivalents": 3.5384615384615383,
+    "market_interim_pct": {
+      "sp500": 0.22927329678290587,
+      "nasdaq100": -1.072708428864877,
+      "nikkei225": -0.4724022793426541
+    },
+    "features": {
+      "confidence_first_to_first": -11.099999999999994,
+      "confidence_previous_revision": -0.8999999999999915,
+      "confidence_revised_to_first": -10.200000000000003,
+      "confidence_surprise_vs_reported_consensus": -9.299999999999997,
+      "richmond_manufacturing_delta": 1,
+      "richmond_orders_delta": -5,
+      "richmond_nonmanufacturing_demand_delta": -5,
+      "current_account_deficit_previous_revision_usd_bn": 14,
+      "current_account_deficit_first_to_first_usd_bn": 115.39999999999998,
+      "current_account_deficit_revised_to_first_usd_bn": 101.39999999999998,
+      "us10y_FRED_bp": 3.9999999999999147
+    }
+  },
+  "interpretation": [
+    "Consumer confidence and regional services weakness support growth concern, but manufacturing shipments/employment improved; surveys are not realized output or independent proof of recession. Chip export-control bill is a possible sector shock, not established causal attribution or signed law.",
+    "Short-session sensitivity uses 3 full cash sessions plus 3.5/6.5 hours and assumes residual variance proportional to cash hours; event probabilities and impacts held fixed, overnight variance ignored. This is a model-conditional counterfactual, not a new forecast.",
+    "Required residual correlation to match historical unconditional correlation is algebraic feasibility only, not an estimate or permission to retune. Event covariance decomposition assumes independent flags, residual independent of flags.",
+    "Interim FRED equity levels match frozen references numerically, not proof of original same-vendor identity; no settlement or strict scoring. Nasdaq100 not Nasdaq Composite."
+  ],
+  "limitations": [
+    "No full repository test executed this run; prior push CI success only. No production model or stochastic simulation run. New script CI not yet verified.",
+    "Treasury Dec22 page returned zero data rows; CFNAI release value not retrieved; other market closes, China/Korea/Europe, WTI and gold/FX not verified. No revised first-vintage Richmond audit. No primary congressional bill text verified.",
+    "No new prediction, no changed history, no parallel launch. Dec19 late 48 seconds remains observational only. No raw page bytes archived; individual web access timestamps unavailable."
+  ]
+}
