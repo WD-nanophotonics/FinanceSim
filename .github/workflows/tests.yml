@@ -321,3 +321,8 @@ jobs:
         run: |
           node research/scripts/generate_2026_12_19.js > /tmp/dec19-forecast.json
           cmp /tmp/dec19-forecast.json research/weekly/2026-12-19-forecast.json
+      - name: Replay December 26 holiday supplement and audit scores
+        run: |
+          node research/scripts/generate_2026_12_26.js > /tmp/dec26-forecast.json
+          cmp /tmp/dec26-forecast.json research/weekly/2026-12-26-forecast.json
+          node research/scripts/audit_2026_12_26_scores.js
