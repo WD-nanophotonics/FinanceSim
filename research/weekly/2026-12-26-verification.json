@@ -1,0 +1,2387 @@
+{
+  "record_type": "Dec26 observational verification including separate Christmas supplement",
+  "forecast_path": "research/weekly/2026-12-19-forecast.json",
+  "forecast_blob": "2ec3df4cbfeae115f9fa9585848cdd790d1f93cc",
+  "access_date": "2026-12-26 JST; actual access after noon, exact per-source timestamps unavailable",
+  "rows": [
+    {
+      "id": "pce_price_mom_dec23",
+      "cohort": "A",
+      "unit": "percentage_points",
+      "reference": 0.3,
+      "observed": 0.1,
+      "source": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "note": "",
+      "status": "scored",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "center_level": 0.1,
+          "point_change": -0.2,
+          "prob_positive": 0.3,
+          "interval_50": [
+            -0.3784,
+            -0.0216
+          ],
+          "interval_80": [
+            -0.539,
+            0.139
+          ],
+          "interval_90": [
+            -0.6351,
+            0.2351
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 0.3,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -0.1551,
+            0.1551
+          ],
+          "interval_80": [
+            -0.2948,
+            0.2948
+          ],
+          "interval_90": [
+            -0.3783,
+            0.3783
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec19",
+          "center_level": 0.14,
+          "point_change": -0.16,
+          "prob_positive": 0.2433,
+          "interval_50": [
+            -0.3151,
+            -0.0049
+          ],
+          "interval_80": [
+            -0.4548,
+            0.1348
+          ],
+          "interval_90": [
+            -0.5383,
+            0.2183
+          ]
+        }
+      },
+      "actual_change": -0.2,
+      "event": 0,
+      "scores": {
+        "llm": {
+          "brier": 0.09,
+          "error": 0,
+          "ae": 0,
+          "se": 0,
+          "coverage80": 1,
+          "interval80": 0.678
+        },
+        "statistical": {
+          "brier": 0.25,
+          "error": -0.2,
+          "ae": 0.2,
+          "se": 0.04,
+          "coverage80": 1,
+          "interval80": 0.5896
+        },
+        "hybrid": {
+          "brier": 0.059195,
+          "error": -0.04,
+          "ae": 0.04,
+          "se": 0.0016,
+          "coverage80": 1,
+          "interval80": 0.5896
+        }
+      }
+    },
+    {
+      "id": "core_pce_mom_dec23",
+      "cohort": "A",
+      "unit": "percentage_points",
+      "reference": 0.3,
+      "observed": 0.2,
+      "source": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "note": "",
+      "status": "scored",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "center_level": 0.25,
+          "point_change": -0.05,
+          "prob_positive": 0.42,
+          "interval_50": [
+            -0.2051,
+            0.1051
+          ],
+          "interval_80": [
+            -0.3448,
+            0.2448
+          ],
+          "interval_90": [
+            -0.4283,
+            0.3283
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 0.3,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -0.1349,
+            0.1349
+          ],
+          "interval_80": [
+            -0.2563,
+            0.2563
+          ],
+          "interval_90": [
+            -0.329,
+            0.329
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec19",
+          "center_level": 0.27,
+          "point_change": -0.03,
+          "prob_positive": 0.4404,
+          "interval_50": [
+            -0.1649,
+            0.1049
+          ],
+          "interval_80": [
+            -0.2863,
+            0.2263
+          ],
+          "interval_90": [
+            -0.359,
+            0.299
+          ]
+        }
+      },
+      "actual_change": -0.1,
+      "event": 0,
+      "scores": {
+        "llm": {
+          "brier": 0.1764,
+          "error": -0.05,
+          "ae": 0.05,
+          "se": 0.0025,
+          "coverage80": 1,
+          "interval80": 0.5896
+        },
+        "statistical": {
+          "brier": 0.25,
+          "error": -0.1,
+          "ae": 0.1,
+          "se": 0.01,
+          "coverage80": 1,
+          "interval80": 0.5126
+        },
+        "hybrid": {
+          "brier": 0.193952,
+          "error": -0.07,
+          "ae": 0.07,
+          "se": 0.0049,
+          "coverage80": 1,
+          "interval80": 0.5126
+        }
+      }
+    },
+    {
+      "id": "income_dec23",
+      "cohort": "A",
+      "unit": "percentage_points",
+      "reference": 0.7,
+      "observed": 0.3,
+      "source": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "note": "October revised to .8; frozen .7 unchanged.",
+      "status": "scored",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "center_level": 0.35,
+          "point_change": -0.35,
+          "prob_positive": 0.28,
+          "interval_50": [
+            -0.6215,
+            -0.0785
+          ],
+          "interval_80": [
+            -0.8658,
+            0.1658
+          ],
+          "interval_90": [
+            -1.0121,
+            0.3121
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 0.7,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -0.2361,
+            0.2361
+          ],
+          "interval_80": [
+            -0.4485,
+            0.4485
+          ],
+          "interval_90": [
+            -0.5757,
+            0.5757
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec19",
+          "center_level": 0.4,
+          "point_change": -0.3,
+          "prob_positive": 0.1957,
+          "interval_50": [
+            -0.5361,
+            -0.0639
+          ],
+          "interval_80": [
+            -0.7485,
+            0.1485
+          ],
+          "interval_90": [
+            -0.8757,
+            0.2757
+          ]
+        }
+      },
+      "actual_change": -0.4,
+      "event": 0,
+      "scores": {
+        "llm": {
+          "brier": 0.0784,
+          "error": -0.05,
+          "ae": 0.05,
+          "se": 0.0025,
+          "coverage80": 1,
+          "interval80": 1.0316
+        },
+        "statistical": {
+          "brier": 0.25,
+          "error": -0.4,
+          "ae": 0.4,
+          "se": 0.16,
+          "coverage80": 1,
+          "interval80": 0.897
+        },
+        "hybrid": {
+          "brier": 0.038298,
+          "error": -0.1,
+          "ae": 0.1,
+          "se": 0.01,
+          "coverage80": 1,
+          "interval80": 0.897
+        }
+      }
+    },
+    {
+      "id": "nominal_pce_dec23",
+      "cohort": "A",
+      "unit": "percentage_points",
+      "reference": 0.3,
+      "observed": 0.4,
+      "source": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "note": "October revised to .2; frozen .3 unchanged.",
+      "status": "scored",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "center_level": 0.3,
+          "point_change": 0,
+          "prob_positive": 0.49,
+          "interval_50": [
+            -0.3103,
+            0.3103
+          ],
+          "interval_80": [
+            -0.5895,
+            0.5895
+          ],
+          "interval_90": [
+            -0.7566,
+            0.7566
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 0.3,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -0.2698,
+            0.2698
+          ],
+          "interval_80": [
+            -0.5126,
+            0.5126
+          ],
+          "interval_90": [
+            -0.6579,
+            0.6579
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec19",
+          "center_level": 0.28,
+          "point_change": -0.02,
+          "prob_positive": 0.4801,
+          "interval_50": [
+            -0.2898,
+            0.2498
+          ],
+          "interval_80": [
+            -0.5326,
+            0.4926
+          ],
+          "interval_90": [
+            -0.6779,
+            0.6379
+          ]
+        }
+      },
+      "actual_change": 0.1,
+      "event": 1,
+      "scores": {
+        "llm": {
+          "brier": 0.2601,
+          "error": 0.1,
+          "ae": 0.1,
+          "se": 0.01,
+          "coverage80": 1,
+          "interval80": 1.179
+        },
+        "statistical": {
+          "brier": 0.25,
+          "error": 0.1,
+          "ae": 0.1,
+          "se": 0.01,
+          "coverage80": 1,
+          "interval80": 1.0252
+        },
+        "hybrid": {
+          "brier": 0.270296,
+          "error": 0.12,
+          "ae": 0.12,
+          "se": 0.0144,
+          "coverage80": 1,
+          "interval80": 1.0252
+        }
+      }
+    },
+    {
+      "id": "real_pce_dec23",
+      "cohort": "A",
+      "unit": "percentage_points",
+      "reference": 0,
+      "observed": 0.3,
+      "source": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "note": "October revised to -.1; frozen 0 unchanged.",
+      "status": "scored",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "center_level": 0.15,
+          "point_change": 0.15,
+          "prob_positive": 0.6,
+          "interval_50": [
+            -0.0439,
+            0.3439
+          ],
+          "interval_80": [
+            -0.2184,
+            0.5184
+          ],
+          "interval_90": [
+            -0.3229,
+            0.6229
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 0,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -0.1686,
+            0.1686
+          ],
+          "interval_80": [
+            -0.3204,
+            0.3204
+          ],
+          "interval_90": [
+            -0.4112,
+            0.4112
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec19",
+          "center_level": 0.14,
+          "point_change": 0.14,
+          "prob_positive": 0.7123,
+          "interval_50": [
+            -0.0286,
+            0.3086
+          ],
+          "interval_80": [
+            -0.1804,
+            0.4604
+          ],
+          "interval_90": [
+            -0.2712,
+            0.5512
+          ]
+        }
+      },
+      "actual_change": 0.3,
+      "event": 1,
+      "scores": {
+        "llm": {
+          "brier": 0.16,
+          "error": 0.15,
+          "ae": 0.15,
+          "se": 0.0225,
+          "coverage80": 1,
+          "interval80": 0.7368
+        },
+        "statistical": {
+          "brier": 0.25,
+          "error": 0.3,
+          "ae": 0.3,
+          "se": 0.09,
+          "coverage80": 1,
+          "interval80": 0.6408
+        },
+        "hybrid": {
+          "brier": 0.082771,
+          "error": 0.16,
+          "ae": 0.16,
+          "se": 0.0256,
+          "coverage80": 1,
+          "interval80": 0.6408
+        }
+      }
+    },
+    {
+      "id": "gdp_third_dec23",
+      "cohort": "A",
+      "unit": "percentage_points",
+      "reference": 4.3,
+      "observed": 4.3,
+      "source": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "note": "Third estimate 4.3 unchanged; event strictly >0 false.",
+      "status": "scored",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "center_level": 4.25,
+          "point_change": -0.05,
+          "prob_positive": 0.45,
+          "interval_50": [
+            -0.3215,
+            0.2215
+          ],
+          "interval_80": [
+            -0.5658,
+            0.4658
+          ],
+          "interval_90": [
+            -0.7121,
+            0.6121
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 4.3,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -0.2361,
+            0.2361
+          ],
+          "interval_80": [
+            -0.4485,
+            0.4485
+          ],
+          "interval_90": [
+            -0.5757,
+            0.5757
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec19",
+          "center_level": 4.25,
+          "point_change": -0.05,
+          "prob_positive": 0.4432,
+          "interval_50": [
+            -0.2861,
+            0.1861
+          ],
+          "interval_80": [
+            -0.4985,
+            0.3985
+          ],
+          "interval_90": [
+            -0.6257,
+            0.5257
+          ]
+        }
+      },
+      "actual_change": 0,
+      "event": 0,
+      "scores": {
+        "llm": {
+          "brier": 0.2025,
+          "error": 0.05,
+          "ae": 0.05,
+          "se": 0.0025,
+          "coverage80": 1,
+          "interval80": 1.0316
+        },
+        "statistical": {
+          "brier": 0.25,
+          "error": 0,
+          "ae": 0,
+          "se": 0,
+          "coverage80": 1,
+          "interval80": 0.897
+        },
+        "hybrid": {
+          "brier": 0.196426,
+          "error": 0.05,
+          "ae": 0.05,
+          "se": 0.0025,
+          "coverage80": 1,
+          "interval80": 0.897
+        }
+      }
+    },
+    {
+      "id": "claims_dec24",
+      "cohort": "A",
+      "unit": "thousands_persons",
+      "reference": 181,
+      "observed": 181,
+      "source": "https://www.dol.gov/index.php/newsroom/releases/ETA?lang=zh-hans",
+      "note": "Release advanced to Dec23, same reference week; prior unchanged 181k.",
+      "status": "scored",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "center_level": 190,
+          "point_change": 9,
+          "prob_positive": 0.64,
+          "interval_50": [
+            -4.1863,
+            22.1863
+          ],
+          "interval_80": [
+            -16.0543,
+            34.0543
+          ],
+          "interval_90": [
+            -23.1569,
+            41.1569
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 181,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -11.4663,
+            11.4663
+          ],
+          "interval_80": [
+            -21.7864,
+            21.7864
+          ],
+          "interval_90": [
+            -27.9625,
+            27.9625
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec19",
+          "center_level": 188,
+          "point_change": 7,
+          "prob_positive": 0.6597,
+          "interval_50": [
+            -4.4663,
+            18.4663
+          ],
+          "interval_80": [
+            -14.7864,
+            28.7864
+          ],
+          "interval_90": [
+            -20.9625,
+            34.9625
+          ]
+        }
+      },
+      "actual_change": 0,
+      "event": 0,
+      "scores": {
+        "llm": {
+          "brier": 0.4096,
+          "error": -9,
+          "ae": 9,
+          "se": 81,
+          "coverage80": 1,
+          "interval80": 50.1086
+        },
+        "statistical": {
+          "brier": 0.25,
+          "error": 0,
+          "ae": 0,
+          "se": 0,
+          "coverage80": 1,
+          "interval80": 43.5728
+        },
+        "hybrid": {
+          "brier": 0.435204,
+          "error": -7,
+          "ae": 7,
+          "se": 49,
+          "coverage80": 1,
+          "interval80": 43.5728
+        }
+      }
+    },
+    {
+      "id": "wei_dec24",
+      "cohort": "A",
+      "unit": "index_points",
+      "reference": 2.6,
+      "observed": 3.33,
+      "source": "https://www.dallasfed.org/research/wei?d=1&s=tw",
+      "note": "Same new methodology as Dec17; prior revised 2.57, frozen 2.60.",
+      "status": "scored",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "center_level": 2.65,
+          "point_change": 0.05,
+          "prob_positive": 0.53,
+          "interval_50": [
+            -0.3533,
+            0.4533
+          ],
+          "interval_80": [
+            -0.7164,
+            0.8164
+          ],
+          "interval_90": [
+            -0.9336,
+            1.0336
+          ]
+        },
+        "statistical": {
+          "model_id": "first-vintage-no-change-sigma-assumed",
+          "center_level": 2.6,
+          "point_change": 0,
+          "prob_positive": 0.5,
+          "interval_50": [
+            -0.3507,
+            0.3507
+          ],
+          "interval_80": [
+            -0.6664,
+            0.6664
+          ],
+          "interval_90": [
+            -0.8553,
+            0.8553
+          ]
+        },
+        "hybrid": {
+          "model_id": "scenario-judgement-adjusted-normal-Dec19",
+          "center_level": 2.62,
+          "point_change": 0.02,
+          "prob_positive": 0.5153,
+          "interval_50": [
+            -0.3307,
+            0.3707
+          ],
+          "interval_80": [
+            -0.6464,
+            0.6864
+          ],
+          "interval_90": [
+            -0.8353,
+            0.8753
+          ]
+        }
+      },
+      "actual_change": 0.73,
+      "event": 1,
+      "scores": {
+        "llm": {
+          "brier": 0.2209,
+          "error": 0.68,
+          "ae": 0.68,
+          "se": 0.4624,
+          "coverage80": 1,
+          "interval80": 1.5328
+        },
+        "statistical": {
+          "brier": 0.25,
+          "error": 0.73,
+          "ae": 0.73,
+          "se": 0.5329,
+          "coverage80": 0,
+          "interval80": 1.9688
+        },
+        "hybrid": {
+          "brier": 0.234934,
+          "error": 0.71,
+          "ae": 0.71,
+          "se": 0.5041,
+          "coverage80": 0,
+          "interval80": 1.7688
+        }
+      }
+    },
+    {
+      "id": "nikkei225",
+      "cohort": "C",
+      "unit": "percent_return",
+      "reference": 60482.35,
+      "observed": 60245.04,
+      "source": "https://indexes.nikkei.co.jp/en/nkave/statistics",
+      "note": "",
+      "status": "scored",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 0.2,
+          "prob_positive": 0.52,
+          "interval_50": [
+            -4.6091,
+            5.0091
+          ],
+          "interval_80": [
+            -8.9375,
+            9.3375
+          ],
+          "interval_90": [
+            -11.5278,
+            11.9278
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec19",
+          "point_change": -0.0079,
+          "prob_positive": 0.4981,
+          "interval_50": [
+            -4.1419,
+            4.192
+          ],
+          "interval_80": [
+            -8.014,
+            7.9169
+          ],
+          "interval_90": [
+            -10.2849,
+            10.2287
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": -0.775,
+          "prob_positive": 0.4548,
+          "interval_50": [
+            -5.2872,
+            3.7549
+          ],
+          "interval_80": [
+            -9.3418,
+            7.7532
+          ],
+          "interval_90": [
+            -11.8466,
+            10.0771
+          ]
+        }
+      },
+      "actual_change": -0.392362,
+      "event": 0,
+      "scores": {
+        "llm": {
+          "brier": 0.2704,
+          "error": -0.592362,
+          "ae": 0.592362,
+          "se": 0.350893,
+          "coverage80": 1,
+          "interval80": 18.275
+        },
+        "statistical": {
+          "brier": 0.248104,
+          "error": -0.384462,
+          "ae": 0.384462,
+          "se": 0.147811,
+          "coverage80": 1,
+          "interval80": 15.9309
+        },
+        "hybrid": {
+          "brier": 0.206843,
+          "error": 0.382638,
+          "ae": 0.382638,
+          "se": 0.146412,
+          "coverage80": 1,
+          "interval80": 17.095
+        }
+      }
+    },
+    {
+      "id": "csi300",
+      "cohort": "C",
+      "unit": "percent_return",
+      "reference": 3990.7,
+      "observed": 3902.84,
+      "source": "https://cn.investing.com/indices/csi300-historical-data",
+      "note": "",
+      "status": "scored",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 0.1,
+          "prob_positive": 0.51,
+          "interval_50": [
+            -2.227,
+            2.427
+          ],
+          "interval_80": [
+            -4.3214,
+            4.5214
+          ],
+          "interval_90": [
+            -5.5747,
+            5.7747
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec19",
+          "point_change": 0.0057,
+          "prob_positive": 0.5007,
+          "interval_50": [
+            -2.0255,
+            2.007
+          ],
+          "interval_80": [
+            -3.792,
+            3.8564
+          ],
+          "interval_90": [
+            -4.9162,
+            4.9873
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": -0.3618,
+          "prob_positive": 0.4552,
+          "interval_50": [
+            -2.4838,
+            1.7299
+          ],
+          "interval_80": [
+            -4.3246,
+            3.6383
+          ],
+          "interval_90": [
+            -5.4474,
+            4.769
+          ]
+        }
+      },
+      "actual_change": -2.201619,
+      "event": 0,
+      "scores": {
+        "llm": {
+          "brier": 0.2601,
+          "error": -2.301619,
+          "ae": 2.301619,
+          "se": 5.29745,
+          "coverage80": 1,
+          "interval80": 8.8428
+        },
+        "statistical": {
+          "brier": 0.2507,
+          "error": -2.207319,
+          "ae": 2.207319,
+          "se": 4.872257,
+          "coverage80": 1,
+          "interval80": 7.6484
+        },
+        "hybrid": {
+          "brier": 0.207207,
+          "error": -1.839819,
+          "ae": 1.839819,
+          "se": 3.384934,
+          "coverage80": 1,
+          "interval80": 7.9629
+        }
+      }
+    },
+    {
+      "id": "sp500",
+      "cohort": "holiday_C",
+      "unit": "percent_return",
+      "reference": 7301.33,
+      "observed": 7430.93,
+      "source": "https://www.investing.com/indices/us-spx-500-historical-data",
+      "note": "",
+      "status": "scored",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 0.25,
+          "prob_positive": 0.52,
+          "interval_50": [
+            -3.0078,
+            3.5078
+          ],
+          "interval_80": [
+            -5.9399,
+            6.4399
+          ],
+          "interval_90": [
+            -7.6946,
+            8.1946
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec19",
+          "point_change": 0.0267,
+          "prob_positive": 0.505,
+          "interval_50": [
+            -2.825,
+            2.8781
+          ],
+          "interval_80": [
+            -5.429,
+            5.4406
+          ],
+          "interval_90": [
+            -6.9335,
+            6.9467
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": -0.8705,
+          "prob_positive": 0.431,
+          "interval_50": [
+            -4.0948,
+            2.326
+          ],
+          "interval_80": [
+            -6.9244,
+            5.1812
+          ],
+          "interval_90": [
+            -8.6904,
+            6.8994
+          ]
+        }
+      },
+      "actual_change": 1.775019,
+      "event": 1,
+      "scores": {
+        "llm": {
+          "brier": 0.2304,
+          "error": 1.525019,
+          "ae": 1.525019,
+          "se": 2.325683,
+          "coverage80": 1,
+          "interval80": 12.3798
+        },
+        "statistical": {
+          "brier": 0.245025,
+          "error": 1.748319,
+          "ae": 1.748319,
+          "se": 3.056619,
+          "coverage80": 1,
+          "interval80": 10.8696
+        },
+        "hybrid": {
+          "brier": 0.323761,
+          "error": 2.645519,
+          "ae": 2.645519,
+          "se": 6.998771,
+          "coverage80": 1,
+          "interval80": 12.1056
+        }
+      }
+    },
+    {
+      "id": "nasdaq100",
+      "cohort": "holiday_C",
+      "unit": "percent_return",
+      "reference": 27826.76,
+      "observed": 28003.51,
+      "source": "https://indexes.nasdaq.com/Index/History/NDX?output=json",
+      "note": "",
+      "status": "scored",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 0.4,
+          "prob_positive": 0.53,
+          "interval_50": [
+            -4.4091,
+            5.2091
+          ],
+          "interval_80": [
+            -8.7375,
+            9.5375
+          ],
+          "interval_90": [
+            -11.3278,
+            12.1278
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec19",
+          "point_change": -0.012,
+          "prob_positive": 0.4972,
+          "interval_50": [
+            -4.1315,
+            4.2026
+          ],
+          "interval_80": [
+            -7.9871,
+            7.9111
+          ],
+          "interval_90": [
+            -10.2981,
+            10.153
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": -1.1372,
+          "prob_positive": 0.4384,
+          "interval_50": [
+            -5.8194,
+            3.613
+          ],
+          "interval_80": [
+            -10.2553,
+            7.836
+          ],
+          "interval_90": [
+            -12.8433,
+            10.4659
+          ]
+        }
+      },
+      "actual_change": 0.63518,
+      "event": 1,
+      "scores": {
+        "llm": {
+          "brier": 0.2209,
+          "error": 0.23518,
+          "ae": 0.23518,
+          "se": 0.05531,
+          "coverage80": 1,
+          "interval80": 18.275
+        },
+        "statistical": {
+          "brier": 0.252808,
+          "error": 0.64718,
+          "ae": 0.64718,
+          "se": 0.418842,
+          "coverage80": 1,
+          "interval80": 15.8982
+        },
+        "hybrid": {
+          "brier": 0.315395,
+          "error": 1.77238,
+          "ae": 1.77238,
+          "se": 3.141331,
+          "coverage80": 1,
+          "interval80": 18.0913
+        }
+      }
+    },
+    {
+      "id": "stoxx600",
+      "cohort": "holiday_C",
+      "unit": "percent_return",
+      "reference": 643.73,
+      "observed": 658.29,
+      "source": "https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/",
+      "note": "Reuters 658.29; Investing historical 658.62 with matching Dec18 643.73. Conditional only.",
+      "status": "conditional",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 0.1,
+          "prob_positive": 0.51,
+          "interval_50": [
+            -2.6148,
+            2.8148
+          ],
+          "interval_80": [
+            -5.0582,
+            5.2582
+          ],
+          "interval_90": [
+            -6.5205,
+            6.7205
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec19",
+          "point_change": -0.0114,
+          "prob_positive": 0.4957,
+          "interval_50": [
+            -2.3761,
+            2.3511
+          ],
+          "interval_80": [
+            -4.5012,
+            4.5113
+          ],
+          "interval_90": [
+            -5.8165,
+            5.8164
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": -0.7241,
+          "prob_positive": 0.4209,
+          "interval_50": [
+            -3.2529,
+            1.7759
+          ],
+          "interval_80": [
+            -5.5709,
+            4.1404
+          ],
+          "interval_90": [
+            -6.9559,
+            5.5544
+          ]
+        }
+      },
+      "actual_change": 2.261818,
+      "event": 1,
+      "scores": {
+        "llm": {
+          "brier": 0.2401,
+          "error": 2.161818,
+          "ae": 2.161818,
+          "se": 4.673457,
+          "coverage80": 1,
+          "interval80": 10.3164
+        },
+        "statistical": {
+          "brier": 0.254318,
+          "error": 2.273218,
+          "ae": 2.273218,
+          "se": 5.16752,
+          "coverage80": 1,
+          "interval80": 9.0125
+        },
+        "hybrid": {
+          "brier": 0.335357,
+          "error": 2.985918,
+          "ae": 2.985918,
+          "se": 8.915706,
+          "coverage80": 1,
+          "interval80": 9.7113
+        }
+      }
+    },
+    {
+      "id": "kospi",
+      "cohort": "holiday_C",
+      "unit": "percent_return",
+      "reference": 5150.48,
+      "observed": 5246.43,
+      "source": "https://www.investing.com/indices/kospi-historical-data",
+      "note": "",
+      "status": "scored",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 0.2,
+          "prob_positive": 0.51,
+          "interval_50": [
+            -6.0053,
+            6.4053
+          ],
+          "interval_80": [
+            -11.5903,
+            11.9903
+          ],
+          "interval_90": [
+            -14.9327,
+            15.3327
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec19",
+          "point_change": -0.0339,
+          "prob_positive": 0.4964,
+          "interval_50": [
+            -5.3445,
+            5.3435
+          ],
+          "interval_80": [
+            -10.3102,
+            10.1896
+          ],
+          "interval_90": [
+            -13.2614,
+            13.0355
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": -1.165,
+          "prob_positive": 0.4455,
+          "interval_50": [
+            -6.8942,
+            4.5944
+          ],
+          "interval_80": [
+            -12.2292,
+            9.7702
+          ],
+          "interval_90": [
+            -15.2385,
+            12.9832
+          ]
+        }
+      },
+      "actual_change": 1.862933,
+      "event": 1,
+      "scores": {
+        "llm": {
+          "brier": 0.2401,
+          "error": 1.662933,
+          "ae": 1.662933,
+          "se": 2.765346,
+          "coverage80": 1,
+          "interval80": 23.5806
+        },
+        "statistical": {
+          "brier": 0.253613,
+          "error": 1.896833,
+          "ae": 1.896833,
+          "se": 3.597975,
+          "coverage80": 1,
+          "interval80": 20.4998
+        },
+        "hybrid": {
+          "brier": 0.30747,
+          "error": 3.027933,
+          "ae": 3.027933,
+          "se": 9.168378,
+          "coverage80": 1,
+          "interval80": 21.9994
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "cohort": "holiday_C",
+      "unit": "percent_return",
+      "reference": 3657.4,
+      "observed": 3639.72,
+      "source": "https://www.investing.com/currencies/xau-usd-historical-data",
+      "note": "Reference matches, daily close clock unverified. Conditional.",
+      "status": "conditional",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 0.25,
+          "prob_positive": 0.52,
+          "interval_50": [
+            -4.6367,
+            5.1367
+          ],
+          "interval_80": [
+            -9.0348,
+            9.5348
+          ],
+          "interval_90": [
+            -11.667,
+            12.167
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec19",
+          "point_change": 0.0809,
+          "prob_positive": 0.5003,
+          "interval_50": [
+            -4.2126,
+            4.3376
+          ],
+          "interval_80": [
+            -7.9428,
+            8.171
+          ],
+          "interval_90": [
+            -10.2443,
+            10.4848
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": 0.3635,
+          "prob_positive": 0.5181,
+          "interval_50": [
+            -4.0284,
+            4.7433
+          ],
+          "interval_80": [
+            -7.8379,
+            8.6746
+          ],
+          "interval_90": [
+            -10.1754,
+            11.0326
+          ]
+        }
+      },
+      "actual_change": -0.483404,
+      "event": 0,
+      "scores": {
+        "llm": {
+          "brier": 0.2704,
+          "error": -0.733404,
+          "ae": 0.733404,
+          "se": 0.537881,
+          "coverage80": 1,
+          "interval80": 18.5696
+        },
+        "statistical": {
+          "brier": 0.2503,
+          "error": -0.564304,
+          "ae": 0.564304,
+          "se": 0.318439,
+          "coverage80": 1,
+          "interval80": 16.1138
+        },
+        "hybrid": {
+          "brier": 0.268428,
+          "error": -0.846904,
+          "ae": 0.846904,
+          "se": 0.717246,
+          "coverage80": 1,
+          "interval80": 16.5125
+        }
+      }
+    },
+    {
+      "id": "usdjpy",
+      "cohort": "holiday_C",
+      "unit": "percent_return",
+      "reference": 161.82,
+      "observed": 161.95,
+      "source": "https://www.investing.com/currencies/usd-jpy-historical-data?source=content_type%3Areact%7Cfirst_level_url%3Aarticle%7Csection%3Amain_content%7Cbutton%3Abody_link",
+      "note": "Vendor Dec18 161.79 differs from frozen 161.82; clock uncertain. Conditional; matching return +0.0989%.",
+      "status": "conditional",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": -0.25,
+          "prob_positive": 0.46,
+          "interval_50": [
+            -1.7238,
+            1.2238
+          ],
+          "interval_80": [
+            -3.0502,
+            2.5502
+          ],
+          "interval_90": [
+            -3.844,
+            3.344
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec19",
+          "point_change": -0.0128,
+          "prob_positive": 0.4959,
+          "interval_50": [
+            -1.2992,
+            1.271
+          ],
+          "interval_80": [
+            -2.4467,
+            2.4255
+          ],
+          "interval_90": [
+            -3.1098,
+            3.1043
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": -0.2587,
+          "prob_positive": 0.4455,
+          "interval_50": [
+            -1.5909,
+            1.0661
+          ],
+          "interval_80": [
+            -2.7793,
+            2.2629
+          ],
+          "interval_90": [
+            -3.4957,
+            2.9989
+          ]
+        }
+      },
+      "actual_change": 0.080336,
+      "event": 1,
+      "scores": {
+        "llm": {
+          "brier": 0.2916,
+          "error": 0.330336,
+          "ae": 0.330336,
+          "se": 0.109122,
+          "coverage80": 1,
+          "interval80": 5.6004
+        },
+        "statistical": {
+          "brier": 0.254117,
+          "error": 0.093136,
+          "ae": 0.093136,
+          "se": 0.008674,
+          "coverage80": 1,
+          "interval80": 4.8722
+        },
+        "hybrid": {
+          "brier": 0.30747,
+          "error": 0.339036,
+          "ae": 0.339036,
+          "se": 0.114945,
+          "coverage80": 1,
+          "interval80": 5.0422
+        }
+      }
+    },
+    {
+      "id": "us2y",
+      "cohort": "holiday_C",
+      "unit": "basis_points",
+      "reference": 4.81,
+      "observed": null,
+      "source": "https://m.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "note": "Official table published but numeric Dec24 row not retrieved.",
+      "status": "missing",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 1,
+          "prob_positive": 0.51,
+          "interval_50": [
+            -19.1672,
+            21.1672
+          ],
+          "interval_80": [
+            -37.3184,
+            39.3184
+          ],
+          "interval_90": [
+            -48.1811,
+            50.1811
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec19",
+          "point_change": 0.4621,
+          "prob_positive": 0.5084,
+          "interval_50": [
+            -17.3493,
+            18.1285
+          ],
+          "interval_80": [
+            -33.2336,
+            34.0533
+          ],
+          "interval_90": [
+            -42.6466,
+            43.1515
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": -1.8128,
+          "prob_positive": 0.4766,
+          "interval_50": [
+            -20.3495,
+            16.6003
+          ],
+          "interval_80": [
+            -37.4838,
+            33.6495
+          ],
+          "interval_90": [
+            -47.452,
+            43.5723
+          ]
+        }
+      }
+    },
+    {
+      "id": "us10y",
+      "cohort": "holiday_C",
+      "unit": "basis_points",
+      "reference": 4.98,
+      "observed": null,
+      "source": "https://m.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "note": "Official numeric Dec24 row unavailable; market quote 5.027 is not official CMT.",
+      "status": "missing",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 1,
+          "prob_positive": 0.51,
+          "interval_50": [
+            -16.8403,
+            18.8403
+          ],
+          "interval_80": [
+            -32.897,
+            34.897
+          ],
+          "interval_90": [
+            -42.5064,
+            44.5064
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec19",
+          "point_change": 0.1068,
+          "prob_positive": 0.5044,
+          "interval_50": [
+            -15.5184,
+            15.6493
+          ],
+          "interval_80": [
+            -29.9289,
+            29.9443
+          ],
+          "interval_90": [
+            -38.5275,
+            38.1819
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": -1.4109,
+          "prob_positive": 0.4836,
+          "interval_50": [
+            -17.8736,
+            14.9245
+          ],
+          "interval_80": [
+            -33.0537,
+            29.9362
+          ],
+          "interval_90": [
+            -42.0051,
+            38.8097
+          ]
+        }
+      }
+    },
+    {
+      "id": "us30y",
+      "cohort": "holiday_C",
+      "unit": "basis_points",
+      "reference": 5.37,
+      "observed": null,
+      "source": "https://m.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "note": "Official numeric Dec24 row not retrieved.",
+      "status": "missing",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 1,
+          "prob_positive": 0.51,
+          "interval_50": [
+            -14.5133,
+            16.5133
+          ],
+          "interval_80": [
+            -28.4757,
+            30.4757
+          ],
+          "interval_90": [
+            -36.8316,
+            38.8316
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec19",
+          "point_change": -0.1889,
+          "prob_positive": 0.4967,
+          "interval_50": [
+            -13.8077,
+            13.4587
+          ],
+          "interval_80": [
+            -25.7494,
+            25.4877
+          ],
+          "interval_90": [
+            -33.012,
+            32.781
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": -0.9233,
+          "prob_positive": 0.4801,
+          "interval_50": [
+            -15.1064,
+            13.0965
+          ],
+          "interval_80": [
+            -27.3324,
+            25.6728
+          ],
+          "interval_90": [
+            -34.8977,
+            33.0813
+          ]
+        }
+      }
+    },
+    {
+      "id": "sp_abs",
+      "cohort": "holiday_B",
+      "unit": "percent",
+      "reference": null,
+      "observed": 1.775019,
+      "source": "https://www.investing.com/indices/us-spx-500-historical-data",
+      "note": "Derived",
+      "status": "scored",
+      "forecasts": {
+        "statistical": {
+          "model_id": "independent-zero-drift-sigma-assumed",
+          "point_change": 3.3698,
+          "event_probability": 0.6363,
+          "interval_50": [
+            1.3565,
+            4.8599
+          ],
+          "interval_80": [
+            0.5297,
+            6.9381
+          ],
+          "interval_90": [
+            0.265,
+            8.2534
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": 3.8334,
+          "event_probability": 0.6757,
+          "interval_50": [
+            1.5224,
+            5.5399
+          ],
+          "interval_80": [
+            0.5824,
+            7.8907
+          ],
+          "interval_90": [
+            0.2982,
+            9.3992
+          ]
+        },
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 3.2,
+          "event_probability": 0.58,
+          "interval_50": [
+            1,
+            4.7
+          ],
+          "interval_80": [
+            0.3,
+            7.2
+          ],
+          "interval_90": [
+            0,
+            9
+          ]
+        }
+      },
+      "actual_change": 1.775019,
+      "event": 0,
+      "scores": {
+        "llm": {
+          "brier": 0.3364,
+          "error": -1.424981,
+          "ae": 1.424981,
+          "se": 2.030571,
+          "coverage80": 1,
+          "interval80": 6.9
+        },
+        "statistical": {
+          "brier": 0.404878,
+          "error": -1.594781,
+          "ae": 1.594781,
+          "se": 2.543326,
+          "coverage80": 1,
+          "interval80": 6.4084
+        },
+        "hybrid": {
+          "brier": 0.45657,
+          "error": -2.058381,
+          "ae": 2.058381,
+          "se": 4.236932,
+          "coverage80": 1,
+          "interval80": 7.3083
+        }
+      }
+    },
+    {
+      "id": "yield_abs",
+      "cohort": "holiday_B",
+      "unit": "basis_points",
+      "reference": null,
+      "observed": null,
+      "source": "https://m.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "note": "Official yield missing.",
+      "status": "missing",
+      "forecasts": {
+        "statistical": {
+          "model_id": "independent-zero-drift-sigma-assumed",
+          "point_change": 18.5534,
+          "event_probability": 0.5169,
+          "interval_50": [
+            7.3156,
+            26.9419
+          ],
+          "interval_80": [
+            2.8437,
+            38.4042
+          ],
+          "interval_90": [
+            1.465,
+            45.7413
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": 19.5354,
+          "event_probability": 0.5374,
+          "interval_50": [
+            7.7457,
+            28.2626
+          ],
+          "interval_80": [
+            2.9972,
+            40.4013
+          ],
+          "interval_90": [
+            1.5088,
+            48.3183
+          ]
+        },
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 17,
+          "event_probability": 0.48,
+          "interval_50": [
+            6,
+            26
+          ],
+          "interval_80": [
+            1,
+            41
+          ],
+          "interval_90": [
+            0,
+            52
+          ]
+        }
+      }
+    },
+    {
+      "id": "breadth",
+      "cohort": "holiday_B",
+      "unit": "index_count",
+      "reference": null,
+      "observed": 1,
+      "source": "https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/",
+      "note": "STOXX vendor discrepancy; both yield same count.",
+      "status": "conditional",
+      "forecasts": {
+        "statistical": {
+          "model_id": "independent-zero-drift-sigma-assumed",
+          "point_change": 2.2376,
+          "event_probability": 0.3989,
+          "interval_50": [
+            1,
+            3
+          ],
+          "interval_80": [
+            1,
+            4
+          ],
+          "interval_90": [
+            0,
+            4
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": 2.633,
+          "event_probability": 0.5198,
+          "interval_50": [
+            2,
+            4
+          ],
+          "interval_80": [
+            1,
+            5
+          ],
+          "interval_90": [
+            0,
+            5
+          ]
+        },
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 2.3,
+          "event_probability": 0.42,
+          "interval_50": [
+            1,
+            4
+          ],
+          "interval_80": [
+            0,
+            6
+          ],
+          "interval_90": [
+            0,
+            6
+          ]
+        }
+      },
+      "actual_change": 1,
+      "event": 0,
+      "scores": {
+        "llm": {
+          "brier": 0.1764,
+          "error": -1.3,
+          "ae": 1.3,
+          "se": 1.69,
+          "coverage80": 1,
+          "interval80": 6
+        },
+        "statistical": {
+          "brier": 0.159121,
+          "error": -1.2376,
+          "ae": 1.2376,
+          "se": 1.531654,
+          "coverage80": 1,
+          "interval80": 3
+        },
+        "hybrid": {
+          "brier": 0.270192,
+          "error": -1.633,
+          "ae": 1.633,
+          "se": 2.666689,
+          "coverage80": 1,
+          "interval80": 4
+        }
+      }
+    },
+    {
+      "id": "wti",
+      "cohort": "scenario_only",
+      "unit": "percent_return",
+      "status": "not_registered",
+      "observed": null,
+      "note": "Missing prior frozen February WTI reference; no retrospective registration.",
+      "forecasts": {
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 0.5,
+          "prob_positive": 0.53,
+          "interval_50": [
+            -4.9296,
+            5.9296
+          ],
+          "interval_80": [
+            -9.8165,
+            10.8165
+          ],
+          "interval_90": [
+            -12.7411,
+            13.7411
+          ]
+        },
+        "statistical": {
+          "model_id": "zero-drift-assumed-vol-Dec19",
+          "point_change": 0.0056,
+          "prob_positive": 0.5023,
+          "interval_50": [
+            -4.7772,
+            4.7705
+          ],
+          "interval_80": [
+            -9.0857,
+            9.0326
+          ],
+          "interval_90": [
+            -11.6171,
+            11.6013
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": 0.8332,
+          "prob_positive": 0.54,
+          "interval_50": [
+            -4.6387,
+            6.1957
+          ],
+          "interval_80": [
+            -9.4663,
+            11.2025
+          ],
+          "interval_90": [
+            -12.3067,
+            14.1802
+          ]
+        }
+      }
+    },
+    {
+      "id": "wti_abs",
+      "cohort": "scenario_only",
+      "unit": "percent",
+      "status": "not_registered",
+      "observed": null,
+      "note": "Missing prior frozen February WTI reference; no retrospective registration.",
+      "forecasts": {
+        "statistical": {
+          "model_id": "independent-zero-drift-sigma-assumed",
+          "point_change": 5.644,
+          "event_probability": 0.4821,
+          "interval_50": [
+            2.2529,
+            8.1417
+          ],
+          "interval_80": [
+            0.8608,
+            11.613
+          ],
+          "interval_90": [
+            0.4289,
+            13.8691
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": 6.4352,
+          "event_probability": 0.5351,
+          "interval_50": [
+            2.5651,
+            9.2868
+          ],
+          "interval_80": [
+            1.0418,
+            13.3321
+          ],
+          "interval_90": [
+            0.5084,
+            15.8925
+          ]
+        },
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 5.7,
+          "event_probability": 0.52,
+          "interval_50": [
+            1.8,
+            8
+          ],
+          "interval_80": [
+            0.4,
+            12
+          ],
+          "interval_90": [
+            0,
+            15
+          ]
+        }
+      }
+    },
+    {
+      "id": "joint",
+      "cohort": "scenario_only",
+      "unit": "binary_0or1",
+      "status": "not_registered",
+      "observed": null,
+      "note": "Missing prior frozen February WTI reference; no retrospective registration.",
+      "forecasts": {
+        "statistical": {
+          "model_id": "independent-zero-drift-sigma-assumed",
+          "point_change": 0.0755,
+          "event_probability": 0.0755,
+          "interval_50": [
+            0,
+            0
+          ],
+          "interval_80": [
+            0,
+            0
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        },
+        "hybrid": {
+          "model_id": "shared-shock-MC-20261219",
+          "point_change": 0.1196,
+          "event_probability": 0.1196,
+          "interval_50": [
+            0,
+            0
+          ],
+          "interval_80": [
+            0,
+            1
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        },
+        "llm": {
+          "model_id": "LLM-Dec19-subjective",
+          "point_change": 0.08,
+          "event_probability": 0.08,
+          "interval_50": [
+            0,
+            0
+          ],
+          "interval_80": [
+            0,
+            1
+          ],
+          "interval_90": [
+            0,
+            1
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "A": {
+      "n": 8,
+      "arms": {
+        "llm": {
+          "brier": 0.199738,
+          "coverage80": 1,
+          "per_unit": {
+            "percentage_points": {
+              "n": 6,
+              "mae": 0.066667,
+              "rmse": 0.08165,
+              "interval80": 0.874433
+            },
+            "thousands_persons": {
+              "n": 1,
+              "mae": 9,
+              "rmse": 9,
+              "interval80": 50.1086
+            },
+            "index_points": {
+              "n": 1,
+              "mae": 0.68,
+              "rmse": 0.68,
+              "interval80": 1.5328
+            }
+          },
+          "skill": 0.201048
+        },
+        "statistical": {
+          "brier": 0.25,
+          "coverage80": 0.875,
+          "per_unit": {
+            "percentage_points": {
+              "n": 6,
+              "mae": 0.183333,
+              "rmse": 0.227303,
+              "interval80": 0.760367
+            },
+            "thousands_persons": {
+              "n": 1,
+              "mae": 0,
+              "rmse": 0,
+              "interval80": 43.5728
+            },
+            "index_points": {
+              "n": 1,
+              "mae": 0.73,
+              "rmse": 0.73,
+              "interval80": 1.9688
+            }
+          },
+          "skill": 0
+        },
+        "hybrid": {
+          "brier": 0.188885,
+          "coverage80": 0.875,
+          "per_unit": {
+            "percentage_points": {
+              "n": 6,
+              "mae": 0.09,
+              "rmse": 0.099163,
+              "interval80": 0.760367
+            },
+            "thousands_persons": {
+              "n": 1,
+              "mae": 7,
+              "rmse": 7,
+              "interval80": 43.5728
+            },
+            "index_points": {
+              "n": 1,
+              "mae": 0.71,
+              "rmse": 0.71,
+              "interval80": 1.7688
+            }
+          },
+          "skill": 0.24446
+        }
+      }
+    },
+    "C": {
+      "n": 2,
+      "arms": {
+        "llm": {
+          "brier": 0.26525,
+          "coverage80": 1,
+          "per_unit": {
+            "percent_return": {
+              "n": 2,
+              "mae": 1.446991,
+              "rmse": 1.680527,
+              "interval80": 13.5589
+            }
+          },
+          "skill": -0.063544
+        },
+        "statistical": {
+          "brier": 0.249402,
+          "coverage80": 1,
+          "per_unit": {
+            "percent_return": {
+              "n": 2,
+              "mae": 1.295891,
+              "rmse": 1.584309,
+              "interval80": 11.78965
+            }
+          },
+          "skill": 0
+        },
+        "hybrid": {
+          "brier": 0.207025,
+          "coverage80": 1,
+          "per_unit": {
+            "percent_return": {
+              "n": 2,
+              "mae": 1.111229,
+              "rmse": 1.328786,
+              "interval80": 12.52895
+            }
+          },
+          "skill": 0.169914
+        }
+      }
+    },
+    "holiday_C": {
+      "n": 3,
+      "arms": {
+        "llm": {
+          "brier": 0.230467,
+          "coverage80": 1,
+          "per_unit": {
+            "percent_return": {
+              "n": 3,
+              "mae": 1.141044,
+              "rmse": 1.30975,
+              "interval80": 18.078467
+            }
+          },
+          "skill": 0.079906
+        },
+        "statistical": {
+          "brier": 0.250482,
+          "coverage80": 1,
+          "per_unit": {
+            "percent_return": {
+              "n": 3,
+              "mae": 1.430777,
+              "rmse": 1.535517,
+              "interval80": 15.755867
+            }
+          },
+          "skill": 0
+        },
+        "hybrid": {
+          "brier": 0.315542,
+          "coverage80": 1,
+          "per_unit": {
+            "percent_return": {
+              "n": 3,
+              "mae": 2.481944,
+              "rmse": 2.536959,
+              "interval80": 17.398767
+            }
+          },
+          "skill": -0.259739
+        }
+      }
+    },
+    "holiday_B": {
+      "n": 1,
+      "arms": {
+        "llm": {
+          "brier": 0.3364,
+          "coverage80": 1,
+          "per_unit": {
+            "percent": {
+              "n": 1,
+              "mae": 1.424981,
+              "rmse": 1.424981,
+              "interval80": 6.9
+            }
+          },
+          "skill": 0.169132
+        },
+        "statistical": {
+          "brier": 0.404878,
+          "coverage80": 1,
+          "per_unit": {
+            "percent": {
+              "n": 1,
+              "mae": 1.594781,
+              "rmse": 1.594781,
+              "interval80": 6.4084
+            }
+          },
+          "skill": 0
+        },
+        "hybrid": {
+          "brier": 0.45657,
+          "coverage80": 1,
+          "per_unit": {
+            "percent": {
+              "n": 1,
+              "mae": 2.058381,
+              "rmse": 2.058381,
+              "interval80": 7.3083
+            }
+          },
+          "skill": -0.127673
+        }
+      }
+    }
+  },
+  "cumulative": {
+    "A": {
+      "n": 63,
+      "arms": {
+        "llm": {
+          "brier": 0.19377015857142857,
+          "coverage80": 0.9682539684126984,
+          "skill": 0.181001062489624
+        },
+        "statistical": {
+          "brier": 0.23659390714285716,
+          "coverage80": 0.8571428892063492,
+          "skill": 0
+        },
+        "hybrid": {
+          "brier": 0.1950983261904762,
+          "coverage80": 0.9047619050793652,
+          "skill": 0.17538736078831318
+        }
+      }
+    },
+    "B": {
+      "n": 28,
+      "arms": {
+        "llm": {
+          "brier": 0.22328910857142859,
+          "coverage80": 0.8214286785714285,
+          "skill": 0.12070837053371608
+        },
+        "statistical": {
+          "brier": 0.2539420382142857,
+          "coverage80": 0.6071426421428571,
+          "skill": 0
+        },
+        "hybrid": {
+          "brier": 0.2392911085714286,
+          "coverage80": 0.7142858228571429,
+          "skill": 0.0576939909039168
+        }
+      }
+    },
+    "C": {
+      "n": 77,
+      "arms": {
+        "llm": {
+          "brier": 0.2443999755844156,
+          "coverage80": 0.8831169332467531,
+          "skill": 0.023110284813349424
+        },
+        "statistical": {
+          "brier": 0.25018174701298707,
+          "coverage80": 0.805194832987013,
+          "skill": 0
+        },
+        "hybrid": {
+          "brier": 0.25599094000000006,
+          "coverage80": 0.8571432961038961,
+          "skill": -0.023219891364462564
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Dec19 origin late; no strict noon cohort. Holiday records excluded from cumulative normal cohort.",
+    "Official treasury page had date but no numeric row in retrieved view. No market yields substituted.",
+    "Scores use p(change >0), so ties count as false. 80% Winkler; per-unit MAE/RMSE.",
+    "No new fitting; cumulative prior ledger not independently reaudited."
+  ]
+}
