@@ -1,0 +1,19 @@
+{
+  "record_type": "Dec26 prospective reference amendment, late origin, no distribution changes",
+  "forecast_path": "research/weekly/2026-12-26-forecast.json",
+  "original_commit": "14e1f3b75819b655da5d900e9cde1c12f792cef0",
+  "original_commit_time": "2026-12-26T12:08:42+09:00",
+  "source": "https://home.treasury.gov/?from=explinks.com",
+  "accessed_date": "2026-12-26 JST after noon; issuer Dec24 publication dated 19:48 UTC",
+  "reference_levels": {
+    "us2y": 4.85,
+    "us10y": 5.04,
+    "us30y": 5.43
+  },
+  "reference_date": "2026-12-24",
+  "target_date": "2026-12-31",
+  "scope": "holiday_supplement only; replaces scenario-only qualification prospectively for these three yields and yield_abs risk if same CMT source confirmed; not a strict Friday cohort",
+  "reason": "Retrieved missing official dated CMT after first forecast commit; all point changes, probabilities and intervals unchanged. Source availability before cutoff supported by issuer publication timestamp but access was after noon.",
+  "new_risk_qualification": "yield_abs holiday supplement, not ordinary cohort",
+  "limitations": "Do not backfill Dec19 WTI missing reference or count any Dec26 origin in strict on-time cohort."
+}
