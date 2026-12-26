@@ -1,0 +1,269 @@
+{
+  "record_type": "silent_macro_research_inputs_not_public_report",
+  "as_of": "2026-12-26T19:10:49+09:00",
+  "as_of_note": "Run start, not per-page access instant; sources retrieved on 2026-12-26 JST, no evidence of availability before the earlier noon report.",
+  "repo_head_read": "5cb5d8f012c46bac524db5f7b6badef82c23b453",
+  "prior_ci": {
+    "run": 51888502419,
+    "conclusion": "success",
+    "head": "5cb5d8f012c46bac524db5f7b6badef82c23b453"
+  },
+  "related_artifacts": {
+    "experiment": "research/experiments/2026-12-26-1910-macro-archive-diagnostic.json",
+    "experiment_blob": "4cddeabc7db554bc97d02f5536b3e4d43cc318c1",
+    "replay": "research/scripts/audit_2026_12_26_macro_diagnostic.js",
+    "replay_blob": "8498c0c2d6be845420e21cb454cb77236e7fdfea"
+  },
+  "execution": {
+    "engine": "V8",
+    "deterministic_runs": 2,
+    "seed": null,
+    "production_model_run": false,
+    "full_tests_run": false,
+    "extra_calculation_source": "function extra(rows){const rs=rows.filter(r=>r.family===\"policy\"||Math.abs(r.y)>1e-10),mean=x=>x.reduce((a,b)=>a+b,0)/x.length;const x=[49.3,49.0,50.4,50.3,50.0,50.3,49.2,49.8,50.1,49.3,49.4],dx=x.slice(1).map((v,i)=>v-x[i]);return {continuous_ties_excluded_but_binary_no_event_retained:{n:rs.length,positive:rs.filter(r=>r.event).length,brier:Object.fromEntries([\"llm\",\"statistical\",\"hybrid\"].map(a=>[a,mean(rs.map(r=>r.arms[a].brier))]))},china_manufacturing_pmi_2026_jan_nov:{levels:x,changes:dx,change_mean:mean(dx),change_sd_population:Math.sqrt(mean(dx.map(v=>(v-mean(dx))**2))),positive_changes:dx.filter(v=>v>0).length,negative_changes:dx.filter(v=>v<0).length,latest_3_month_mean:mean(x.slice(-3)),warning:\"Nov30 publication table vintage, not individually audited monthly first releases; descriptive historical signal only, no December forecast.\"}}}",
+    "extra_results": {
+      "continuous_ties_excluded_but_binary_no_event_retained": {
+        "n": 32,
+        "positive": 12,
+        "brier": {
+          "llm": 0.192,
+          "statistical": 0.25,
+          "hybrid": 0.1891890228125
+        }
+      },
+      "china_manufacturing_pmi_2026_jan_nov": {
+        "levels": [
+          49.3,
+          49,
+          50.4,
+          50.3,
+          50,
+          50.3,
+          49.2,
+          49.8,
+          50.1,
+          49.3,
+          49.4
+        ],
+        "changes": [
+          -0.29999999999999716,
+          1.3999999999999986,
+          -0.10000000000000142,
+          -0.29999999999999716,
+          0.29999999999999716,
+          -1.0999999999999943,
+          0.5999999999999943,
+          0.30000000000000426,
+          -0.8000000000000043,
+          0.10000000000000142
+        ],
+        "change_mean": 0.010000000000000142,
+        "change_sd_population": 0.6744627491566886,
+        "positive_changes": 5,
+        "negative_changes": 5,
+        "latest_3_month_mean": 49.6,
+        "warning": "Nov30 publication table vintage, not individually audited monthly first releases; descriptive historical signal only, no December forecast."
+      }
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "publication": "2026-12-23T08:30:00-05:00",
+      "period": "2026-11",
+      "unit": "percent month/month unless stated",
+      "first": {
+        "income": 0.3,
+        "nominal_pce": 0.4,
+        "real_pce": 0.3,
+        "price": 0.1,
+        "core_price": 0.2,
+        "price_yoy": 3.8,
+        "core_price_yoy": 3.4,
+        "saving_rate": 4.2
+      },
+      "prior_revised": {
+        "income": 0.8,
+        "nominal_pce": 0.2,
+        "real_pce": -0.1,
+        "price": 0.3,
+        "core_price": 0.3
+      }
+    },
+    {
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+      "publication": "2026-11-25T08:30:00-05:00",
+      "period": "2026-10",
+      "first": {
+        "income": 0.7,
+        "nominal_pce": 0.3,
+        "real_pce": 0,
+        "price": 0.3,
+        "core_price": 0.3,
+        "price_yoy": 3.8,
+        "core_price_yoy": 3.3,
+        "saving_rate": 4.1
+      },
+      "notes": "One-time Medicare premium rebate in Oct; Nov first-minus-Oct first real PCE +.3pp versus +.4pp vs revised; income -.4pp vs -.5pp; nominal +.1pp vs +.2pp. Use published rounding."
+    },
+    {
+      "url": "https://www.bea.gov/index.php/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "publication": "2026-12-23T08:30:00-05:00",
+      "period": "2026Q3",
+      "real_gdp_saar": 4.3,
+      "prior_quarter": 2.2,
+      "revision_from_second": 0,
+      "notes": "Consumer spending revised lower, investment and exports upward; aggregate unchanged."
+    },
+    {
+      "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026/",
+      "publication": "2026-11-25T08:30:00-05:00",
+      "period": "2026Q3",
+      "second": 4.3,
+      "advance_implied_from_report": 3.4
+    },
+    {
+      "url": "https://www.dol.gov/index.php/newsroom/releases/ETA?lang=zh-hans",
+      "publication": "2026-12-23",
+      "period": "week ended 2026-12-19",
+      "unit": "thousands persons",
+      "first": 181,
+      "prior_first": 181,
+      "prior_revised": 181,
+      "four_week_average": 184.5,
+      "prior_four_week_average": 187,
+      "notes": "Wednesday release due holiday; previous Dec17 statement also retrieved. Dec31 schedule not independently confirmed."
+    },
+    {
+      "url": "https://www.dallasfed.org/research/wei?d=1&s=tw",
+      "publication": "2026-12-24",
+      "period": "week ended 2026-12-19",
+      "first": 3.33,
+      "previous_revised": 2.57,
+      "previous_first_from_existing_ledger": 2.6,
+      "mean13": 3.15,
+      "notes": "Method changed Dec17; avoid splice or interpreting pre/post-method differences as pure activity changes."
+    },
+    {
+      "url": "https://www.dallasfed.org/research/wei/about",
+      "publication": "current methodology page",
+      "note": "Retail sales and tax withholding inputs deflated, annual weights refreshed; past vintages available in data file, not downloaded in this run."
+    },
+    {
+      "url": "https://www.dallasfed.org/research/pce/?mod=article_inline",
+      "publication": "2026-12-23",
+      "period": "2026-11",
+      "trimmed_mean_yoy": 2.4,
+      "trimmed_mean_six_month_annualized": 2.3,
+      "core_six_month_annualized": 3,
+      "headline_six_month_annualized": 2.5,
+      "note": "Derived from same BEA PCE inputs; not independent evidence."
+    },
+    {
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040541437",
+      "publication": "2026-12-25T08:30:00+09:00",
+      "period": "Tokyo Dec midmonth preliminary",
+      "yoy": {
+        "headline": 3.1,
+        "ex_fresh": 3.1,
+        "ex_fresh_energy": 2.6
+      },
+      "prior_in_current_table": {
+        "headline": 2.8,
+        "ex_fresh": 2.8,
+        "ex_fresh_energy": 2.5
+      },
+      "seasonally_adjusted_mom": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "notes": "First PDF page visually verified; annual December seasonal adjustment revision. Not nationwide."
+    },
+    {
+      "url": "https://www.stat.go.jp/info/mail/pdf/20261127_no1921.pdf",
+      "publication": "2026-11-27",
+      "period": "Tokyo November preliminary",
+      "yoy": {
+        "headline": 2.8,
+        "ex_fresh": 2.9,
+        "ex_fresh_energy": 2.5
+      },
+      "notes": "Official original same-day bulletin first PDF page visually verified. Dec vs November first core +.2pp, vs revised +.3pp."
+    },
+    {
+      "url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+      "publication": "2026-11-30T09:30:00+08:00",
+      "period": "China November PMI",
+      "manufacturing": 49.4,
+      "production": 50.5,
+      "orders": 49.4,
+      "employment": 48.3,
+      "new_export_orders": 48.9,
+      "nonmanufacturing": 49.7,
+      "composite": 50,
+      "prior_gap": 0.4,
+      "current_gap": 1.1,
+      "notes": "Nov English page posted Dec1, Chinese original date governs."
+    },
+    {
+      "url": "https://www.stats.gov.cn/sj/zxfb/202610/t20261031_1965718.html",
+      "publication": "2026-10-31T09:30:00+08:00",
+      "period": "China October PMI",
+      "manufacturing": 49.3,
+      "production": 49.8,
+      "orders": 49.4
+    },
+    {
+      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+      "publication": "2025-12-26",
+      "scheduled": "2026-12-31 09:30 CST",
+      "target": "December China PMI"
+    },
+    {
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "publication": "calendar available as of access",
+      "scheduled": [
+        "2027-01-05 10:00 ET manufacturing PMI",
+        "2027-01-07 10:00 ET services PMI"
+      ],
+      "notes": "New Year adjusted dates; Jan4 not correct."
+    },
+    {
+      "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm",
+      "publication": "last modified 2026-11-09",
+      "scheduled": [
+        "2027-01-05 10:00 ET JOLTS Nov",
+        "2027-01-08 08:30 ET December employment"
+      ],
+      "notes": "Both within two-week horizon ending Jan9 JST; no predictions in this run."
+    },
+    {
+      "url": "https://fred.stlouisfed.org/graph/?graph_id=1086131",
+      "observation_date": "2026-12-24",
+      "value": 28003.51,
+      "series": "NASDAQ100",
+      "publisher_update": "2026-12-24 22:38 CST",
+      "note": "Available now, timestamp not proof of earliest availability."
+    },
+    {
+      "url": "https://fred.stlouisfed.org/data/SP500",
+      "observation_date": "2026-12-23",
+      "value": 7378.44,
+      "series": "SP500",
+      "note": "Stale Dec23 endpoint; not substituted for Dec24; morning alternate-source observation not reverified."
+    }
+  ],
+  "interpretation": [
+    "US real spending growth and flat low claims contradict broad imminent slowdown despite weaker sentiment; December PCE headline slowed but core annual rate rose, trimmed mean softer. No causal attribution; one-time income rebate distorts month comparison.",
+    "Tokyo ex-fresh inflation accelerated even against first vintage; national December CPI not due until Jan22. Different geography and price concepts prohibit pooling with US core PCE.",
+    "NBS production-orders gap 1.1 points versus 0.4; orders below 50 and employment weakening temper manufacturing rebound narrative. PMI descriptive history short and same-vintage, no fitted forecast.",
+    "Archive diagnostic 37 A rows: direction positive 12/37, 6 zero including one binary no-hike. Pooled base-rate sensitivity retrospective only; claims subset n=5, one rise, both LLM and hybrid worse than neutral and no-change point baseline; useful counterevidence to general macro skill. Pure/Hybrid equal-week Brier difference effectively zero. Do not select model winner.",
+    "No new official forecast, settlement, model promotion, parameter change or historical rewrite. Current morning artifacts predate this research task and were not modified."
+  ],
+  "limitations": [
+    "Exact per-source access timestamps not instrumented; only access date and run start; not noon-available proof.",
+    "BOJ fresh speech/minutes query did not yield matching official release; no new central bank action claimed. DOL/WEI next release holiday schedule provisional. Other market sources not exhaustively audited.",
+    "Five heterogeneous weekly records only; existing experiment's nonzero sensitivity inadvertently includes removal of a valid binary no-hike outcome; use extra continuous-ties-only sensitivity above for this distinction. No full repo tests or new CI checked."
+  ]
+}
