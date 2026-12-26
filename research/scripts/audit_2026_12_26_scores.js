@@ -1,0 +1,15 @@
+// Recompute Dec26 frozen Dec19 row scores and verify group aggregates. No network.
+const fs=require('fs'),assert=require('assert');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const f=read('research/weekly/2026-12-19-forecast.json'),v=read('research/weekly/2026-12-26-verification-correction01.json'),prior=read('research/weekly/2026-12-19-verification.json');
+const arms=['llm','statistical','hybrid'],mean=a=>a.reduce((x,y)=>x+y,0)/a.length,round=x=>Math.round(x*1e6)/1e6,eq=(a,b)=>assert(Math.abs(a-b)<1.1e-6,`${a} != ${b}`);
+const frozen={...f.market_forecasts,...f.macro_forecasts,...f.holiday_supplement.market_forecasts,...f.holiday_supplement.risk_forecasts,...f.unscoreable_scenario_only.market_forecasts,...f.unscoreable_scenario_only.risk_forecasts};
+assert(v.rows.length===Object.keys(frozen).length);assert(new Set(v.rows.map(x=>x.id)).size===v.rows.length);
+const map=Object.fromEntries(v.rows.map(x=>[x.id,x]));
+for(const row of v.rows){const t=frozen[row.id];assert.deepStrictEqual(t.arms,row.forecasts);if(!row.scores)continue;
+let y;if(t.group==='A')y=row.observed-t.reference_level;else if(t.group==='C')y=t.unit==='basis_points'?(row.observed-t.reference_level)*100:(row.observed/t.reference_level-1)*100;else if(row.id==='sp_abs')y=Math.abs(map.sp500.actual_change);else if(row.id==='yield_abs')y=Math.abs(map.us10y.actual_change);else if(row.id==='breadth')y=['sp500','nasdaq100','stoxx600','nikkei225','kospi','csi300'].filter(id=>map[id].actual_change<=-1.5).length;else throw Error(row.id);
+y=round(y);eq(y,row.actual_change);const event=Number(t.group==='B'?(row.id==='sp_abs'?y>2:row.id==='yield_abs'?y>15:y>=3):y>0);eq(event,row.event);
+for(const a of arms){const p=t.arms[a],e=y-p.point_change,[lo,hi]=p.interval_80,q=p.event_probability??p.prob_positive,s=row.scores[a];eq(round((q-event)**2),s.brier);eq(round(e),s.error);eq(round(Math.abs(e)),s.ae);eq(round(e*e),s.se);eq(Number(y>=lo-1e-8&&y<=hi+1e-8),s.coverage80);eq(round(hi-lo+10*Math.max(lo-y,y-hi,0)),s.interval80);}}
+for(const [g,z] of Object.entries(v.summary)){const rs=v.rows.filter(r=>r.cohort===g&&r.status==='scored');eq(rs.length,z.n);for(const a of arms){const q=rs.map(r=>r.scores[a]),b=z.arms[a];eq(round(mean(q.map(r=>r.brier))),b.brier);eq(round(mean(q.map(r=>r.coverage80))),b.coverage80);eq(round(1-b.brier/z.arms.statistical.brier),b.skill);for(const [unit,s] of Object.entries(b.per_unit)){const xs=rs.filter(r=>r.unit===unit).map(r=>r.scores[a]);eq(xs.length,s.n);eq(round(mean(xs.map(r=>r.ae))),s.mae);eq(round(Math.sqrt(mean(xs.map(r=>r.se)))),s.rmse);eq(round(mean(xs.map(r=>r.interval80))),s.interval80);}}}
+for(const g of ['A','B','C']){const x=prior.cumulative[g],s=v.summary[g],z=v.cumulative[g];eq(x.n+(s?.n||0),z.n);for(const a of arms){eq((x.n*x.arms[a].brier+(s?.n||0)*(s?.arms[a]?.brier||0))/z.n,z.arms[a].brier);eq(1-z.arms[a].brier/z.arms.statistical.brier,z.arms[a].skill);}}
+console.log('Dec26 audit: row and group metrics recomputed; source authentication not asserted.');
