@@ -1,0 +1,2150 @@
+{
+  "record_type": "isolated_macro_archive_diagnostic_not_official_verification",
+  "as_of": "2026-12-26T19:10:49+09:00",
+  "repository_read_head": "5cb5d8f012c46bac524db5f7b6badef82c23b453",
+  "prior_ci": {
+    "run": 51888502419,
+    "conclusion": "success"
+  },
+  "sources": [
+    {
+      "path": "research/weekly/2026-11-28-verification.json",
+      "sha": "0c561713404f34ab5c12158bafe7f84743df12e9"
+    },
+    {
+      "path": "research/weekly/2026-12-05-verification-correction01.json",
+      "sha": "4d7ac0f86db2abded1220850eaff3722c52c4105"
+    },
+    {
+      "path": "research/weekly/2026-12-12-verification.json",
+      "sha": "746145a12426cdfe0ba6826ce65c8dd4e40bd715"
+    },
+    {
+      "path": "research/weekly/2026-12-19-verification.json",
+      "sha": "4a772d3e391927dd94df618a440105f5ffd5f799"
+    },
+    {
+      "path": "research/weekly/2026-12-26-verification-correction01.json",
+      "sha": "f7d26a5d3653d89eca497d96540384e69a16faff"
+    }
+  ],
+  "execution": {
+    "engine": "V8",
+    "deterministic_runs": 2,
+    "exact_repeat": true,
+    "assertions": "passed",
+    "seed": null,
+    "production_model_run": false
+  },
+  "script": "research/scripts/audit_2026_12_26_macro_diagnostic.js",
+  "results": {
+    "rows": [
+      {
+        "week": "2026-11-28",
+        "id": "us_pce_headline_mom_oct",
+        "unit": "percentage_points_mom",
+        "y": -0.2,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.33,
+            "point": -0.18,
+            "brier": 0.10890000000000001,
+            "err": -0.020000000000000018,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -0.2,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.2299,
+            "point": -0.17,
+            "brier": 0.05285401,
+            "err": -0.03,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-11-28",
+        "id": "us_pce_core_mom_oct",
+        "unit": "percentage_points_mom",
+        "y": 0,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.57,
+            "point": 0.05,
+            "brier": 0.32489999999999997,
+            "err": -0.05,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": 0,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.5793,
+            "point": 0.04,
+            "brier": 0.33558849,
+            "err": -0.04,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-11-28",
+        "id": "us_personal_income_mom_oct",
+        "unit": "percentage_points_mom",
+        "y": 0.5,
+        "event": 1,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.57,
+            "point": 0.07,
+            "brier": 0.18490000000000004,
+            "err": 0.43,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": 0.5,
+            "coverage80": 0
+          },
+          "hybrid": {
+            "p": 0.5455,
+            "point": 0.04,
+            "brier": 0.20657025,
+            "err": 0.46,
+            "coverage80": 0
+          }
+        }
+      },
+      {
+        "week": "2026-11-28",
+        "id": "us_nominal_pce_mom_oct",
+        "unit": "percentage_points_mom",
+        "y": -0.2,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.42,
+            "point": -0.08,
+            "brier": 0.17639999999999997,
+            "err": -0.12000000000000001,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -0.2,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.3917,
+            "point": -0.11,
+            "brier": 0.15342888999999998,
+            "err": -0.09000000000000001,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-11-28",
+        "id": "us_real_pce_mom_oct",
+        "unit": "percentage_points_mom",
+        "y": 0,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.56,
+            "point": 0.06,
+            "brier": 0.31360000000000005,
+            "err": -0.06,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": 0,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.5519,
+            "point": 0.03,
+            "brier": 0.30459360999999996,
+            "err": -0.03,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-11-28",
+        "id": "us_gdp_q3_second",
+        "unit": "percentage_points_saar_revision",
+        "y": 0.9,
+        "event": 1,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.42,
+            "point": -0.05,
+            "brier": 0.3364000000000001,
+            "err": 0.9500000000000001,
+            "coverage80": 0
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": 0.9,
+            "coverage80": 0
+          },
+          "hybrid": {
+            "p": 0.3949,
+            "point": -0.08,
+            "brier": 0.36614600999999997,
+            "err": 0.98,
+            "coverage80": 0
+          }
+        }
+      },
+      {
+        "week": "2026-11-28",
+        "id": "us_claims_week_nov21",
+        "unit": "thousands_persons",
+        "y": -14,
+        "event": 0,
+        "family": "claims",
+        "arms": {
+          "llm": {
+            "p": 0.63,
+            "point": 8,
+            "brier": 0.39690000000000003,
+            "err": -22,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -14,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.593,
+            "point": 4,
+            "brier": 0.351649,
+            "err": -18,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-05",
+        "id": "ism_mfg_dec01",
+        "unit": "index_points",
+        "y": -0.10000000000000142,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.4,
+            "point": -0.5,
+            "brier": 0.16000000000000003,
+            "err": 0.3999999999999986,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -0.10000000000000142,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.4013,
+            "point": -0.4,
+            "brier": 0.16104169,
+            "err": 0.2999999999999986,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-05",
+        "id": "ism_services_dec03",
+        "unit": "index_points",
+        "y": 1.2999999999999972,
+        "event": 1,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.44,
+            "point": -0.3,
+            "brier": 0.31360000000000005,
+            "err": 1.5999999999999972,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": 1.2999999999999972,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.4503,
+            "point": -0.2,
+            "brier": 0.30217009000000006,
+            "err": 1.4999999999999971,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-05",
+        "id": "jolts_oct_dec01",
+        "unit": "thousands_openings",
+        "y": 216,
+        "event": 1,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.44,
+            "point": -73,
+            "brier": 0.31360000000000005,
+            "err": 289,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": 216,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.4511,
+            "point": -43,
+            "brier": 0.3012912099999999,
+            "err": 259,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-05",
+        "id": "payroll_nov_dec04",
+        "unit": "thousands_persons",
+        "y": -171,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.29,
+            "point": -65,
+            "brier": 0.0841,
+            "err": -106,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -171,
+            "coverage80": 0
+          },
+          "hybrid": {
+            "p": 0.3085,
+            "point": -55,
+            "brier": 0.09517225,
+            "err": -116,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-05",
+        "id": "unemployment_nov_dec04",
+        "unit": "percentage_points",
+        "y": -0.09999999999999964,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.6,
+            "point": 0.1,
+            "brier": 0.36,
+            "err": -0.19999999999999965,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -0.09999999999999964,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.6368,
+            "point": 0.07,
+            "brier": 0.40551424,
+            "err": -0.16999999999999965,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-05",
+        "id": "claims_dec03",
+        "unit": "thousands_persons",
+        "y": -8,
+        "event": 0,
+        "family": "claims",
+        "arms": {
+          "llm": {
+            "p": 0.64,
+            "point": 11,
+            "brier": 0.4096,
+            "err": -19,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -8,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.681,
+            "point": 8,
+            "brier": 0.4637610000000001,
+            "err": -16,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-05",
+        "id": "wei_dec03",
+        "unit": "index_points",
+        "y": 0.3900000000000001,
+        "event": 1,
+        "family": "WEI",
+        "arms": {
+          "llm": {
+            "p": 0.44,
+            "point": -0.08,
+            "brier": 0.31360000000000005,
+            "err": 0.47000000000000014,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": 0.3900000000000001,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.4541,
+            "point": -0.06,
+            "brier": 0.29800681000000007,
+            "err": 0.4500000000000001,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-12",
+        "id": "cpi_mom_dec10",
+        "unit": "percentage_points",
+        "y": -0.5,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.36,
+            "point": -0.12,
+            "brier": 0.1296,
+            "err": -0.38,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -0.5,
+            "coverage80": 0
+          },
+          "hybrid": {
+            "p": 0.3605,
+            "point": -0.1,
+            "brier": 0.12996025,
+            "err": -0.4,
+            "coverage80": 0
+          }
+        }
+      },
+      {
+        "week": "2026-12-12",
+        "id": "core_cpi_mom_dec10",
+        "unit": "percentage_points",
+        "y": -0.09999999999999998,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.45,
+            "point": 0,
+            "brier": 0.2025,
+            "err": -0.09999999999999998,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -0.09999999999999998,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.5398,
+            "point": 0.02,
+            "brier": 0.29138403999999996,
+            "err": -0.11999999999999998,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-12",
+        "id": "claims_dec10",
+        "unit": "thousands_persons",
+        "y": 12,
+        "event": 1,
+        "family": "claims",
+        "arms": {
+          "llm": {
+            "p": 0.62,
+            "point": 9,
+            "brier": 0.1444,
+            "err": 3,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": 12,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.6597,
+            "point": 7,
+            "brier": 0.11580409000000003,
+            "err": 5,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-12",
+        "id": "wei_dec10",
+        "unit": "index_points",
+        "y": -0.6200000000000001,
+        "event": 0,
+        "family": "WEI",
+        "arms": {
+          "llm": {
+            "p": 0.38,
+            "point": -0.2,
+            "brier": 0.1444,
+            "err": -0.4200000000000001,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -0.6200000000000001,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.3865,
+            "point": -0.15,
+            "brier": 0.14938225,
+            "err": -0.4700000000000001,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-12",
+        "id": "fed_hike_dec09",
+        "unit": "binary_0or1",
+        "y": 1,
+        "event": 1,
+        "family": "policy",
+        "arms": {
+          "llm": {
+            "p": 0.72,
+            "point": 0.72,
+            "brier": 0.07840000000000001,
+            "err": 0.28,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0.5,
+            "brier": 0.25,
+            "err": 0.5,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.65,
+            "point": 0.65,
+            "brier": 0.12249999999999998,
+            "err": 0.35,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-19",
+        "id": "ppi_mom_dec15",
+        "unit": "percentage_points",
+        "y": -0.4,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.35,
+            "point": -0.25,
+            "brier": 0.12249999999999998,
+            "err": -0.15000000000000002,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -0.4,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.3821,
+            "point": -0.18,
+            "brier": 0.14600041,
+            "err": -0.22000000000000003,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-19",
+        "id": "ppi_yoy_dec15",
+        "unit": "percentage_points",
+        "y": -0.8,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.4,
+            "point": -0.3,
+            "brier": 0.16000000000000003,
+            "err": -0.5,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -0.8,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.3792,
+            "point": -0.2,
+            "brier": 0.14379264,
+            "err": -0.6000000000000001,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-19",
+        "id": "imports_dec17",
+        "unit": "percentage_points",
+        "y": -0.3,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.25,
+            "point": -0.85,
+            "brier": 0.0625,
+            "err": 0.55,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -0.3,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.1587,
+            "point": -0.8,
+            "brier": 0.025185690000000004,
+            "err": 0.5,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-19",
+        "id": "exports_dec17",
+        "unit": "percentage_points",
+        "y": -1.8,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.3,
+            "point": -0.65,
+            "brier": 0.09,
+            "err": -1.15,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -1.8,
+            "coverage80": 0
+          },
+          "hybrid": {
+            "p": 0.2525,
+            "point": -0.6,
+            "brier": 0.06375625,
+            "err": -1.2000000000000002,
+            "coverage80": 0
+          }
+        }
+      },
+      {
+        "week": "2026-12-19",
+        "id": "uk_cpi_yoy_dec16",
+        "unit": "percentage_points",
+        "y": 0,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.6,
+            "point": 0.1,
+            "brier": 0.36,
+            "err": -0.1,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": 0,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.5793,
+            "point": 0.05,
+            "brier": 0.33558849,
+            "err": -0.05,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-19",
+        "id": "uk_cpi_mom_dec16",
+        "unit": "percentage_points",
+        "y": -0.8,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.35,
+            "point": -0.2,
+            "brier": 0.12249999999999998,
+            "err": -0.6000000000000001,
+            "coverage80": 0
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -0.8,
+            "coverage80": 0
+          },
+          "hybrid": {
+            "p": 0.2743,
+            "point": -0.18,
+            "brier": 0.07524049,
+            "err": -0.6200000000000001,
+            "coverage80": 0
+          }
+        }
+      },
+      {
+        "week": "2026-12-19",
+        "id": "claims_dec17",
+        "unit": "thousands_persons",
+        "y": -12,
+        "event": 0,
+        "family": "claims",
+        "arms": {
+          "llm": {
+            "p": 0.53,
+            "point": 2,
+            "brier": 0.28090000000000004,
+            "err": -14,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -12,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.5468,
+            "point": 2,
+            "brier": 0.29899023999999996,
+            "err": -14,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-19",
+        "id": "boj_hike_dec18",
+        "unit": "binary_0or1",
+        "y": 1,
+        "event": 1,
+        "family": "policy",
+        "arms": {
+          "llm": {
+            "p": 0.94,
+            "point": 0.94,
+            "brier": 0.0036000000000000064,
+            "err": 0.06000000000000005,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0.5,
+            "brier": 0.25,
+            "err": 0.5,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.9,
+            "point": 0.9,
+            "brier": 0.009999999999999995,
+            "err": 0.09999999999999998,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-19",
+        "id": "ecb_hike_dec17",
+        "unit": "binary_0or1",
+        "y": 1,
+        "event": 1,
+        "family": "policy",
+        "arms": {
+          "llm": {
+            "p": 0.9,
+            "point": 0.9,
+            "brier": 0.009999999999999995,
+            "err": 0.09999999999999998,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0.5,
+            "brier": 0.25,
+            "err": 0.5,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.85,
+            "point": 0.85,
+            "brier": 0.022500000000000006,
+            "err": 0.15000000000000002,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-19",
+        "id": "boe_hike_dec17",
+        "unit": "binary_0or1",
+        "y": 0,
+        "event": 0,
+        "family": "policy",
+        "arms": {
+          "llm": {
+            "p": 0.67,
+            "point": 0.67,
+            "brier": 0.4489000000000001,
+            "err": -0.67,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0.5,
+            "brier": 0.25,
+            "err": -0.5,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.65,
+            "point": 0.65,
+            "brier": 0.42250000000000004,
+            "err": -0.65,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-26",
+        "id": "pce_price_mom_dec23",
+        "unit": "percentage_points",
+        "y": -0.2,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.3,
+            "point": -0.2,
+            "brier": 0.09,
+            "err": 0,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -0.2,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.2433,
+            "point": -0.16,
+            "brier": 0.05919488999999999,
+            "err": -0.04000000000000001,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-26",
+        "id": "core_pce_mom_dec23",
+        "unit": "percentage_points",
+        "y": -0.1,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.42,
+            "point": -0.05,
+            "brier": 0.17639999999999997,
+            "err": -0.05,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -0.1,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.4404,
+            "point": -0.03,
+            "brier": 0.19395216,
+            "err": -0.07,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-26",
+        "id": "income_dec23",
+        "unit": "percentage_points",
+        "y": -0.4,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.28,
+            "point": -0.35,
+            "brier": 0.07840000000000001,
+            "err": -0.050000000000000044,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": -0.4,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.1957,
+            "point": -0.3,
+            "brier": 0.038298490000000004,
+            "err": -0.10000000000000003,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-26",
+        "id": "nominal_pce_dec23",
+        "unit": "percentage_points",
+        "y": 0.1,
+        "event": 1,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.49,
+            "point": 0,
+            "brier": 0.2601,
+            "err": 0.1,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": 0.1,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.4801,
+            "point": -0.02,
+            "brier": 0.27029601000000003,
+            "err": 0.12000000000000001,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-26",
+        "id": "real_pce_dec23",
+        "unit": "percentage_points",
+        "y": 0.3,
+        "event": 1,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.6,
+            "point": 0.15,
+            "brier": 0.16000000000000003,
+            "err": 0.15,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": 0.3,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.7123,
+            "point": 0.14,
+            "brier": 0.08277128999999997,
+            "err": 0.15999999999999998,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-26",
+        "id": "gdp_third_dec23",
+        "unit": "percentage_points",
+        "y": 0,
+        "event": 0,
+        "family": "other_macro",
+        "arms": {
+          "llm": {
+            "p": 0.45,
+            "point": -0.05,
+            "brier": 0.2025,
+            "err": 0.05,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": 0,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.4432,
+            "point": -0.05,
+            "brier": 0.19642623999999997,
+            "err": 0.05,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-26",
+        "id": "claims_dec24",
+        "unit": "thousands_persons",
+        "y": 0,
+        "event": 0,
+        "family": "claims",
+        "arms": {
+          "llm": {
+            "p": 0.64,
+            "point": 9,
+            "brier": 0.4096,
+            "err": -9,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": 0,
+            "coverage80": 1
+          },
+          "hybrid": {
+            "p": 0.6597,
+            "point": 7,
+            "brier": 0.43520408999999993,
+            "err": -7,
+            "coverage80": 1
+          }
+        }
+      },
+      {
+        "week": "2026-12-26",
+        "id": "wei_dec24",
+        "unit": "index_points",
+        "y": 0.73,
+        "event": 1,
+        "family": "WEI",
+        "arms": {
+          "llm": {
+            "p": 0.53,
+            "point": 0.05,
+            "brier": 0.22089999999999999,
+            "err": 0.6799999999999999,
+            "coverage80": 1
+          },
+          "statistical": {
+            "p": 0.5,
+            "point": 0,
+            "brier": 0.25,
+            "err": 0.73,
+            "coverage80": 0
+          },
+          "hybrid": {
+            "p": 0.5153,
+            "point": 0.02,
+            "brier": 0.23493409,
+            "err": 0.71,
+            "coverage80": 0
+          }
+        }
+      }
+    ],
+    "all": {
+      "n": 37,
+      "positive": 12,
+      "ties": 6,
+      "arms": {
+        "llm": {
+          "mean_p": 0.49405405405405406,
+          "brier": 0.20958378378378378,
+          "coverage80": 0.9459459459459459,
+          "per_unit": {
+            "percentage_points_mom": {
+              "n": 5,
+              "mae": 0.13599999999999998,
+              "bias_actual_minus_forecast": 0.036
+            },
+            "percentage_points_saar_revision": {
+              "n": 1,
+              "mae": 0.9500000000000001,
+              "bias_actual_minus_forecast": 0.9500000000000001
+            },
+            "thousands_persons": {
+              "n": 6,
+              "mae": 28.833333333333332,
+              "bias_actual_minus_forecast": -27.833333333333332
+            },
+            "index_points": {
+              "n": 5,
+              "mae": 0.7139999999999992,
+              "bias_actual_minus_forecast": 0.5459999999999992
+            },
+            "thousands_openings": {
+              "n": 1,
+              "mae": 289,
+              "bias_actual_minus_forecast": 289
+            },
+            "percentage_points": {
+              "n": 15,
+              "mae": 0.27533333333333326,
+              "bias_actual_minus_forecast": -0.16199999999999998
+            },
+            "binary_0or1": {
+              "n": 4,
+              "mae": 0.2775,
+              "bias_actual_minus_forecast": -0.057499999999999996
+            }
+          }
+        },
+        "statistical": {
+          "mean_p": 0.5,
+          "brier": 0.25,
+          "coverage80": 0.8108108108108109,
+          "per_unit": {
+            "percentage_points_mom": {
+              "n": 5,
+              "mae": 0.18,
+              "bias_actual_minus_forecast": 0.019999999999999997
+            },
+            "percentage_points_saar_revision": {
+              "n": 1,
+              "mae": 0.9,
+              "bias_actual_minus_forecast": 0.9
+            },
+            "thousands_persons": {
+              "n": 6,
+              "mae": 36.166666666666664,
+              "bias_actual_minus_forecast": -32.166666666666664
+            },
+            "index_points": {
+              "n": 5,
+              "mae": 0.6279999999999998,
+              "bias_actual_minus_forecast": 0.33999999999999914
+            },
+            "thousands_openings": {
+              "n": 1,
+              "mae": 216,
+              "bias_actual_minus_forecast": 216
+            },
+            "percentage_points": {
+              "n": 15,
+              "mae": 0.3933333333333333,
+              "bias_actual_minus_forecast": -0.34
+            },
+            "binary_0or1": {
+              "n": 4,
+              "mae": 0.5,
+              "bias_actual_minus_forecast": 0.25
+            }
+          }
+        },
+        "hybrid": {
+          "mean_p": 0.48455945945945944,
+          "brier": 0.20706620675675677,
+          "coverage80": 0.8378378378378378,
+          "per_unit": {
+            "percentage_points_mom": {
+              "n": 5,
+              "mae": 0.13,
+              "bias_actual_minus_forecast": 0.054000000000000006
+            },
+            "percentage_points_saar_revision": {
+              "n": 1,
+              "mae": 0.98,
+              "bias_actual_minus_forecast": 0.98
+            },
+            "thousands_persons": {
+              "n": 6,
+              "mae": 29.333333333333332,
+              "bias_actual_minus_forecast": -27.666666666666668
+            },
+            "index_points": {
+              "n": 5,
+              "mae": 0.6859999999999993,
+              "bias_actual_minus_forecast": 0.49799999999999917
+            },
+            "thousands_openings": {
+              "n": 1,
+              "mae": 259,
+              "bias_actual_minus_forecast": 259
+            },
+            "percentage_points": {
+              "n": 15,
+              "mae": 0.2946666666666667,
+              "bias_actual_minus_forecast": -0.184
+            },
+            "binary_0or1": {
+              "n": 4,
+              "mae": 0.3125,
+              "bias_actual_minus_forecast": -0.012500000000000011
+            }
+          }
+        }
+      }
+    },
+    "nonzero_sensitivity": {
+      "n": 31,
+      "positive": 12,
+      "ties": 0,
+      "arms": {
+        "llm": {
+          "mean_p": 0.47709677419354835,
+          "brier": 0.18371290322580644,
+          "coverage80": 0.9354838709677419,
+          "per_unit": {
+            "percentage_points_mom": {
+              "n": 3,
+              "mae": 0.19000000000000003,
+              "bias_actual_minus_forecast": 0.09666666666666666
+            },
+            "percentage_points_saar_revision": {
+              "n": 1,
+              "mae": 0.9500000000000001,
+              "bias_actual_minus_forecast": 0.9500000000000001
+            },
+            "thousands_persons": {
+              "n": 5,
+              "mae": 32.8,
+              "bias_actual_minus_forecast": -31.6
+            },
+            "index_points": {
+              "n": 5,
+              "mae": 0.7139999999999992,
+              "bias_actual_minus_forecast": 0.5459999999999992
+            },
+            "thousands_openings": {
+              "n": 1,
+              "mae": 289,
+              "bias_actual_minus_forecast": 289
+            },
+            "percentage_points": {
+              "n": 13,
+              "mae": 0.3061538461538461,
+              "bias_actual_minus_forecast": -0.183076923076923
+            },
+            "binary_0or1": {
+              "n": 3,
+              "mae": 0.1466666666666667,
+              "bias_actual_minus_forecast": 0.1466666666666667
+            }
+          }
+        },
+        "statistical": {
+          "mean_p": 0.5,
+          "brier": 0.25,
+          "coverage80": 0.7741935483870968,
+          "per_unit": {
+            "percentage_points_mom": {
+              "n": 3,
+              "mae": 0.3,
+              "bias_actual_minus_forecast": 0.033333333333333326
+            },
+            "percentage_points_saar_revision": {
+              "n": 1,
+              "mae": 0.9,
+              "bias_actual_minus_forecast": 0.9
+            },
+            "thousands_persons": {
+              "n": 5,
+              "mae": 43.4,
+              "bias_actual_minus_forecast": -38.6
+            },
+            "index_points": {
+              "n": 5,
+              "mae": 0.6279999999999998,
+              "bias_actual_minus_forecast": 0.33999999999999914
+            },
+            "thousands_openings": {
+              "n": 1,
+              "mae": 216,
+              "bias_actual_minus_forecast": 216
+            },
+            "percentage_points": {
+              "n": 13,
+              "mae": 0.4538461538461538,
+              "bias_actual_minus_forecast": -0.39230769230769236
+            },
+            "binary_0or1": {
+              "n": 3,
+              "mae": 0.5,
+              "bias_actual_minus_forecast": 0.5
+            }
+          }
+        },
+        "hybrid": {
+          "mean_p": 0.4666225806451613,
+          "brier": 0.1816628622580645,
+          "coverage80": 0.8064516129032258,
+          "per_unit": {
+            "percentage_points_mom": {
+              "n": 3,
+              "mae": 0.19333333333333333,
+              "bias_actual_minus_forecast": 0.11333333333333334
+            },
+            "percentage_points_saar_revision": {
+              "n": 1,
+              "mae": 0.98,
+              "bias_actual_minus_forecast": 0.98
+            },
+            "thousands_persons": {
+              "n": 5,
+              "mae": 33.8,
+              "bias_actual_minus_forecast": -31.8
+            },
+            "index_points": {
+              "n": 5,
+              "mae": 0.6859999999999993,
+              "bias_actual_minus_forecast": 0.49799999999999917
+            },
+            "thousands_openings": {
+              "n": 1,
+              "mae": 259,
+              "bias_actual_minus_forecast": 259
+            },
+            "percentage_points": {
+              "n": 13,
+              "mae": 0.3323076923076923,
+              "bias_actual_minus_forecast": -0.21230769230769228
+            },
+            "binary_0or1": {
+              "n": 3,
+              "mae": 0.19999999999999998,
+              "bias_actual_minus_forecast": 0.19999999999999998
+            }
+          }
+        }
+      }
+    },
+    "by_family": {
+      "other_macro": {
+        "n": 25,
+        "positive": 6,
+        "ties": 4,
+        "arms": {
+          "llm": {
+            "mean_p": 0.4256,
+            "brier": 0.19573600000000002,
+            "coverage80": 0.92,
+            "per_unit": {
+              "percentage_points_mom": {
+                "n": 5,
+                "mae": 0.13599999999999998,
+                "bias_actual_minus_forecast": 0.036
+              },
+              "percentage_points_saar_revision": {
+                "n": 1,
+                "mae": 0.9500000000000001,
+                "bias_actual_minus_forecast": 0.9500000000000001
+              },
+              "index_points": {
+                "n": 2,
+                "mae": 0.9999999999999979,
+                "bias_actual_minus_forecast": 0.9999999999999979
+              },
+              "thousands_openings": {
+                "n": 1,
+                "mae": 289,
+                "bias_actual_minus_forecast": 289
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 106,
+                "bias_actual_minus_forecast": -106
+              },
+              "percentage_points": {
+                "n": 15,
+                "mae": 0.27533333333333326,
+                "bias_actual_minus_forecast": -0.16199999999999998
+              }
+            }
+          },
+          "statistical": {
+            "mean_p": 0.5,
+            "brier": 0.25,
+            "coverage80": 0.76,
+            "per_unit": {
+              "percentage_points_mom": {
+                "n": 5,
+                "mae": 0.18,
+                "bias_actual_minus_forecast": 0.019999999999999997
+              },
+              "percentage_points_saar_revision": {
+                "n": 1,
+                "mae": 0.9,
+                "bias_actual_minus_forecast": 0.9
+              },
+              "index_points": {
+                "n": 2,
+                "mae": 0.6999999999999993,
+                "bias_actual_minus_forecast": 0.5999999999999979
+              },
+              "thousands_openings": {
+                "n": 1,
+                "mae": 216,
+                "bias_actual_minus_forecast": 216
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 171,
+                "bias_actual_minus_forecast": -171
+              },
+              "percentage_points": {
+                "n": 15,
+                "mae": 0.3933333333333333,
+                "bias_actual_minus_forecast": -0.34
+              }
+            }
+          },
+          "hybrid": {
+            "mean_p": 0.415304,
+            "brier": 0.18944872320000003,
+            "coverage80": 0.8,
+            "per_unit": {
+              "percentage_points_mom": {
+                "n": 5,
+                "mae": 0.13,
+                "bias_actual_minus_forecast": 0.054000000000000006
+              },
+              "percentage_points_saar_revision": {
+                "n": 1,
+                "mae": 0.98,
+                "bias_actual_minus_forecast": 0.98
+              },
+              "index_points": {
+                "n": 2,
+                "mae": 0.8999999999999979,
+                "bias_actual_minus_forecast": 0.8999999999999979
+              },
+              "thousands_openings": {
+                "n": 1,
+                "mae": 259,
+                "bias_actual_minus_forecast": 259
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 116,
+                "bias_actual_minus_forecast": -116
+              },
+              "percentage_points": {
+                "n": 15,
+                "mae": 0.2946666666666667,
+                "bias_actual_minus_forecast": -0.184
+              }
+            }
+          }
+        }
+      },
+      "claims": {
+        "n": 5,
+        "positive": 1,
+        "ties": 1,
+        "arms": {
+          "llm": {
+            "mean_p": 0.612,
+            "brier": 0.32828,
+            "coverage80": 1,
+            "per_unit": {
+              "thousands_persons": {
+                "n": 5,
+                "mae": 13.4,
+                "bias_actual_minus_forecast": -12.2
+              }
+            }
+          },
+          "statistical": {
+            "mean_p": 0.5,
+            "brier": 0.25,
+            "coverage80": 1,
+            "per_unit": {
+              "thousands_persons": {
+                "n": 5,
+                "mae": 9.2,
+                "bias_actual_minus_forecast": -4.4
+              }
+            }
+          },
+          "hybrid": {
+            "mean_p": 0.62804,
+            "brier": 0.333081684,
+            "coverage80": 1,
+            "per_unit": {
+              "thousands_persons": {
+                "n": 5,
+                "mae": 12,
+                "bias_actual_minus_forecast": -10
+              }
+            }
+          }
+        }
+      },
+      "WEI": {
+        "n": 3,
+        "positive": 2,
+        "ties": 0,
+        "arms": {
+          "llm": {
+            "mean_p": 0.45,
+            "brier": 0.22630000000000003,
+            "coverage80": 1,
+            "per_unit": {
+              "index_points": {
+                "n": 3,
+                "mae": 0.5233333333333334,
+                "bias_actual_minus_forecast": 0.24333333333333332
+              }
+            }
+          },
+          "statistical": {
+            "mean_p": 0.5,
+            "brier": 0.25,
+            "coverage80": 0.6666666666666666,
+            "per_unit": {
+              "index_points": {
+                "n": 3,
+                "mae": 0.5800000000000001,
+                "bias_actual_minus_forecast": 0.16666666666666666
+              }
+            }
+          },
+          "hybrid": {
+            "mean_p": 0.4519666666666667,
+            "brier": 0.22744105000000003,
+            "coverage80": 0.6666666666666666,
+            "per_unit": {
+              "index_points": {
+                "n": 3,
+                "mae": 0.5433333333333333,
+                "bias_actual_minus_forecast": 0.22999999999999998
+              }
+            }
+          }
+        }
+      },
+      "policy": {
+        "n": 4,
+        "positive": 3,
+        "ties": 1,
+        "arms": {
+          "llm": {
+            "mean_p": 0.8075,
+            "brier": 0.135225,
+            "coverage80": 1,
+            "per_unit": {
+              "binary_0or1": {
+                "n": 4,
+                "mae": 0.2775,
+                "bias_actual_minus_forecast": -0.057499999999999996
+              }
+            }
+          },
+          "statistical": {
+            "mean_p": 0.5,
+            "brier": 0.25,
+            "coverage80": 1,
+            "per_unit": {
+              "binary_0or1": {
+                "n": 4,
+                "mae": 0.5,
+                "bias_actual_minus_forecast": 0.25
+              }
+            }
+          },
+          "hybrid": {
+            "mean_p": 0.7625,
+            "brier": 0.144375,
+            "coverage80": 1,
+            "per_unit": {
+              "binary_0or1": {
+                "n": 4,
+                "mae": 0.3125,
+                "bias_actual_minus_forecast": -0.012500000000000011
+              }
+            }
+          }
+        }
+      }
+    },
+    "by_week": [
+      {
+        "week": "2026-11-28",
+        "n": 7,
+        "positive": 2,
+        "ties": 2,
+        "arms": {
+          "llm": {
+            "mean_p": 0.49999999999999994,
+            "brier": 0.2631428571428572,
+            "coverage80": 0.8571428571428571,
+            "per_unit": {
+              "percentage_points_mom": {
+                "n": 5,
+                "mae": 0.13599999999999998,
+                "bias_actual_minus_forecast": 0.036
+              },
+              "percentage_points_saar_revision": {
+                "n": 1,
+                "mae": 0.9500000000000001,
+                "bias_actual_minus_forecast": 0.9500000000000001
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 22,
+                "bias_actual_minus_forecast": -22
+              }
+            }
+          },
+          "statistical": {
+            "mean_p": 0.5,
+            "brier": 0.25,
+            "coverage80": 0.7142857142857143,
+            "per_unit": {
+              "percentage_points_mom": {
+                "n": 5,
+                "mae": 0.18,
+                "bias_actual_minus_forecast": 0.019999999999999997
+              },
+              "percentage_points_saar_revision": {
+                "n": 1,
+                "mae": 0.9,
+                "bias_actual_minus_forecast": 0.9
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 14,
+                "bias_actual_minus_forecast": -14
+              }
+            }
+          },
+          "hybrid": {
+            "mean_p": 0.4694571428571428,
+            "brier": 0.2529757514285714,
+            "coverage80": 0.7142857142857143,
+            "per_unit": {
+              "percentage_points_mom": {
+                "n": 5,
+                "mae": 0.13,
+                "bias_actual_minus_forecast": 0.054000000000000006
+              },
+              "percentage_points_saar_revision": {
+                "n": 1,
+                "mae": 0.98,
+                "bias_actual_minus_forecast": 0.98
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 18,
+                "bias_actual_minus_forecast": -18
+              }
+            }
+          }
+        }
+      },
+      {
+        "week": "2026-12-05",
+        "n": 7,
+        "positive": 3,
+        "ties": 0,
+        "arms": {
+          "llm": {
+            "mean_p": 0.4642857142857143,
+            "brier": 0.27921428571428575,
+            "coverage80": 1,
+            "per_unit": {
+              "index_points": {
+                "n": 3,
+                "mae": 0.8233333333333319,
+                "bias_actual_minus_forecast": 0.8233333333333319
+              },
+              "thousands_openings": {
+                "n": 1,
+                "mae": 289,
+                "bias_actual_minus_forecast": 289
+              },
+              "thousands_persons": {
+                "n": 2,
+                "mae": 62.5,
+                "bias_actual_minus_forecast": -62.5
+              },
+              "percentage_points": {
+                "n": 1,
+                "mae": 0.19999999999999965,
+                "bias_actual_minus_forecast": -0.19999999999999965
+              }
+            }
+          },
+          "statistical": {
+            "mean_p": 0.5,
+            "brier": 0.25,
+            "coverage80": 0.8571428571428571,
+            "per_unit": {
+              "index_points": {
+                "n": 3,
+                "mae": 0.5966666666666662,
+                "bias_actual_minus_forecast": 0.5299999999999986
+              },
+              "thousands_openings": {
+                "n": 1,
+                "mae": 216,
+                "bias_actual_minus_forecast": 216
+              },
+              "thousands_persons": {
+                "n": 2,
+                "mae": 89.5,
+                "bias_actual_minus_forecast": -89.5
+              },
+              "percentage_points": {
+                "n": 1,
+                "mae": 0.09999999999999964,
+                "bias_actual_minus_forecast": -0.09999999999999964
+              }
+            }
+          },
+          "hybrid": {
+            "mean_p": 0.4833,
+            "brier": 0.2895653271428572,
+            "coverage80": 1,
+            "per_unit": {
+              "index_points": {
+                "n": 3,
+                "mae": 0.7499999999999987,
+                "bias_actual_minus_forecast": 0.7499999999999987
+              },
+              "thousands_openings": {
+                "n": 1,
+                "mae": 259,
+                "bias_actual_minus_forecast": 259
+              },
+              "thousands_persons": {
+                "n": 2,
+                "mae": 66,
+                "bias_actual_minus_forecast": -66
+              },
+              "percentage_points": {
+                "n": 1,
+                "mae": 0.16999999999999965,
+                "bias_actual_minus_forecast": -0.16999999999999965
+              }
+            }
+          }
+        }
+      },
+      {
+        "week": "2026-12-12",
+        "n": 5,
+        "positive": 2,
+        "ties": 0,
+        "arms": {
+          "llm": {
+            "mean_p": 0.506,
+            "brier": 0.13986,
+            "coverage80": 1,
+            "per_unit": {
+              "percentage_points": {
+                "n": 2,
+                "mae": 0.24,
+                "bias_actual_minus_forecast": -0.24
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 3,
+                "bias_actual_minus_forecast": 3
+              },
+              "index_points": {
+                "n": 1,
+                "mae": 0.4200000000000001,
+                "bias_actual_minus_forecast": -0.4200000000000001
+              },
+              "binary_0or1": {
+                "n": 1,
+                "mae": 0.28,
+                "bias_actual_minus_forecast": 0.28
+              }
+            }
+          },
+          "statistical": {
+            "mean_p": 0.5,
+            "brier": 0.25,
+            "coverage80": 0.8,
+            "per_unit": {
+              "percentage_points": {
+                "n": 2,
+                "mae": 0.3,
+                "bias_actual_minus_forecast": -0.3
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 12,
+                "bias_actual_minus_forecast": 12
+              },
+              "index_points": {
+                "n": 1,
+                "mae": 0.6200000000000001,
+                "bias_actual_minus_forecast": -0.6200000000000001
+              },
+              "binary_0or1": {
+                "n": 1,
+                "mae": 0.5,
+                "bias_actual_minus_forecast": 0.5
+              }
+            }
+          },
+          "hybrid": {
+            "mean_p": 0.5193,
+            "brier": 0.161806126,
+            "coverage80": 0.8,
+            "per_unit": {
+              "percentage_points": {
+                "n": 2,
+                "mae": 0.26,
+                "bias_actual_minus_forecast": -0.26
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 5,
+                "bias_actual_minus_forecast": 5
+              },
+              "index_points": {
+                "n": 1,
+                "mae": 0.4700000000000001,
+                "bias_actual_minus_forecast": -0.4700000000000001
+              },
+              "binary_0or1": {
+                "n": 1,
+                "mae": 0.35,
+                "bias_actual_minus_forecast": 0.35
+              }
+            }
+          }
+        }
+      },
+      {
+        "week": "2026-12-19",
+        "n": 10,
+        "positive": 2,
+        "ties": 2,
+        "arms": {
+          "llm": {
+            "mean_p": 0.529,
+            "brier": 0.16609000000000002,
+            "coverage80": 0.9,
+            "per_unit": {
+              "percentage_points": {
+                "n": 6,
+                "mae": 0.5083333333333334,
+                "bias_actual_minus_forecast": -0.325
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 14,
+                "bias_actual_minus_forecast": -14
+              },
+              "binary_0or1": {
+                "n": 3,
+                "mae": 0.27666666666666667,
+                "bias_actual_minus_forecast": -0.17
+              }
+            }
+          },
+          "statistical": {
+            "mean_p": 0.5,
+            "brier": 0.25,
+            "coverage80": 0.8,
+            "per_unit": {
+              "percentage_points": {
+                "n": 6,
+                "mae": 0.6833333333333335,
+                "bias_actual_minus_forecast": -0.6833333333333335
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 12,
+                "bias_actual_minus_forecast": -12
+              },
+              "binary_0or1": {
+                "n": 3,
+                "mae": 0.5,
+                "bias_actual_minus_forecast": 0.16666666666666666
+              }
+            }
+          },
+          "hybrid": {
+            "mean_p": 0.49729,
+            "brier": 0.154355421,
+            "coverage80": 0.8,
+            "per_unit": {
+              "percentage_points": {
+                "n": 6,
+                "mae": 0.5316666666666667,
+                "bias_actual_minus_forecast": -0.36500000000000005
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 14,
+                "bias_actual_minus_forecast": -14
+              },
+              "binary_0or1": {
+                "n": 3,
+                "mae": 0.3,
+                "bias_actual_minus_forecast": -0.13333333333333333
+              }
+            }
+          }
+        }
+      },
+      {
+        "week": "2026-12-26",
+        "n": 8,
+        "positive": 3,
+        "ties": 2,
+        "arms": {
+          "llm": {
+            "mean_p": 0.46375,
+            "brier": 0.1997375,
+            "coverage80": 1,
+            "per_unit": {
+              "percentage_points": {
+                "n": 6,
+                "mae": 0.06666666666666668,
+                "bias_actual_minus_forecast": 0.033333333333333326
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 9,
+                "bias_actual_minus_forecast": -9
+              },
+              "index_points": {
+                "n": 1,
+                "mae": 0.6799999999999999,
+                "bias_actual_minus_forecast": 0.6799999999999999
+              }
+            }
+          },
+          "statistical": {
+            "mean_p": 0.5,
+            "brier": 0.25,
+            "coverage80": 0.875,
+            "per_unit": {
+              "percentage_points": {
+                "n": 6,
+                "mae": 0.18333333333333335,
+                "bias_actual_minus_forecast": -0.05000000000000002
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 0,
+                "bias_actual_minus_forecast": 0
+              },
+              "index_points": {
+                "n": 1,
+                "mae": 0.73,
+                "bias_actual_minus_forecast": 0.73
+              }
+            }
+          },
+          "hybrid": {
+            "mean_p": 0.46125,
+            "brier": 0.1888846575,
+            "coverage80": 0.875,
+            "per_unit": {
+              "percentage_points": {
+                "n": 6,
+                "mae": 0.09000000000000001,
+                "bias_actual_minus_forecast": 0.01999999999999999
+              },
+              "thousands_persons": {
+                "n": 1,
+                "mae": 7,
+                "bias_actual_minus_forecast": -7
+              },
+              "index_points": {
+                "n": 1,
+                "mae": 0.71,
+                "bias_actual_minus_forecast": 0.71
+              }
+            }
+          }
+        }
+      }
+    ],
+    "exploratory_past_week_pooled_laplace_baseline": {
+      "weeks": [
+        {
+          "week": "2026-11-28",
+          "p": 0.5,
+          "n": 7,
+          "brier": 0.25
+        },
+        {
+          "week": "2026-12-05",
+          "p": 0.3333333333333333,
+          "n": 7,
+          "brier": 0.253968253968254
+        },
+        {
+          "week": "2026-12-12",
+          "p": 0.375,
+          "n": 5,
+          "brier": 0.240625
+        },
+        {
+          "week": "2026-12-19",
+          "p": 0.38095238095238093,
+          "n": 10,
+          "brier": 0.19274376417233557
+        },
+        {
+          "week": "2026-12-26",
+          "p": 0.3225806451612903,
+          "n": 8,
+          "brier": 0.23712278876170656
+        }
+      ],
+      "weighted_brier": 0.23122493863769694,
+      "warning": "Retrospective diagnostic; no proof that prior settlement archive was available by next forecast origin; not frozen, not a replacement model."
+    },
+    "paired_equal_week_brier_difference_hybrid_minus_llm": -0.00009147195714286904
+  },
+  "limitations": [
+    "Five latest comparable row-schema weekly records only, not all nine weeks; archive scores recalculated from recorded forecasts/actuals, not independently authenticated all underlying releases; late-origin observations retained for diagnostics, not strict prospective skill.",
+    "Binary positive means strictly >0, ties are negative by legacy definition. Removing ties is retrospective sensitivity only. Pooled base-rate model ignores heterogeneous target families and availability timing, and was not frozen.",
+    "No mixed-unit point errors aggregated. Coverage at 80% descriptive; small correlated samples, no winner or selection. No production model or new forecast executed."
+  ]
+}
