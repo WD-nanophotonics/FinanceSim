@@ -1,0 +1,415 @@
+{
+  "record_type": "Dec26 year-end input",
+  "data_cutoff": "2026-12-26T12:00:00+09:00",
+  "accessed_at": "2026-12-26 JST after cutoff; exact per-source times not recorded; historical dates before cutoff, earliest access not independently certified",
+  "source_commit": "f2f12a044ab39247d20bfaefe0b6dd5241716d3d",
+  "seed": 20261226,
+  "n": 20000,
+  "market": {
+    "sp500": {
+      "name": "S&P 500",
+      "reference": 7430.93,
+      "llm_point_change": 0.2,
+      "llm_prob_positive": 0.52,
+      "source_url": "https://www.investing.com/indices/us-spx-500-historical-data",
+      "reference_date": "2026-12-24",
+      "target_date": "2026-12-31",
+      "quality": "holiday_supplement",
+      "reference_unit": "index",
+      "sigma_week": 4.2,
+      "hybrid_residual_center": 0,
+      "confidence": "low; full week sigma retained, not holiday fitted"
+    },
+    "nasdaq100": {
+      "name": "NASDAQ 100",
+      "reference": 28003.51,
+      "llm_point_change": 0.25,
+      "llm_prob_positive": 0.52,
+      "source_url": "https://indexes.nasdaq.com/Index/History/NDX?output=json",
+      "reference_date": "2026-12-24",
+      "target_date": "2026-12-31",
+      "quality": "holiday_supplement",
+      "reference_unit": "index",
+      "sigma_week": 6.2,
+      "hybrid_residual_center": 0,
+      "confidence": "low; full week sigma retained, not holiday fitted"
+    },
+    "stoxx600": {
+      "name": "STOXX 600",
+      "reference": 658.29,
+      "llm_point_change": 0.1,
+      "llm_prob_positive": 0.51,
+      "source_url": "https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/",
+      "reference_date": "2026-12-24",
+      "target_date": "2026-12-31",
+      "quality": "conditional on published index Dec31, not substitute Dec30",
+      "reference_unit": "index",
+      "sigma_week": 3.5,
+      "hybrid_residual_center": 0,
+      "confidence": "low; full week sigma retained, not holiday fitted"
+    },
+    "nikkei225": {
+      "name": "Nikkei 225",
+      "reference": 60245.04,
+      "llm_point_change": 0.1,
+      "llm_prob_positive": 0.51,
+      "source_url": "https://indexes.nikkei.co.jp/en/nkave/statistics",
+      "reference_date": "2026-12-25",
+      "target_date": "2026-12-30",
+      "quality": "holiday_supplement",
+      "reference_unit": "index",
+      "sigma_week": 6.2,
+      "hybrid_residual_center": 0,
+      "confidence": "low; full week sigma retained, not holiday fitted"
+    },
+    "kospi": {
+      "name": "KOSPI",
+      "reference": 5246.43,
+      "llm_point_change": 0,
+      "llm_prob_positive": 0.5,
+      "source_url": "https://www.investing.com/indices/kospi-historical-data",
+      "reference_date": "2026-12-24",
+      "target_date": "2026-12-30",
+      "quality": "holiday_supplement",
+      "reference_unit": "index",
+      "sigma_week": 8,
+      "hybrid_residual_center": 0,
+      "confidence": "low; full week sigma retained, not holiday fitted"
+    },
+    "csi300": {
+      "name": "CSI 300",
+      "reference": 3902.84,
+      "llm_point_change": 0.2,
+      "llm_prob_positive": 0.53,
+      "source_url": "https://cn.investing.com/indices/csi300-historical-data",
+      "reference_date": "2026-12-25",
+      "target_date": "2026-12-31",
+      "quality": "holiday_supplement",
+      "reference_unit": "index",
+      "sigma_week": 3,
+      "hybrid_residual_center": 0,
+      "confidence": "low; full week sigma retained, not holiday fitted"
+    },
+    "gold": {
+      "name": "Gold XAU/USD spot",
+      "reference": 3639.72,
+      "llm_point_change": -0.1,
+      "llm_prob_positive": 0.49,
+      "source_url": "https://www.investing.com/currencies/xau-usd-historical-data",
+      "reference_date": "2026-12-24",
+      "target_date": "2026-12-31",
+      "quality": "conditional on clock match",
+      "reference_unit": "USD/oz",
+      "sigma_week": 6.3,
+      "hybrid_residual_center": 0,
+      "confidence": "low; full week sigma retained, not holiday fitted"
+    },
+    "wti": {
+      "name": "NYMEX CLG27 fixed Feb 2027 WTI",
+      "reference": 80.93,
+      "llm_point_change": -0.35,
+      "llm_prob_positive": 0.47,
+      "source_url": "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude/settlements?redirect=%2Fwti&videoId=6387766475112",
+      "reference_date": "2026-12-24",
+      "target_date": "2026-12-31",
+      "quality": "holiday_supplement same CME Feb 2027 official settlement",
+      "reference_unit": "USD/bbl",
+      "sigma_week": 7,
+      "hybrid_residual_center": 0,
+      "confidence": "low; full week sigma retained, not holiday fitted"
+    },
+    "usdjpy": {
+      "name": "USD/JPY",
+      "reference": 161.95,
+      "llm_point_change": 0.1,
+      "llm_prob_positive": 0.52,
+      "source_url": "https://www.investing.com/currencies/usd-jpy-historical-data?source=content_type%3Areact%7Cfirst_level_url%3Aarticle%7Csection%3Amain_content%7Cbutton%3Abody_link",
+      "reference_date": "2026-12-24",
+      "target_date": "2026-12-31",
+      "quality": "conditional on clock match",
+      "reference_unit": "JPY/USD",
+      "sigma_week": 1.9,
+      "hybrid_residual_center": 0,
+      "confidence": "low; full week sigma retained, not holiday fitted"
+    },
+    "us2y": {
+      "name": "US Treasury 2Y par yield",
+      "reference": null,
+      "llm_point_change": 2,
+      "llm_prob_positive": 0.53,
+      "source_url": "https://m.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "reference_date": "2026-12-24",
+      "target_date": "2026-12-31",
+      "quality": "scenario_only missing official starting yield",
+      "reference_unit": "percent_yield",
+      "sigma_week": 26,
+      "hybrid_residual_center": 0,
+      "confidence": "low; full week sigma retained, not holiday fitted"
+    },
+    "us10y": {
+      "name": "US Treasury 10Y par yield",
+      "reference": null,
+      "llm_point_change": 1,
+      "llm_prob_positive": 0.52,
+      "source_url": "https://m.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "reference_date": "2026-12-24",
+      "target_date": "2026-12-31",
+      "quality": "scenario_only missing official starting yield",
+      "reference_unit": "percent_yield",
+      "sigma_week": 23,
+      "hybrid_residual_center": 0,
+      "confidence": "low; full week sigma retained, not holiday fitted"
+    },
+    "us30y": {
+      "name": "US Treasury 30Y par yield",
+      "reference": null,
+      "llm_point_change": 1,
+      "llm_prob_positive": 0.52,
+      "source_url": "https://m.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "reference_date": "2026-12-24",
+      "target_date": "2026-12-31",
+      "quality": "scenario_only missing official starting yield",
+      "reference_unit": "percent_yield",
+      "sigma_week": 20,
+      "hybrid_residual_center": 0,
+      "confidence": "low; full week sigma retained, not holiday fitted"
+    }
+  },
+  "macro": {
+    "claims_dec31": {
+      "name": "Initial jobless claims week ended Dec26",
+      "reference": 181,
+      "llm_center_level": 189,
+      "llm_prob_positive": 0.62,
+      "hybrid_center_level": 187,
+      "sigma_change": 17,
+      "unit": "thousands_persons",
+      "target_at": "2026-12-31T08:30:00-05:00",
+      "source_url": "https://www.dol.gov/index.php/newsroom/releases/ETA?lang=zh-hans",
+      "definition": "first release minus prior first release",
+      "rationale": "181k unchanged; holiday noise and reported state system disruptions may distort claims; date provisional"
+    },
+    "wei_dec31": {
+      "name": "WEI week ended Dec26",
+      "reference": 3.33,
+      "llm_center_level": 3.25,
+      "llm_prob_positive": 0.45,
+      "hybrid_center_level": 3.27,
+      "sigma_change": 0.52,
+      "unit": "index_points",
+      "target_at": "2026-12-31T10:30:00-06:00",
+      "source_url": "https://www.dallasfed.org/research/wei?d=1&s=tw",
+      "definition": "first release minus prior first release",
+      "rationale": "Dec24 first 3.33; regression toward recent 13-week average 3.15, method changed Dec17; date provisional"
+    },
+    "cn_mfg_pmi_dec31": {
+      "name": "China Dec manufacturing PMI",
+      "reference": 49.4,
+      "llm_center_level": 49.6,
+      "llm_prob_positive": 0.55,
+      "hybrid_center_level": 49.55,
+      "sigma_change": 0.7,
+      "unit": "index_points",
+      "target_at": "2026-12-31T09:30:00+08:00",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+      "definition": "first release minus prior first release",
+      "rationale": "Nov production 50.5 but orders 49.4; US-China truce extended; subjective sigma .7 not historical fit"
+    },
+    "cn_nonmfg_pmi_dec31": {
+      "name": "China Dec nonmanufacturing PMI",
+      "reference": 49.7,
+      "llm_center_level": 49.8,
+      "llm_prob_positive": 0.53,
+      "hybrid_center_level": 49.75,
+      "sigma_change": 0.8,
+      "unit": "index_points",
+      "target_at": "2026-12-31T09:30:00+08:00",
+      "source_url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+      "definition": "first release minus prior first release",
+      "rationale": "Nov 49.7; demand weak, year-end uncertainty; subjective sigma .8"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "technology_capex_deleveraging",
+      "p": 0.26,
+      "description": "AI valuation and funding stress after strong rebound",
+      "impacts": {
+        "sp500": -2.9,
+        "nasdaq100": -4.8,
+        "stoxx600": -1.8,
+        "nikkei225": -3.5,
+        "kospi": -5.2,
+        "csi300": -0.9,
+        "gold": -1.4,
+        "wti": -1.2,
+        "usdjpy": -0.6,
+        "us2y": -9,
+        "us10y": -8,
+        "us30y": -5
+      }
+    },
+    {
+      "id": "oversold_equity_rebound",
+      "p": 0.33,
+      "description": "Relief rally continues",
+      "impacts": {
+        "sp500": 2.8,
+        "nasdaq100": 4.8,
+        "stoxx600": 1.9,
+        "nikkei225": 3.5,
+        "kospi": 4.3,
+        "csi300": 1,
+        "gold": 0,
+        "wti": 0.6,
+        "usdjpy": 0.3,
+        "us2y": 4,
+        "us10y": 5,
+        "us30y": 3
+      }
+    },
+    {
+      "id": "global_policy_hawkish_surprise",
+      "p": 0.25,
+      "description": "PCE upside surprise, yields increase before holiday close",
+      "impacts": {
+        "sp500": -1.6,
+        "nasdaq100": -2.2,
+        "stoxx600": -0.65,
+        "nikkei225": -0.75,
+        "kospi": -0.85,
+        "csi300": -0.35,
+        "gold": -1.2,
+        "wti": 1,
+        "usdjpy": 0.6,
+        "us2y": 11,
+        "us10y": 9,
+        "us30y": 6
+      }
+    },
+    {
+      "id": "growth_scare",
+      "p": 0.22,
+      "description": "Growth disappointment; payroll/WEI weak but claims low",
+      "impacts": {
+        "sp500": -1.9,
+        "nasdaq100": -2.4,
+        "stoxx600": -1.3,
+        "nikkei225": -1.7,
+        "kospi": -2.2,
+        "csi300": -1.2,
+        "gold": 1.9,
+        "wti": -3,
+        "usdjpy": -0.8,
+        "us2y": -13,
+        "us10y": -11,
+        "us30y": -7
+      }
+    },
+    {
+      "id": "middle_east_oil_supply",
+      "p": 0.24,
+      "description": "Middle East shipping disruption renewed, oil risk premium",
+      "impacts": {
+        "sp500": -0.6,
+        "nasdaq100": -0.7,
+        "stoxx600": -1,
+        "nikkei225": -1,
+        "kospi": -1,
+        "csi300": -0.25,
+        "gold": 1.5,
+        "wti": 6.5,
+        "usdjpy": -0.2,
+        "us2y": 2,
+        "us10y": 3,
+        "us30y": 3
+      }
+    },
+    {
+      "id": "oil_risk_premium_reversal",
+      "p": 0.3,
+      "description": "Oil risk premium retraces",
+      "impacts": {
+        "sp500": 0.45,
+        "nasdaq100": 0.4,
+        "stoxx600": 0.15,
+        "nikkei225": 0.4,
+        "kospi": 0.45,
+        "csi300": 0.2,
+        "gold": -0.3,
+        "wti": -3.5,
+        "usdjpy": -0.15,
+        "us2y": -4,
+        "us10y": -5,
+        "us30y": -4
+      }
+    }
+  ],
+  "calendar_sources": [
+    "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+    "https://www.nyse.com/trade/hours-calendars?ecid=PAYANSGDBIENDBGVCY",
+    "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html",
+    "https://www.kif.re.kr/KIF/Publication/OthersDetail.aspx?ControlNo=371144&NodeID=402&PageNo=1&ParentNodeID=0&SearchIndex=0&volumeID=0",
+    "https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml",
+    "https://www.sifma.org/news/press-releases/sifma-fixed-income-market-close-recommendations-in-the-u-s-the-u-k-and-japan-for-new-years-day-holiday-2026",
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  ],
+  "evidence": [
+    "BEA Dec23 PCE .1/core .2, real consumption .3, GDP third 4.3; headline weaker but core inflation YoY 3.4.",
+    "DOL Dec23 claims unchanged 181k, Reuters reports state reporting disruptions; Dallas WEI Dec24 3.33 versus 2.60 frozen.",
+    "Reuters Dec24 trade truce extension supported equities, oil supply fears eased; CME Feb27 80.93 settlement.",
+    "Dec23 daily evidence consumer confidence 92.2 from 103.3, counterpoint to recent growth data; covariance diagnostic frozen correlation .2165 vs historical .9237; no fit or promotion."
+  ],
+  "evidence_sources": [
+    "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/",
+    "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+    "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
+  ],
+  "omissions": [
+    "Jan1 Friday major markets closed; no regular C/B scores. Separate predetermined holiday windows; gold/FX/STOXX conditional, Treasury scenario only absent verified CMT numeric row.",
+    "FOMC minutes expected Dec30 (three weeks after Dec9), no defined binary release surprise. No policy rate meeting. Claims and WEI schedules provisional. Parallel tail experiment not launched: no audited matched histories/holiday calendars."
+  ],
+  "risk_llm": {
+    "sp_abs": [
+      3.1,
+      0.56,
+      [
+        0.3,
+        7.2
+      ]
+    ],
+    "wti_abs": [
+      5.5,
+      0.49,
+      [
+        0.4,
+        12
+      ]
+    ],
+    "yield_abs": [
+      17,
+      0.48,
+      [
+        1,
+        41
+      ]
+    ],
+    "breadth": [
+      2.3,
+      0.42,
+      [
+        0,
+        6
+      ]
+    ],
+    "joint": [
+      0.08,
+      0.08,
+      [
+        0,
+        1
+      ]
+    ]
+  }
+}
